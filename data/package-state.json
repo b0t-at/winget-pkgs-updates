@@ -138,8 +138,8 @@
     "description": "",
     "manifestHash": "1E972B788DEB3CCD2DE087ABA6E781FE1BF60DD0E208A03F568825A01383C5B4",
     "openPr": {
-      "checkedAt": "2026-11-28T12:19:01.3877187Z",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "checkedAt": "2026-11-29T12:20:04.6937957Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1771,8 +1771,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-11-28T12:19:05.1571138Z",
-      "version": "0.35.0"
+      "version": "0.35.0",
+      "checkedAt": "2026-11-29T12:20:08.0639853Z"
     }
   },
   "CrewHaus.CLI": {
