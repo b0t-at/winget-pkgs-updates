@@ -2308,11 +2308,7 @@
       "0F8FF717B7EB88DCAED6D6F78A91A2294C0550F4B0F99741996EE7161917DF5E"
     ],
     "lastUpdated": "2026-10-29T09:22:10.7111402Z",
-    "description": "",
-    "openPr": {
-      "checkedAt": "2026-11-28T12:19:06.2314334Z",
-      "version": "2.12.5"
-    }
+    "description": ""
   },
   "EditorConfig-Checker.EditorConfig-Checker": {
     "configHealth": {
@@ -4670,7 +4666,7 @@
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
       "version": "4.5.1",
-      "checkedAt": "2026-11-28T08:17:18.5248633Z"
+      "checkedAt": "2026-11-29T08:17:45.9641801Z"
     }
   },
   "kmiya-culti.RLogin": {
