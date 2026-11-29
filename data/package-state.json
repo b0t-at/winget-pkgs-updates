@@ -5438,8 +5438,8 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "checkedAt": "2026-11-27T20:15:06.0033526Z",
-      "version": "1.7.756201"
+      "version": "1.7.756201",
+      "checkedAt": "2026-11-29T00:38:53.6849037Z"
     }
   },
   "Microsoft.DSC": {
@@ -5548,8 +5548,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-11-27T20:15:06.3882336Z",
-      "version": "1.11.0"
+      "version": "1.11.0",
+      "checkedAt": "2026-11-29T00:38:54.2020834Z"
     }
   },
   "Microsoft.Wassette": {
