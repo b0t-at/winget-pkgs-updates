@@ -1359,7 +1359,7 @@
     "version": "1.2.3",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-11-28T16:15:07.5972305Z",
+      "checkedAt": "2026-11-29T16:15:25.111087Z",
       "version": "1.2.3"
     }
   },
@@ -4279,8 +4279,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-11-26T16:18:29.7588014Z",
-      "version": "2026.11.14"
+      "checkedAt": "2026-11-29T16:15:07.9604185Z",
+      "version": "2026.11.15"
     }
   },
   "jeffaristi92.Sweeft": {
