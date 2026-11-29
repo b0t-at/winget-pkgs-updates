@@ -10414,15 +10414,15 @@
     ]
   },
   "ZeroInstall.ZeroInstall": {
-    "version": "2.30.0",
+    "lastUpdated": "2026-11-29T16:26:37.9318358Z",
+    "version": "2.30.1",
     "validationCount": 1,
-    "manifestHash": "65A6BD36EEBC9FADC7FF2B395996A73C1B034607D2B06FB5E7F11E30A6EC9974",
-    "description": "",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-11-23T20:36:31.064999Z",
     "installerHashes": [
-      "EA44100DCD185BF47368E3A58F435B1A27539A0E6FFB9F78A5791BB04F158904"
-    ]
+      "A09BAF444C96CCFB1D62868D26268638BAF1E269CAE066675079D898045ADECB"
+    ],
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "A4DD3FC334E6BD725E464C145B891292D52A1766C3B0B464B00AE95758534510",
+    "description": ""
   },
   "zevnda.SteamGameIdler": {
     "version": "6.5.2",
