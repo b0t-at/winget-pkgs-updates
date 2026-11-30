@@ -2861,8 +2861,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "checkedAt": "2026-11-26T20:15:08.8056566Z",
-      "version": "0.5.19"
+      "checkedAt": "2026-11-30T20:16:22.094098Z",
+      "version": "0.5.20"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -8779,8 +8779,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "version": "1.30.0",
-      "checkedAt": "2026-11-29T20:16:58.6942297Z"
+      "checkedAt": "2026-11-30T20:17:14.461886Z",
+      "version": "1.30.0"
     }
   },
   "SuperRadCompany.Microsandbox": {
@@ -9067,11 +9067,7 @@
       "A105F1D46E2E064EF77328F6E071A2A328F2C83654F9D96A604AEAB576941FF5"
     ],
     "manifestHash": "101A50462A6E2BE19AFB17A21278EA44597559D970949753840897CFC30A7566",
-    "lastUpdated": "2026-10-01T16:55:22.8903554Z",
-    "openPr": {
-      "version": "5.7.1",
-      "checkedAt": "2026-11-29T20:16:59.535043Z"
-    }
+    "lastUpdated": "2026-10-01T16:55:22.8903554Z"
   },
   "termio.soft-jp.com.TermioWin": {
     "version": "1.2.24",
