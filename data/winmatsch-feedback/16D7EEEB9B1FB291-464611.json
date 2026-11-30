@@ -3,7 +3,7 @@
   "pullRequestNumber": 464611,
   "classification": "InstallationFailure",
   "state": "Escalated",
-  "recordedAt": "2026-10-30T06:52:35.4762967+00:00",
+  "recordedAt": "2026-11-30T07:01:57.059937+00:00",
   "retryAfter": null,
   "learnedOverrideSignal": null,
   "reason": "The installer failed upstream installation testing (unattended, shell-execute, driver or dependency); human-verified switches are required before resubmitting.",
