@@ -4216,15 +4216,15 @@
     "manifestHash": "269EE4CBCF87819AAC23D6F33BFAC0DCEE8B0B48A2FE4B5AF637BF0E7130B058"
   },
   "JannisX11.Blockbench": {
-    "manifestHash": "A3081DD2FEE35BB1C1C1B4063A77029CE0D72978033E4FCAF9BAA443A3920C18",
+    "description": "",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "lastUpdated": "2026-10-09T13:11:43.6048907Z",
+    "manifestHash": "75485DF0C516F9F8056F07E7EB2E7CAE1E7E3B8F69809DD4636258B0687F15EF",
+    "lastUpdated": "2026-11-30T12:55:03.0095457Z",
     "installerHashes": [
-      "DE14D72E27A6598AD5595CA5E66C15EA0E360DE5218207F934572265245A2BC1"
+      "85C94A5255678B55596B0C60A6DB89F30BBB959F3237BFD07724D27EF9129709"
     ],
-    "version": "5.2.2",
-    "description": ""
+    "version": "5.2.4"
   },
   "JanProchazka.dbgate": {
     "description": "",
@@ -6181,15 +6181,15 @@
     "manifestHash": "5EBE8F78A880C1167C195458B3FF9ABDF521346435DFAF5B823B4BBB584E98FD"
   },
   "NimaShafie.OxideSLOC": {
-    "validationCount": 2,
-    "installerHashes": [
-      "83C2A84F3285987DDF28C69098C6A16FD9C1522743F48188CB6B1260BAE04A69"
-    ],
-    "lastUpdated": "2026-11-20T20:06:20.5221966Z",
-    "version": "1.6.31",
-    "manifestHash": "1C738CE803A79610E9263341326061D0B78A0564E210A69921CF8D7E662363BE",
     "description": "",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1,
+    "manifestHash": "C6596A8684500EC1BA0569C64B4716F96112CE5189D632EBE0E87C77B7E03A34",
+    "lastUpdated": "2026-11-30T12:55:02.9711644Z",
+    "installerHashes": [
+      "5146FC6F4A8403BE2F3B8C684E67D1BAD148AED20E0CE47259516FCC495DD1FA"
+    ],
+    "version": "1.6.32"
   },
   "Nisonxi.PowerDoze": {
     "manifestHash": "5E5B5D669F1C795D7C92E12BA9F8F1950B7A5E916932F136DD5C4E3AE1D12A26",
@@ -7694,15 +7694,15 @@
     "description": ""
   },
   "rizukirr.apic": {
-    "manifestHash": "89FF9F0F91CBDD7B964E810A7DD935AA252A41BA11B837A85AED18B868311A2C",
-    "version": "0.5.1",
     "description": "",
-    "installerHashes": [
-      "F167388B57354640845343195375C68118753ECACA2F6FF398EEB83D2210EAAD"
-    ],
-    "lastUpdated": "2026-08-27T23:45:19.695586Z",
+    "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED"
+    "manifestHash": "06EF43874B155BBFCF057656CC43824BD9200121F31AB06850931FD25AA436B5",
+    "lastUpdated": "2026-11-30T12:55:02.917194Z",
+    "installerHashes": [
+      "6C75E37FEE8D3910775E70459E35861BCF5B0BF5B3086C442EB7913BC86CB440"
+    ],
+    "version": "1.2.1"
   },
   "rizukirr.apic-gui": {
     "validationCount": 1,
@@ -8396,15 +8396,15 @@
     "manifestHash": "B0E60918654100ACB4F231ABA947CA32EA3B2C819849F31CA3B096E73CC091C1"
   },
   "SnosMe.AwakenedPoETrade": {
-    "version": "3.30.102",
-    "manifestHash": "C5C4CD9CE8DA31EF57B246CAEF8EA11C77F847685BC95AE321111B33693F8551",
-    "installerHashes": [
-      "7ED53B4711EDB5C0DC91CEE9F73F05DB8602E1EF5A2F3C87BEBADA31BCED26A8"
-    ],
-    "lastUpdated": "2026-11-20T11:53:50.7937322Z",
-    "validationCount": 1,
+    "description": "",
     "state": "VALIDATION_PASSED",
-    "description": ""
+    "validationCount": 1,
+    "manifestHash": "7FB19911B826F152F16B68648C981849EE13A1B05721563B375020399EE519DC",
+    "lastUpdated": "2026-11-30T12:55:02.9883809Z",
+    "installerHashes": [
+      "50A488E93D6C991510C725264542C81FCC147A98B758A67E9EBBEB50CBF6E283"
+    ],
+    "version": "3.30.103"
   },
   "Snyk.Snyk": {
     "version": "1.1309.0",
@@ -9205,15 +9205,15 @@
     "manifestHash": "EB77E211E0242B3ADEDC3475B18A93E4CA0ADB79A7E687CB894BB3B7DEA0A83B"
   },
   "Thurbeen.thurbox": {
-    "validationCount": 1,
     "description": "",
-    "installerHashes": [
-      "DDA2AE58BF0B3BC6B830C84B77F6A5DF4517086E2D217AB5E91376E56B5BBBDC"
-    ],
-    "version": "3.31.10",
     "state": "VALIDATION_PASSED",
-    "manifestHash": "931CB88D119734FDC7449A5318365C607236E7D57928B35073068DF5F19EA02E",
-    "lastUpdated": "2026-11-29T20:43:15.1523667Z"
+    "validationCount": 1,
+    "manifestHash": "B65A8ECBEB1AD3B61C2A849F6DA3EE29FC900A47938CB42095A5C3FCEA6767C5",
+    "lastUpdated": "2026-11-30T12:55:02.9385272Z",
+    "installerHashes": [
+      "537D0F3A1AE5F0D2977E12809157D180DA97F71FE568D2A07FBDAFE9237998AE"
+    ],
+    "version": "3.31.13"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
@@ -9329,15 +9329,15 @@
     "description": ""
   },
   "TrellisLab.Trellis": {
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "039EE9AC966268A98BD6C39401C473B0F9A327857EF05CD33B2AC12C8118598F",
-    "installerHashes": [
-      "C6C94A1E341E4D46637B94767D80135DC1092793C0615C924389F59E5B578EF8"
-    ],
     "description": "",
-    "version": "1.11.0",
-    "validationCount": 4,
-    "lastUpdated": "2026-11-26T20:53:57.0305043Z"
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1,
+    "manifestHash": "8907E64B3782B1EE3BA97B218872689431BC55059B9F8F6FB89844BE0B12F03A",
+    "lastUpdated": "2026-11-30T12:55:02.8794455Z",
+    "installerHashes": [
+      "62992E9B392147C5CCB18926FF377506996A1C210276D327785DDE1A04B39480"
+    ],
+    "version": "1.12.0"
   },
   "TrenchBroom.TrenchBroom": {
     "manifestHash": "989EB55DC4DCCE006A1A8E7810CECB2266582F01FF5FDDC16E6DEE67626770FD",
