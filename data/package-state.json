@@ -1387,11 +1387,7 @@
     "manifestHash": "E0819CFF5625CFE26202CE13E93533C6655B65CD0CB8523477A65AC0C78E3A15",
     "installerHashes": [
       "996A9223C39FAB9D115BDAEEF83966A5B9E0042FA5961992C71EB99E3F094BD4"
-    ],
-    "openPr": {
-      "version": "1.61.0",
-      "checkedAt": "2026-11-23T04:20:25.3425659Z"
-    }
+    ]
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -6761,7 +6757,11 @@
     ],
     "lastUpdated": "2026-08-05T12:38:58.6145802Z",
     "manifestHash": "B32B56B715A2A1035333EA8937441CAA341AEF0A3799FCEF68D270E5C9FF170F",
-    "version": "1.2"
+    "version": "1.2",
+    "openPr": {
+      "version": "1.2.4",
+      "checkedAt": "2026-11-30T04:19:19.2653419Z"
+    }
   },
   "ORASProject.ORAS": {
     "validationCount": 3,
@@ -9656,8 +9656,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "checkedAt": "2026-11-29T04:18:33.5221129Z",
-      "version": "1.5.2"
+      "version": "1.5.2",
+      "checkedAt": "2026-11-30T04:19:42.081247Z"
     }
   },
   "venipa.ytmdesktop": {
