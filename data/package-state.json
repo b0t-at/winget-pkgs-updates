@@ -415,11 +415,7 @@
       "94EDC284CD84DEC26A16AE9431378C5AB9E5CDE8011482566483F4F0CB20C03F",
       "2D86BF8B6384EFBF70406B1E50BE05061A3CED4B653EBBB230D900C344AA301E"
     ],
-    "lastUpdated": "2026-11-24T04:35:06.3024086Z",
-    "openPr": {
-      "checkedAt": "2026-11-25T08:21:04.3838668Z",
-      "version": "3.1.2"
-    }
+    "lastUpdated": "2026-11-24T04:35:06.3024086Z"
   },
   "Anki.Anki": {
     "description": "",
@@ -4686,7 +4682,7 @@
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
       "version": "4.5.1",
-      "checkedAt": "2026-11-29T08:17:45.9641801Z"
+      "checkedAt": "2026-11-30T08:22:35.1921822Z"
     }
   },
   "kmiya-culti.RLogin": {
