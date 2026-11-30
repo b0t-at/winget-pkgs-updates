@@ -221,9 +221,9 @@
     "version": "0.9.2",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/1ay1/agentty/releases/download/v0.9.62/agentty-windows-x86_64.msi",
-      "tag": "v0.9.62",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/1ay1/agentty/releases/download/v0.9.66/agentty-windows-x86_64.msi",
+      "tag": "v0.9.66",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "Aiden1020.LocalSubs": {
@@ -1271,6 +1271,12 @@
     "openPr": {
       "checkedAt": "2026-09-26T12:31:00.612631Z",
       "version": "2.45.0"
+    },
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "BytecodeAlliance.Wasmtime.Portable": {
@@ -1342,9 +1348,9 @@
     ],
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/camunda/camunda-modeler/releases/download/v5.53.0/camunda-modeler-5.53.0-win-ia32.zip",
-      "tag": "v5.53.0",
-      "checkedAt": "2026-11-09T05:23:01.5650556Z"
+      "detail": "No release asset matches: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-win-ia32.zip",
+      "tag": "v5.54.0",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "caomengxuan666.WinuxCmd": {
@@ -1872,6 +1878,14 @@
     "manifestHash": "EEC096702C55E5D05386CBAD2BACC37E2CD8AFD24F2AC8AC12FED98B6EC01F68",
     "state": "VALIDATION_PASSED"
   },
+  "Curiosity.Curiosity": {
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
+  },
   "cURL.cURL": {
     "manifestHash": "BBC68A1ADA303578FB0B6F6E4C9E7C6546E20453DFCA3DD97CA5B0E735E57964",
     "version": "8.23.0.9",
@@ -2037,9 +2051,9 @@
     "description": "",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/deut-lab/Handy/releases/download/voice-v0.10.1/Handy.Voice_oice-v0.10.1_x64-setup.exe",
-      "tag": "voice-v0.10.1",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/deut-lab/Handy/releases/download/voice-v0.10.201/Handy.Voice_oice-v0.10.201_x64-setup.exe",
+      "tag": "voice-v0.10.201",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "Devolutions.Jetsocat": {
@@ -2063,7 +2077,13 @@
     "description": "",
     "state": "VALIDATION_PASSED",
     "lastUpdated": "2026-11-20T20:06:20.7113784Z",
-    "validationCount": 1
+    "validationCount": 1,
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "Dimmy.Dimmy": {
     "installerHashes": [
@@ -2693,9 +2713,9 @@
   "FahrenheitResearch.ArWen": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/FahrenheitResearch/arwen/releases/download/v3.0.5/gpuwm-bridges-v3.0.5-win-x86_64.zip",
-      "tag": "v3.0.5",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/FahrenheitResearch/arwen/releases/download/v3.0.6/gpuwm-bridges-v3.0.6-win-x86_64.zip",
+      "tag": "v3.0.6",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "fairdataihub.SODA-for-SPARC": {
@@ -2869,7 +2889,13 @@
       "4FC81D74B4FFFFFA3D03604B0A527D10E6B66CC984B1B83B3BC1DB5E42BB5736"
     ],
     "description": "",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "ForgeLabsSoft.DriveForge": {
     "manifestHash": "73FD1AA4B99C22650D917F568566F72A63B97C50AE8711BFDBFF3C5C051E6FDD",
@@ -2999,9 +3025,9 @@
     ],
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/futrime/lip/releases/download/v0.41.1/lip-0.41.1-win-arm64.zip https://github.com/futrime/lip/releases/download/v0.41.1/lip-0.41.1-win-x64.zip",
-      "tag": "v0.41.1",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/futrime/lip/releases/download/v0.44.0/lip-0.44.0-win-arm64.zip https://github.com/futrime/lip/releases/download/v0.44.0/lip-0.44.0-win-x64.zip",
+      "tag": "v0.44.0",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "fwupd.fwupd": {
@@ -4123,9 +4149,9 @@
   "j178.Prek": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/j178/prek/releases/download/v0.5.11/prek-i686-pc-windows-msvc.zip",
-      "tag": "v0.5.11",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/j178/prek/releases/download/v0.5.12/prek-i686-pc-windows-msvc.zip",
+      "tag": "v0.5.12",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "JackTrip.JackTrip": {
@@ -4882,9 +4908,9 @@
   "Litenova.Fuse": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/Litenova-Solutions/Fuse/releases/download/v6.0.0/fuse-6.0.0-setup.exe",
-      "tag": "v6.0.0",
-      "checkedAt": "2026-11-16T05:23:59.2730538Z"
+      "detail": "No release asset matches: https://github.com/Litenova-Solutions/Fuse/releases/download/v7.1.0/fuse-7.1.0-setup.exe",
+      "tag": "v7.1.0",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "LittleTijn.SpookyView": {
@@ -5297,9 +5323,9 @@
   "Metanorma.Metanorma": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/metanorma/packed-mn/releases/download/v1.18.6-3/metanorma-windows-x86_64.zip",
-      "tag": "v1.18.6-3",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/metanorma/packed-mn/releases/download/v1.18.9/metanorma-windows-x86_64.zip",
+      "tag": "v1.18.9",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "Mew.Wrec": {
@@ -5572,7 +5598,13 @@
     "installerHashes": [
       "0DB26B75BD65413525F27D7A4EBC9ABF144B67BCAC272DF3244FB74B10C244E8",
       "6B69B37D8469823FFF5517AB876D286B92F53B92E9D532CE3FAB611777BE3F08"
-    ]
+    ],
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "MilkShift.GoofCord": {
     "state": "VALIDATION_PASSED",
@@ -6602,6 +6634,14 @@
     "validationCount": 1,
     "version": "20250725"
   },
+  "OpenJS.Electron.41": {
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
+  },
   "OpenJS.Electron.42": {
     "manifestHash": "936A087EB6D065368360CDA9B96DFE2A44397719367358D5151913BE6557956E",
     "lastUpdated": "2026-10-21T04:51:29.8934046Z",
@@ -6613,7 +6653,13 @@
       "FDDE6FA6A931DB9D327A1321B7A23AF01524C835DEFB5559BED24804EEEC18E6",
       "EABD192DC72FC4789D37AE78A6641A2C032FDAD73219B6962B5EB759A2A92A15",
       "8008AF6C90246A08EFA9B832D4C464B6BF5E050DA3852AFEC1B65DBCCF5D4F53"
-    ]
+    ],
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "OpenJS.Electron.43": {
     "manifestHash": "0FB1825FE10A5A0B9F19C44819FBE2039B0D127BC287A0839E4B725876A96F8D",
@@ -6626,7 +6672,13 @@
       "03335F9ACF9F1B3D534A1F8DD4618BCF713A33B91EF21A60CA6184508612CBD8"
     ],
     "validationCount": 1,
-    "description": ""
+    "description": "",
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "OpenOrienteering.Mapper": {
     "state": "VALIDATION_PASSED",
@@ -6667,9 +6719,9 @@
     "lastUpdated": "2026-09-25T16:53:52.6738769Z",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/getopenscreen/openscreen/releases/download/v2.3.0/Openscreen.Setup.2.3.0.exe",
-      "tag": "v2.3.0",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/getopenscreen/openscreen/releases/download/v2.4.0/Openscreen.Setup.2.4.0.exe",
+      "tag": "v2.4.0",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "OpenStenoProject.Plover": {
@@ -7095,6 +7147,14 @@
       "A3A85FAA9B5A95DCED05B600EF30B71A24C71A79BAFF0FCD745730EED9F41A8A"
     ],
     "state": "VALIDATION_PASSED"
+  },
+  "pizzaboxer.Bloxstrap": {
+    "configHealth": {
+      "status": "AssetMissing",
+      "detail": "No release asset matches: https://github.com/bloxstraplabs/bloxstrap/releases/download/v2.11.4/Bloxstrap-v2.11.4.exe",
+      "tag": "v2.11.4",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "PlebOne.nos": {
     "lastUpdated": "2026-09-17T13:04:52.0988025Z",
@@ -7657,13 +7717,7 @@
     ],
     "manifestHash": "1E86392822FC30BDBC4D49D02098E9F520CE06A82F416C3170A97A4B406E83F5",
     "state": "VALIDATION_PASSED",
-    "version": "0.5.1",
-    "configHealth": {
-      "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/rizukirr/apic/releases/download/v1.2.0/apic-gui-v1.2.0-x86_64.msi",
-      "tag": "v1.2.0",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
-    }
+    "version": "0.5.1"
   },
   "Rnwood.Smtp4dev": {
     "state": "VALIDATION_PASSED",
@@ -7959,9 +8013,9 @@
     "lastUpdated": "2026-05-20T22:15:05.5255716Z",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/schollz/croc/releases/download/v11.6.6/croc_v11.6.6_Windows-ARM.zip",
-      "tag": "v11.6.6",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_Windows-ARM.zip",
+      "tag": "v11.6.7",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "scimusmn.stele": {
@@ -8476,7 +8530,13 @@
     "state": "VALIDATION_PASSED",
     "description": "",
     "manifestHash": "866D2DD98265D14B77109518E9A5DD5B88828E01F71B985E655A555AFFD5D8D4",
-    "lastUpdated": "2026-10-28T05:05:30.1273085Z"
+    "lastUpdated": "2026-10-28T05:05:30.1273085Z",
+    "configHealth": {
+      "status": "AssetMissing",
+      "detail": "No release asset matches: https://github.com/sprout2000/elephicon/releases/download/v5.0.1/Elephicon-5.0.1-win32-x64-installer.exe",
+      "tag": "v5.0.1",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "sprout2000.LeafView": {
     "state": "VALIDATION_PASSED",
@@ -8708,7 +8768,13 @@
     "lastUpdated": "2026-10-25T08:58:49.6419181Z",
     "description": "",
     "state": "VALIDATION_PASSED",
-    "version": "2.32.1"
+    "version": "2.32.1",
+    "configHealth": {
+      "status": "AssetMissing",
+      "detail": "No release asset matches: https://github.com/Artexis10/endstate/releases/download/v2.32.1/endstate.exe",
+      "tag": "v2.32.1",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+    }
   },
   "sunfish-shogi.shogihome": {
     "lastUpdated": "2026-11-20T13:02:07.3777472Z",
@@ -8805,9 +8871,9 @@
     "description": "",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/T-Troll/alienfx-tools/releases/download/10.0.1/alienfx-tools.msi",
-      "tag": "10.0.1",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/T-Troll/alienfx-tools/releases/download/10.1.0/alienfx-tools.msi",
+      "tag": "10.1.0",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "TacitDynamics.FolderSync": {
@@ -9189,9 +9255,9 @@
     ],
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/tldraw/tldraw-offline/releases/download/v1.24.1/tldraw-offline-win-x64.exe https://github.com/tldraw/tldraw-offline/releases/download/v1.24.1/tldraw-offline-win-arm64.exe",
-      "tag": "v1.24.1",
-      "checkedAt": "2026-11-16T05:23:59.2730538Z"
+      "detail": "No release asset matches: https://github.com/tldraw/tldraw-offline/releases/download/v1.25.0/tldraw-offline-win-x64.exe https://github.com/tldraw/tldraw-offline/releases/download/v1.25.0/tldraw-offline-win-arm64.exe",
+      "tag": "v1.25.0",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "tobylai-toby.qmcli": {
@@ -10315,9 +10381,9 @@
     },
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/Yubico/yubioath-flutter/releases/download/7.5.0/yubico-authenticator-7.5.0-win64.msi",
-      "tag": "7.5.0",
-      "checkedAt": "2026-11-09T05:23:01.5650556Z"
+      "detail": "No release asset matches: https://github.com/Yubico/yubioath-flutter/releases/download/7.5.1/yubico-authenticator-7.5.1-win64.msi",
+      "tag": "7.5.1",
+      "checkedAt": "2026-11-30T05:27:02.3515351Z"
     }
   },
   "Yubico.YubiKeyManagerCLI": {
