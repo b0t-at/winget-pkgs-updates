@@ -4993,15 +4993,15 @@
     "version": "4.1.26190"
   },
   "LoxSmoke.OpenLogiNet": {
-    "installerHashes": [
-      "D450B43DF177EC125C83B690167A1AB836B011DC77D73049D71755318AB4AE1D"
-    ],
+    "manifestHash": "83530BC83A714B4ED6B18DCE2E0867B70409C648BCFA1408B430630E0396564D",
+    "version": "0.29.0",
     "description": "",
-    "manifestHash": "706456A8D5320DBA87A55FA732350147C9E9CF30DC36612BBEDD783312BE5072",
-    "validationCount": 3,
-    "lastUpdated": "2026-11-20T20:06:20.081364Z",
+    "lastUpdated": "2026-11-30T00:55:16.2272276Z",
     "state": "VALIDATION_PASSED",
-    "version": "0.28.0"
+    "installerHashes": [
+      "AFF1515F21191DAB51B812985011F792E6B43649BDEEE0E782CA81993C6DCD5B"
+    ],
+    "validationCount": 1
   },
   "LuantiTeam.Luanti": {
     "version": "5.18.0",
@@ -5134,12 +5134,12 @@
   },
   "MarceloLvCabral.BrightScriptEmulator": {
     "description": "",
-    "installerHashes": "D4B7809D88F4E67E8F519F261437EB10252CAB1E87C14F31641EE5E2CCB4CEA5",
-    "lastUpdated": "2026-10-11T20:57:14.7030203Z",
-    "manifestHash": "A93F3476AAC542691BD3A7E2F9BF662FE6B9B0AB1D28B1B7028E06D3FC1575BA",
+    "installerHashes": "DCCEC73905BA2AE5AF81F081374809998AAB8CCBC362EAD82847F917C1B1F081",
+    "lastUpdated": "2026-11-30T00:55:16.196096Z",
+    "manifestHash": "8FA4C22C7B8E13891978777D876308D9AE8E86D73AB1F89A4E5CEF17221C3FE8",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "2.6.2"
+    "version": "2.7.0"
   },
   "marcinz606.NegPy": {
     "installerHashes": [
@@ -6977,15 +6977,15 @@
     ]
   },
   "PatrickMatthiesen.oh-my-dot": {
-    "manifestHash": "7309FB32F85C967F146105FEF5AF103DC87BD65B2C319F916D0BDF7E41659AC3",
-    "installerHashes": [
-      "834F066E23E383681491F227046F9AD0A223E82A6559C8038FA9B595382D65FD",
-      "49EE437353818FCB9DE1AC21E473D54A01392E7EA91E9B04BF2F3DB9880EBB4A"
-    ],
-    "state": "VALIDATION_PASSED",
-    "version": "0.0.71",
+    "manifestHash": "79D1BA2D97E48BD46D522CA9ACA71827F11F1E5F3808388AACA3F211F4DC34AA",
+    "version": "0.0.72",
     "description": "",
-    "lastUpdated": "2026-11-26T20:53:56.9727169Z",
+    "lastUpdated": "2026-11-30T00:55:16.1545932Z",
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "287DCD42653C5D2716F025E9DA0AD9E080B700CEA79226008C57D30C4939F462",
+      "A23521A752E187B106E35721A6E0D7E637A3748EA19FDE1F883B8C63DBEB43FF"
+    ],
     "validationCount": 1
   },
   "pay-skill.pay": {
