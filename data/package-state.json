@@ -138,8 +138,8 @@
     "description": "",
     "manifestHash": "1E972B788DEB3CCD2DE087ABA6E781FE1BF60DD0E208A03F568825A01383C5B4",
     "openPr": {
-      "version": "1.0.0",
-      "checkedAt": "2026-11-29T12:20:04.6937957Z"
+      "checkedAt": "2026-11-30T12:21:39.6377606Z",
+      "version": "1.0.0"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1769,8 +1769,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "version": "0.35.0",
-      "checkedAt": "2026-11-29T12:20:08.0639853Z"
+      "checkedAt": "2026-11-30T12:21:45.1609934Z",
+      "version": "0.35.0"
     }
   },
   "CrewHaus.CLI": {
@@ -2455,8 +2455,8 @@
     ],
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "version": "1.7.31",
-      "checkedAt": "2026-10-27T12:33:45.9211629Z"
+      "checkedAt": "2026-11-30T12:21:46.6501677Z",
+      "version": "2.0.0"
     }
   },
   "Ephraem.InputBar": {
@@ -2845,8 +2845,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-11-30T00:39:07.2104049Z",
-      "version": "3.3.5"
+      "checkedAt": "2026-11-30T12:21:50.0825957Z",
+      "version": "3.3.6"
     }
   },
   "Fly-io.flyctl": {
@@ -4291,8 +4291,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-11-29T16:15:07.9604185Z",
-      "version": "2026.11.15"
+      "checkedAt": "2026-11-30T12:22:19.1977827Z",
+      "version": "2026.11.16"
     }
   },
   "jeffaristi92.Sweeft": {
