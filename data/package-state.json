@@ -1361,8 +1361,8 @@
     "version": "1.2.3",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-11-29T16:15:25.111087Z",
-      "version": "1.2.3"
+      "version": "1.2.3",
+      "checkedAt": "2026-11-30T16:18:51.3230521Z"
     }
   },
   "CargoLambda.CargoLambda": {
@@ -4237,11 +4237,7 @@
     "manifestHash": "D7B95F2180F10D1C3485BA0281F1818BB5FC77CB93733C786C4A043500A6E622",
     "state": "VALIDATION_PASSED",
     "lastUpdated": "2026-11-05T04:55:31.5248222Z",
-    "version": "7.3.4",
-    "openPr": {
-      "version": "7.3.6",
-      "checkedAt": "2026-11-19T05:37:59.6869562Z"
-    }
+    "version": "7.3.4"
   },
   "jark006.jarkViewer": {
     "description": "",
@@ -6758,8 +6754,8 @@
     "description": "",
     "state": "VALIDATION_FAILED",
     "openPr": {
-      "checkedAt": "2026-11-26T04:17:38.4149605Z",
-      "version": "1.13.10"
+      "version": "1.13.11",
+      "checkedAt": "2026-11-30T16:17:51.6081917Z"
     }
   },
   "OpenWhispr.OpenWhispr": {
