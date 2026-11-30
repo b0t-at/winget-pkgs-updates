@@ -1381,15 +1381,15 @@
     }
   },
   "CarthageSoftware.Mago": {
-    "state": "VALIDATION_PASSED",
-    "version": "1.61.0",
-    "validationCount": 1,
     "description": "",
-    "lastUpdated": "2026-11-22T04:44:34.1474688Z",
-    "manifestHash": "E0819CFF5625CFE26202CE13E93533C6655B65CD0CB8523477A65AC0C78E3A15",
+    "manifestHash": "D105ECAAFB20173414455644C1F4FD736084C5BA13F9337C60CA2B1213B40ADF",
+    "lastUpdated": "2026-11-30T20:46:30.0060717Z",
+    "validationCount": 1,
     "installerHashes": [
-      "996A9223C39FAB9D115BDAEEF83966A5B9E0042FA5961992C71EB99E3F094BD4"
-    ]
+      "5C1411368497BD8DB30C8BD8CAB2FE05352F5E6A9AB984CD8EBA285D659B33EB"
+    ],
+    "version": "1.62.0",
+    "state": "VALIDATION_PASSED"
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -5827,14 +5827,14 @@
   },
   "mortenn.BrowserPicker": {
     "description": "",
-    "installerHashes": [
-      "7CDD03A423DFB76B099F0B20C7337C777CDF1CB4FD549B59B193EEF4E31A82A6"
-    ],
-    "manifestHash": "A5E77C0F1177195A9023A865246E921CEB09282444B3A9D93749B417D3FF73DA",
+    "manifestHash": "23DF558B0CA4DE2308CA902F4D147C3401863CFFB15E94AB0E9C80BAEB1CCBD9",
+    "lastUpdated": "2026-11-30T20:46:30.0488782Z",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-10-25T01:46:36.1664558Z",
-    "version": "3.2.5"
+    "installerHashes": [
+      "500CBB9E9F220E44FDBC0BCB7FB285F029D19F66C44319ABC40B742D375344D9"
+    ],
+    "version": "3.2.6",
+    "state": "VALIDATION_PASSED"
   },
   "Mozilla.mozregression": {
     "installerHashes": [
@@ -6770,15 +6770,15 @@
     "state": "VALIDATION_PASSED"
   },
   "openwong2kim.wmux": {
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "708CD753AB66DD8DC2F477632FFD54F96AE9B74B62AAC30728A5DC34340AB635"
-    ],
-    "validationCount": 1,
-    "version": "4.17.0",
-    "lastUpdated": "2026-11-20T20:06:20.2318582Z",
     "description": "",
-    "manifestHash": "0687BEA06BDE69E015C65702E48710D59AE8AEB931F88985A67ECA4F8893425F"
+    "manifestHash": "6D40B0920746E17C7365BEF32BF0D861260C7EFF12ED7B6D81ED2D43B620FE50",
+    "lastUpdated": "2026-11-30T20:46:30.1000812Z",
+    "validationCount": 1,
+    "installerHashes": [
+      "2E03B785005DBF0524B1303AE8059D223E0B65804501659EDFC6E93F787393F3"
+    ],
+    "version": "4.18.0",
+    "state": "VALIDATION_PASSED"
   },
   "openwong2kim.wsnap": {
     "installerHashes": [
@@ -9198,14 +9198,14 @@
   },
   "Thurbeen.thurbox": {
     "description": "",
-    "state": "VALIDATION_PASSED",
+    "manifestHash": "7BC0D5A68A1A1FBBD180FF6DC69BD11EDC2A57CD7C20068A0068D72875330F0B",
+    "lastUpdated": "2026-11-30T20:46:30.0711489Z",
     "validationCount": 1,
-    "manifestHash": "B65A8ECBEB1AD3B61C2A849F6DA3EE29FC900A47938CB42095A5C3FCEA6767C5",
-    "lastUpdated": "2026-11-30T12:55:02.9385272Z",
     "installerHashes": [
-      "537D0F3A1AE5F0D2977E12809157D180DA97F71FE568D2A07FBDAFE9237998AE"
+      "5BC861AB45F6F57510142E8ECE8B296B7D78E0A7C1C6ED442762F24C85DE00C3"
     ],
-    "version": "3.31.13"
+    "version": "3.35.0",
+    "state": "VALIDATION_PASSED"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
