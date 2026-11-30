@@ -2833,8 +2833,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.3.4",
-      "checkedAt": "2026-11-29T20:16:01.8557929Z"
+      "checkedAt": "2026-11-30T00:39:07.2104049Z",
+      "version": "3.3.5"
     }
   },
   "Fly-io.flyctl": {
@@ -4401,7 +4401,11 @@
     ],
     "state": "VALIDATION_PASSED",
     "description": "",
-    "manifestHash": "9A4DF16EBDCE59232C54B5DF04D449A66D61F5A11ADD46BF707CB15A166AB223"
+    "manifestHash": "9A4DF16EBDCE59232C54B5DF04D449A66D61F5A11ADD46BF707CB15A166AB223",
+    "openPr": {
+      "checkedAt": "2026-11-30T00:39:09.7687231Z",
+      "version": "20.2.0"
+    }
   },
   "JosephFinney.Text-Grab": {
     "version": "4.16.0",
@@ -5135,11 +5139,7 @@
     "manifestHash": "A93F3476AAC542691BD3A7E2F9BF662FE6B9B0AB1D28B1B7028E06D3FC1575BA",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "2.6.2",
-    "openPr": {
-      "checkedAt": "2026-10-12T01:08:54.8575759Z",
-      "version": "2.6.2"
-    }
+    "version": "2.6.2"
   },
   "marcinz606.NegPy": {
     "installerHashes": [
@@ -5428,8 +5428,8 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "version": "1.7.756201",
-      "checkedAt": "2026-11-29T00:38:53.6849037Z"
+      "checkedAt": "2026-11-30T00:39:11.160267Z",
+      "version": "1.7.756201"
     }
   },
   "Microsoft.DSC": {
@@ -5538,8 +5538,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "1.11.0",
-      "checkedAt": "2026-11-29T00:38:54.2020834Z"
+      "checkedAt": "2026-11-30T00:39:34.0489293Z",
+      "version": "1.11.0"
     }
   },
   "Microsoft.Wassette": {
