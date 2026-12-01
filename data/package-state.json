@@ -138,7 +138,7 @@
     "description": "",
     "manifestHash": "1E972B788DEB3CCD2DE087ABA6E781FE1BF60DD0E208A03F568825A01383C5B4",
     "openPr": {
-      "checkedAt": "2026-11-30T12:21:39.6377606Z",
+      "checkedAt": "2026-12-01T12:28:44.2582456Z",
       "version": "1.0.0"
     }
   },
@@ -528,11 +528,7 @@
     "installerHashes": [
       "691F737A7E5566A673C3A74DAB9160552EC32101E953B659E5C77443D16DDDB6"
     ],
-    "lastUpdated": "2026-11-07T01:46:37.6196758Z",
-    "openPr": {
-      "checkedAt": "2026-11-07T04:16:03.6477403Z",
-      "version": "0.76.2"
-    }
+    "lastUpdated": "2026-11-07T01:46:37.6196758Z"
   },
   "ArcBox.LinkCode": {
     "description": "",
@@ -1769,7 +1765,7 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-11-30T12:21:45.1609934Z",
+      "checkedAt": "2026-12-01T12:28:49.1855692Z",
       "version": "0.35.0"
     }
   },
