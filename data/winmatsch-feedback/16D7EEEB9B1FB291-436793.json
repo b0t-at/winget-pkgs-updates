@@ -1,12 +1,12 @@
 {
   "repository": "microsoft/winget-pkgs",
   "pullRequestNumber": 436793,
-  "classification": "TransientInternalError",
-  "state": "RetryScheduled",
-  "recordedAt": "2026-11-30T07:01:57.0622271+00:00",
-  "retryAfter": "2026-11-30T08:01:57.0622191+00:00",
+  "classification": "ScannerBlocked",
+  "state": "Escalated",
+  "recordedAt": "2026-12-01T07:05:15.3143949+00:00",
+  "retryAfter": null,
   "learnedOverrideSignal": null,
-  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "reason": "Defender or the ESRP installer scan blocked the binaries; resubmitting the same files fails again. Quarantine the package until the scanner verdict changes or upstream ships new binaries.",
   "packageIdentifier": "Microsoft.DSC",
   "packageVersion": "3.3.0",
   "evidence": [
