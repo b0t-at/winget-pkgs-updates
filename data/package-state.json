@@ -406,16 +406,16 @@
     "version": "0.2.0"
   },
   "AnInsomniacy.Aria2Next": {
-    "version": "3.1.2",
-    "description": "",
-    "manifestHash": "45A26A504F35C151DF6E42D7368DBC3A4938A116381CAAF3211DEBE3DB511E2C",
-    "state": "VALIDATION_PASSED",
     "validationCount": 1,
+    "version": "3.1.3",
+    "manifestHash": "515DC2878B3E27095F7943335630C0880668C9EFCF49FEF4C55796FFBA362A7C",
+    "description": "",
+    "state": "VALIDATION_FAILED",
+    "lastUpdated": "2026-12-01T08:47:15.4070939Z",
     "installerHashes": [
-      "94EDC284CD84DEC26A16AE9431378C5AB9E5CDE8011482566483F4F0CB20C03F",
-      "2D86BF8B6384EFBF70406B1E50BE05061A3CED4B653EBBB230D900C344AA301E"
-    ],
-    "lastUpdated": "2026-11-24T04:35:06.3024086Z"
+      "A60BA810E74D99AF122A86B4CDD6B034F29BFF791C2B39EF8101823A66AAAFB6",
+      "EFCD83FC5D04B0D2A2A0FA5F0CED5AD29F2D651744B3270237952D8DD67463EF"
+    ]
   },
   "Anki.Anki": {
     "description": "",
@@ -1746,15 +1746,15 @@
     "description": ""
   },
   "Crate-CI.Typos": {
-    "version": "1.52.2",
-    "installerHashes": [
-      "AB79036832CEA0F2A21AA947731D39512250CC0F7A6A2F6ADD26262738A8CC11"
-    ],
-    "validationCount": 3,
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "AB6D37CFAC55A0131C174CE2D957A03BD203A7B22D2D7401BCD6FFD8C2307A47",
+    "validationCount": 1,
+    "version": "1.53.0",
+    "manifestHash": "B1DB0746459FCBEB16028DBFE63CC09E64349F3458F8D4CD2BAEC29347728595",
     "description": "",
-    "lastUpdated": "2026-11-20T20:06:19.8122241Z"
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-01T08:47:15.5152845Z",
+    "installerHashes": [
+      "275D91F4F695CD26A1F296154E4073FF1EFBBE7EBBDD6D041ED5CD5DD96EBF1B"
+    ]
   },
   "creativeprojects.resticprofile": {
     "state": "VALIDATION_PASSED",
@@ -3610,15 +3610,15 @@
     ]
   },
   "Happ.Happ": {
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "36D8F1786307346313A3836AF9C5C7BAD4D809B551FE889DFDE140EEC76C1732",
     "validationCount": 1,
+    "version": "4.8.11",
+    "manifestHash": "D31B419F04C5E30A2146C8B89049FEDC4BB2C6D30B48D5C3EFA637DAB2991684",
     "description": "",
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-01T08:47:15.4904647Z",
     "installerHashes": [
-      "184595B3E10F7F102F405619DE2E7721EBFEA62AB768599E8069E6DB5F56D9F4"
-    ],
-    "version": "4.8.6",
-    "lastUpdated": "2026-11-25T04:55:56.4111702Z"
+      "BF454AB83EFC53E33BFA080030831A33ED66FCB22557E2247AC1015E2F4CE32B"
+    ]
   },
   "happycola233.tchMaterial-parser": {
     "state": "VALIDATION_PASSED",
@@ -8527,15 +8527,15 @@
     }
   },
   "sprout2000.LeafView": {
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "CEEBC96797F1F485C04C6EE3D55DEE48090856813BEAC773AE85012D32E37D0D"
-    ],
     "validationCount": 1,
-    "version": "4.5.5",
-    "lastUpdated": "2026-11-20T20:06:20.1312384Z",
+    "version": "4.5.7",
+    "manifestHash": "1E9840BC10B00A6EB9220256AEFA10A5FCB2E9ACF3BF732DE600C265C33C8F6E",
     "description": "",
-    "manifestHash": "25526D006E2AAF336A136B9B16BE73517F15FB8A68B8D25F94867527D7F578ED"
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-01T08:47:15.5518202Z",
+    "installerHashes": [
+      "A83C29F87D7E3AB8C8AB821A732838F6419D8E2B5F9421E554274B2E1E4677D6"
+    ]
   },
   "sqlectron.sqlectron-gui": {
     "manifestHash": "1E8EB925809A8B24F3B6A6B3D717AED88D0A03E7EB57C8CE6B2142D3860A809E",
@@ -9731,6 +9731,17 @@
     "version": "0.7.0",
     "description": "",
     "lastUpdated": "2026-10-10T01:55:12.0052846Z"
+  },
+  "VictorIX.BlenderLauncher": {
+    "validationCount": 1,
+    "version": "2.8.3",
+    "manifestHash": "F3E668C08ED57375D16647F82C18C6E74EB0A3795A803A0B9B5F6B59877107E4",
+    "description": "",
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-01T08:47:15.4586759Z",
+    "installerHashes": [
+      "BD33F73A54275E7CB3FEAFD3C28909B9B3128141EEA326C61A3C6E0E4C27D30A"
+    ]
   },
   "Vipre.IPVTest": {
     "description": "",
