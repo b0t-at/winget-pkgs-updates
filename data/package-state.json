@@ -2857,8 +2857,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.21",
-      "checkedAt": "2026-12-01T04:23:07.7155112Z"
+      "version": "0.5.22",
+      "checkedAt": "2026-12-01T20:21:27.388369Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -8767,8 +8767,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "checkedAt": "2026-11-30T20:17:14.461886Z",
-      "version": "1.30.0"
+      "version": "1.30.0",
+      "checkedAt": "2026-12-01T20:22:22.8020339Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
