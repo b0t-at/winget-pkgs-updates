@@ -7334,11 +7334,7 @@
     ],
     "manifestHash": "EBA980168086775749DFC25387CEF417C29917DB39BC0AD805A22F87E113D87A",
     "description": "",
-    "version": "0.32.1",
-    "openPr": {
-      "version": "0.32.1",
-      "checkedAt": "2026-11-05T12:21:43.2908938Z"
-    }
+    "version": "0.32.1"
   },
   "prsyahmi.WicHeic": {
     "manifestHash": "78CB170D9C1D781E9EDBC2274618750A1B91B86E41C20D0AAF02BDA005BD56FF",
