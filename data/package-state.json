@@ -4287,8 +4287,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-11-30T12:22:19.1977827Z",
-      "version": "2026.11.16"
+      "checkedAt": "2026-12-01T08:26:20.9576595Z",
+      "version": "2026.12.0"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -4677,8 +4677,8 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "version": "4.5.1",
-      "checkedAt": "2026-11-30T08:22:35.1921822Z"
+      "checkedAt": "2026-12-01T08:26:21.5207764Z",
+      "version": "4.5.1"
     }
   },
   "kmiya-culti.RLogin": {
