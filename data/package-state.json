@@ -423,7 +423,11 @@
     "manifestHash": "3A29314EFA7A2A595C85C00E61BC6080BE32A95365873895FF96CFC687F027B0",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "26.09.5"
+    "version": "26.09.5",
+    "openPr": {
+      "version": "26.09.5",
+      "checkedAt": "2026-12-02T20:21:03.1070297Z"
+    }
   },
   "ankitshuxe.Neko": {
     "installerHashes": [
@@ -2851,8 +2855,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.22",
-      "checkedAt": "2026-12-01T20:21:27.388369Z"
+      "version": "0.5.24",
+      "checkedAt": "2026-12-02T20:21:10.9120005Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -10162,11 +10166,7 @@
     "installerHashes": [
       "5681B4D39ABC31FA3333BA361E402B9F6C29A21BF0E3B2975C078993F801F92A"
     ],
-    "description": "",
-    "openPr": {
-      "version": "24.13",
-      "checkedAt": "2026-11-23T04:20:20.1128583Z"
-    }
+    "description": ""
   },
   "xssnick.TON-Torrent": {
     "state": "VALIDATION_PASSED",
