@@ -136,11 +136,7 @@
     "version": "1.0.0",
     "lastUpdated": "2026-11-20T20:06:19.587273Z",
     "description": "",
-    "manifestHash": "1E972B788DEB3CCD2DE087ABA6E781FE1BF60DD0E208A03F568825A01383C5B4",
-    "openPr": {
-      "version": "1.0.0",
-      "checkedAt": "2026-12-02T12:28:44.9445243Z"
-    }
+    "manifestHash": "1E972B788DEB3CCD2DE087ABA6E781FE1BF60DD0E208A03F568825A01383C5B4"
   },
   "AdGuard.dnsproxy": {
     "installerHashes": [
@@ -427,11 +423,7 @@
     "manifestHash": "47A54973E4834BA631C2139719B96A8915A457B394EEBD6991DF711477EDFD76",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "26.09.3",
-    "openPr": {
-      "version": "26.09.4",
-      "checkedAt": "2026-11-05T08:20:30.5004252Z"
-    }
+    "version": "26.09.3"
   },
   "ankitshuxe.Neko": {
     "installerHashes": [
@@ -1587,8 +1579,8 @@
     "validationCount": 1,
     "version": "1.0.48275",
     "openPr": {
-      "version": "1.17.0",
-      "checkedAt": "2026-11-19T00:30:05.2490746Z"
+      "version": "1.21.0",
+      "checkedAt": "2026-12-02T16:22:20.1435786Z"
     }
   },
   "ciromattia.KCC": {
@@ -3086,11 +3078,7 @@
     ],
     "manifestHash": "41EB31D43E807C1FF63C804D66670C415DC54F34AB64BB975F67990ADEFE9685",
     "description": "",
-    "version": "0.11.0",
-    "openPr": {
-      "checkedAt": "2026-10-28T00:42:16.6951187Z",
-      "version": "0.11.0"
-    }
+    "version": "0.11.0"
   },
   "garyttierney.me3": {
     "installerHashes": [
@@ -4112,11 +4100,7 @@
     "validationCount": 1,
     "description": "",
     "lastUpdated": "2026-06-04T22:15:30.5734589Z",
-    "manifestHash": "06EA63CBA95A079A2638DFF25282D03EB7E6B1FD2E589F9F80A37CDBF09C37BB",
-    "openPr": {
-      "version": "1.32.0",
-      "checkedAt": "2026-11-10T00:34:04.7369729Z"
-    }
+    "manifestHash": "06EA63CBA95A079A2638DFF25282D03EB7E6B1FD2E589F9F80A37CDBF09C37BB"
   },
   "IvanIsCoding.celq": {
     "manifestHash": "42D491CCDFD19697E9FF414D4C5D3BDE9928B6F5DE97ABFB627EC6EA8CB9AE32",
@@ -6485,11 +6469,7 @@
     "validationCount": 4,
     "manifestHash": "A84644C823FE162A009B350E7511BCE8ABDD97A7FFF4DA9AE772C135EAE1477B",
     "lastUpdated": "2026-11-20T20:06:18.8378873Z",
-    "state": "VALIDATION_PASSED",
-    "openPr": {
-      "checkedAt": "2026-11-21T00:36:25.5100677Z",
-      "version": "6.7.0"
-    }
+    "state": "VALIDATION_PASSED"
   },
   "OneWare.OneWareStudio": {
     "state": "VALIDATION_PASSED",
