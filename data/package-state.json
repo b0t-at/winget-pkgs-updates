@@ -572,15 +572,15 @@
     }
   },
   "argoproj.argocd": {
-    "state": "VALIDATION_FAILED",
-    "manifestHash": "E6950FEDEB02C1127A2DA9D92CE53DB5850DF7A1C38239AFA7A7BF0527DCE9E2",
-    "validationCount": 3,
+    "manifestHash": "CE2ACB92FE6C467F118C712837063D6C65B7A24BB5BE95D480AC40E9B58F9D62",
+    "lastUpdated": "2026-12-02T20:37:20.8585541Z",
+    "state": "VALIDATION_PASSED",
+    "version": "3.6.4",
     "description": "",
+    "validationCount": 1,
     "installerHashes": [
-      "E49CFC037BAC335932BFBB9E5FF62663A56082BB4255F8EE2C1583CC4E39D8C2"
-    ],
-    "version": "3.6.3",
-    "lastUpdated": "2026-11-26T01:25:41.6983677Z"
+      "E9D7B1177AAE4F15DEBCEBAEB6B0D9F089D8CB2F70FBF3EF63260F6D48BBC30A"
+    ]
   },
   "Arihant25.Chargle": {
     "description": "",
@@ -3074,15 +3074,15 @@
     "validationCount": 1
   },
   "Gardener.gardenlogin": {
-    "validationCount": 1,
+    "manifestHash": "EB3C5EAF75916756557D41B9FCD8DDCCF1B1B7A3AD430E31CE3FA5499C656992",
+    "lastUpdated": "2026-12-02T20:37:20.8791456Z",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-10-27T21:44:31.1295638Z",
-    "installerHashes": [
-      "60CEA3179712F7600BB44179FC4A414D55A6A8B320929068BD26D5171D065DA8"
-    ],
-    "manifestHash": "41EB31D43E807C1FF63C804D66670C415DC54F34AB64BB975F67990ADEFE9685",
+    "version": "0.12.0",
     "description": "",
-    "version": "0.11.0"
+    "validationCount": 1,
+    "installerHashes": [
+      "5F41EDE74C1A0A41453C0B29EADF96D9425744BAE4EA737F29B969F3534A180F"
+    ]
   },
   "garyttierney.me3": {
     "installerHashes": [
@@ -8204,14 +8204,14 @@
     "manifestHash": "01146AC6304B5932DBF46EDAE6E9011690D4EC5FD01F9537F1FB419C784A4C97"
   },
   "sikalabs.slr": {
-    "manifestHash": "3FBE79648B8E9EACADB22F69BB519E77D05A1D692222801BCB4271925A397759",
-    "lastUpdated": "2026-11-23T12:38:44.5777055Z",
-    "description": "",
-    "version": "0.53.1",
-    "validationCount": 1,
+    "manifestHash": "A16CBB452EBD92F50ED2BBA542107754AD4EF30F55B8519E2D9D0A64044C7C0E",
+    "lastUpdated": "2026-12-02T20:37:20.8206511Z",
     "state": "VALIDATION_PASSED",
+    "version": "0.54.0",
+    "description": "",
+    "validationCount": 1,
     "installerHashes": [
-      "C8740AEDA91159493661BF5362E16FD5344B184148C20E669A126988843E5755"
+      "35F60B7FEEB2A693C9522E485D4D3AAB802C89E21B8D21F731E410122DD640CE"
     ]
   },
   "sikalabs.slu": {
