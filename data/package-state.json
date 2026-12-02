@@ -848,13 +848,15 @@
     "validationCount": 1
   },
   "bcssov.IronyModManager": {
+    "lastUpdated": "2026-12-02T01:26:30.4087299Z",
     "description": "",
-    "installerHashes": "44F263D1DA7FA087B44599F4FBE84F8506A2B5BF3326D2FB90727621F3DC1F5C",
-    "lastUpdated": "2026-11-24T04:35:06.2636225Z",
-    "manifestHash": "0ED0E6710C4A601DF22496D4134B2DF980DC7339FD6925319FDF09CF3B6556D7",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1,
-    "version": "1.28.112"
+    "version": "1.28.113",
+    "manifestHash": "D42F17BE9B018219DC9C7FA32504B6AEF3645963BD32C23073E13ADB0C9A041B",
+    "installerHashes": [
+      "04EF0D703638CC31556E982945068CAD2FADD991B8B11E6C7205C41C4BAEB78F"
+    ],
+    "validationCount": 1
   },
   "bdash-app.bdash": {
     "installerHashes": [
@@ -2726,14 +2728,14 @@
     }
   },
   "Fangyuan025.Chaty": {
-    "version": "2.4.3",
-    "manifestHash": "74DEF323D3AF76CF83563CC94CA2FBEEE98218B836809D12ABADF54E43A7B4CF",
-    "installerHashes": [
-      "41FC1D62537BA5511B1E2189136C3F1F162F56A69F90F3CB168C75CAE0EAA12E"
-    ],
-    "lastUpdated": "2026-11-24T01:10:42.2689093Z",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-02T01:26:30.4797559Z",
     "description": "",
+    "state": "VALIDATION_PASSED",
+    "version": "2.4.4",
+    "manifestHash": "68801281E47E90C0AE1FE407C92DD3F302D9B2BFD34B06320FAE22E0AD71475A",
+    "installerHashes": [
+      "12A36B021EC576D102B718B2B544A05600E3DA68D57AD31D89FBA1516274E979"
+    ],
     "validationCount": 1
   },
   "Feho.LogNav": {
@@ -8141,15 +8143,15 @@
     }
   },
   "shakaran.whatly": {
-    "lastUpdated": "2026-10-12T01:58:15.6908926Z",
-    "validationCount": 1,
-    "installerHashes": [
-      "8BE7E0A12CA706B6E15FDFDE67BC95BDFC638E2D44955D4DE6726B5784A0B071"
-    ],
-    "manifestHash": "06CACD77F04058F8F15FDC5757158379116A7766F8A9E23A24EE136E9C81D467",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-02T01:26:30.4391087Z",
     "description": "",
-    "version": "7.6.6"
+    "state": "VALIDATION_PASSED",
+    "version": "7.6.7",
+    "manifestHash": "F8D2DAEA4FBE9885056BA8904DAB31D34E7013CF5BD813466F495E09742B8921",
+    "installerHashes": [
+      "0BE836FFB78A28DCBC2057903180EABC8DEE0ACEFB6B0E92CC3EB92B25963247"
+    ],
+    "validationCount": 1
   },
   "ShatteredChaos.FightPlanner": {
     "version": "3.3.34",
@@ -9045,17 +9047,17 @@
     ]
   },
   "TeraTermProject.teraterm5": {
-    "validationCount": 1,
-    "version": "5.7.0",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-02T01:26:30.4552147Z",
     "description": "",
+    "state": "VALIDATION_PASSED",
+    "version": "5.7.1",
+    "manifestHash": "2710E1327EDAA4C40ECC26165AFC4C82C73CD0325510BA5B910C07EA4EE5F5E8",
     "installerHashes": [
-      "19DFB8DF4FDCFA51EB7E35BA45B25E13B8910B024BCF385BD782BA5AC77A2670",
-      "67F890F112F4EED62873AD84461209E51BA183B0B8D09B7A8E58F359A510C47E",
-      "A105F1D46E2E064EF77328F6E071A2A328F2C83654F9D96A604AEAB576941FF5"
+      "88BF481C67E9DE7037A5E986E9F5F860F8C70832B456E936CAC6C593FDD37950",
+      "A091233B41AD3EBD2277892AD9EF077148F1720171AE225C041E895E573343FE",
+      "24F28F6D78C0346012F6F7B7AF71BCE882CD168F13B9A205E826E7002C5BA340"
     ],
-    "manifestHash": "101A50462A6E2BE19AFB17A21278EA44597559D970949753840897CFC30A7566",
-    "lastUpdated": "2026-10-01T16:55:22.8903554Z"
+    "validationCount": 1
   },
   "termio.soft-jp.com.TermioWin": {
     "version": "1.2.24",
