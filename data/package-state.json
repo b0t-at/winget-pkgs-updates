@@ -856,7 +856,11 @@
     "installerHashes": [
       "04EF0D703638CC31556E982945068CAD2FADD991B8B11E6C7205C41C4BAEB78F"
     ],
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "1.28.113",
+      "checkedAt": "2026-12-02T04:23:32.6529645Z"
+    }
   },
   "bdash-app.bdash": {
     "installerHashes": [
@@ -5441,7 +5445,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-01T00:50:22.0221222Z"
+      "checkedAt": "2026-12-02T04:23:47.3345198Z"
     }
   },
   "Microsoft.DSC": {
@@ -5551,7 +5555,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-01T00:50:40.7706417Z"
+      "checkedAt": "2026-12-02T04:23:47.8521254Z"
     }
   },
   "Microsoft.Wassette": {
@@ -9057,7 +9061,11 @@
       "A091233B41AD3EBD2277892AD9EF077148F1720171AE225C041E895E573343FE",
       "24F28F6D78C0346012F6F7B7AF71BCE882CD168F13B9A205E826E7002C5BA340"
     ],
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "5.7.1",
+      "checkedAt": "2026-12-02T04:23:50.9071671Z"
+    }
   },
   "termio.soft-jp.com.TermioWin": {
     "version": "1.2.24",
