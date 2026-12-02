@@ -138,8 +138,8 @@
     "description": "",
     "manifestHash": "1E972B788DEB3CCD2DE087ABA6E781FE1BF60DD0E208A03F568825A01383C5B4",
     "openPr": {
-      "checkedAt": "2026-12-01T12:28:44.2582456Z",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "checkedAt": "2026-12-02T12:28:44.9445243Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1771,8 +1771,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-12-01T12:28:49.1855692Z",
-      "version": "0.35.0"
+      "version": "0.35.0",
+      "checkedAt": "2026-12-02T12:28:49.9910178Z"
     }
   },
   "CrewHaus.CLI": {
@@ -4289,8 +4289,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-01T08:26:20.9576595Z",
-      "version": "2026.12.0"
+      "version": "2026.12.1",
+      "checkedAt": "2026-12-02T12:28:57.8127568Z"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -4679,8 +4679,8 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "checkedAt": "2026-12-01T08:26:21.5207764Z",
-      "version": "4.5.1"
+      "version": "4.5.1",
+      "checkedAt": "2026-12-02T12:28:58.3125796Z"
     }
   },
   "kmiya-culti.RLogin": {
@@ -8606,8 +8606,8 @@
   },
   "Starpine.Screenbox": {
     "openPr": {
-      "checkedAt": "2026-10-26T08:36:53.5383289Z",
-      "version": "0.24.0"
+      "version": "0.25.0",
+      "checkedAt": "2026-12-02T12:29:46.2050539Z"
     }
   },
   "SteamDatabase.SteamTokenDumper": {
