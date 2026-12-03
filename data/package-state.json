@@ -3841,15 +3841,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "manifestHash": "949CC6E4C06198B76C1219C32FE876978083029F149B6913FE0A5C8E1A03785E",
-    "description": "",
-    "lastUpdated": "2026-12-03T08:52:14.7316691Z",
-    "version": "3.204.1",
+    "manifestHash": "84D06E3365786D5FA88EE99C4D9744E1BDEC792E3A533C7D443A886E26E316BC",
+    "lastUpdated": "2026-12-03T16:36:32.0369389Z",
     "installerHashes": [
-      "256D3F82F3E760CC8DAF90BD19E6D48CA4A30F7D0F935F2AEEF03993E5D88D96"
-    ]
+      "A561DA7ABE128340358065D6FA2A8CE13F220C5DC3A534E5B2A2BFBBEF53154D"
+    ],
+    "version": "3.206.1",
+    "description": "",
+    "validationCount": 1
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
