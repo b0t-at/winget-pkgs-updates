@@ -4553,11 +4553,7 @@
     "manifestHash": "1B7D562145110A2AB4483E50909945476B8ED7491B1F57E8408A373E465946E7",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "18.1.1",
-    "openPr": {
-      "checkedAt": "2026-11-20T14:26:26.9614069Z",
-      "version": "18.1.11"
-    }
+    "version": "18.1.1"
   },
   "KellyBrazil.jc": {
     "validationCount": 1,
@@ -4915,11 +4911,7 @@
     "version": "2.20.1",
     "lastUpdated": "2026-11-20T20:06:18.8622425Z",
     "description": "",
-    "manifestHash": "30DE11FA0A5FEAB9F085844F34D12C9306443E660C1C3B31A03DFE070EC557DB",
-    "openPr": {
-      "version": "2.20.1",
-      "checkedAt": "2026-11-20T20:31:10.0168727Z"
-    }
+    "manifestHash": "30DE11FA0A5FEAB9F085844F34D12C9306443E660C1C3B31A03DFE070EC557DB"
   },
   "LocalStack.localstack-cli": {
     "description": "",
@@ -8752,7 +8744,7 @@
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
       "version": "1.30.0",
-      "checkedAt": "2026-12-01T20:22:22.8020339Z"
+      "checkedAt": "2026-12-03T00:48:11.0284913Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
