@@ -1134,11 +1134,7 @@
     "state": "VALIDATION_PASSED",
     "lastUpdated": "2026-08-20T01:39:37.5367635Z",
     "validationCount": 1,
-    "version": "0.6.3",
-    "openPr": {
-      "checkedAt": "2026-09-07T12:34:22.3889503Z",
-      "version": "0.6.3"
-    }
+    "version": "0.6.3"
   },
   "BlackwellSystems.agent-lsp": {
     "state": "VALIDATION_PASSED",
@@ -1357,7 +1353,11 @@
     "description": "",
     "manifestHash": "DA04603992213FF5864C537ED732442AFFD28DCD1F819195B66C26F02EAC4C41",
     "version": "1.2.4",
-    "lastUpdated": "2026-12-02T12:44:11.5221218Z"
+    "lastUpdated": "2026-12-02T12:44:11.5221218Z",
+    "openPr": {
+      "version": "1.2.3",
+      "checkedAt": "2026-12-03T16:24:46.2259677Z"
+    }
   },
   "CargoLambda.CargoLambda": {
     "manifestHash": "B8DD0B022742F2371ED57474DE9FEE6CB654CD7DD96A113241259E85D6F5ABF3",
@@ -3355,7 +3355,11 @@
     "validationCount": 1,
     "version": "15.35.0",
     "description": "",
-    "manifestHash": "399116DDFF578D0A865D012D665D283E23F8840C5795D1B6588D283E239F056C"
+    "manifestHash": "399116DDFF578D0A865D012D665D283E23F8840C5795D1B6588D283E239F056C",
+    "openPr": {
+      "version": "15.38.1",
+      "checkedAt": "2026-12-03T16:23:37.4881551Z"
+    }
   },
   "Google.IAPDesktop": {
     "manifestHash": "984364546E78C0E39AE2B7CE7B130C1FF5490B22430DBDE00CED34C77FC37DE3",
@@ -7176,7 +7180,11 @@
     "manifestHash": "878CDB880AE2ABE4E99C90C07BB026A461BE063A617F0FA3A355CEACFC84198D",
     "version": "12.23.0",
     "lastUpdated": "2026-11-24T08:44:06.2158649Z",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "version": "12.26.0",
+      "checkedAt": "2026-12-03T16:23:40.4441663Z"
+    }
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
