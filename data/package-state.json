@@ -3838,14 +3838,14 @@
   },
   "holland-built.Bloxsmith": {
     "validationCount": 1,
-    "installerHashes": [
-      "F814749AA1A6517265B41D1EC37A6642F10771754C6CA6775460A730F6E8158F"
-    ],
     "state": "VALIDATION_PASSED",
+    "manifestHash": "949CC6E4C06198B76C1219C32FE876978083029F149B6913FE0A5C8E1A03785E",
     "description": "",
-    "manifestHash": "F627DD85567C512CB91B3DFC91E898997543742B00ECC01DCA2E11A1A2636F49",
-    "version": "3.200.1",
-    "lastUpdated": "2026-12-02T12:44:11.5520522Z"
+    "lastUpdated": "2026-12-03T08:52:14.7316691Z",
+    "version": "3.204.1",
+    "installerHashes": [
+      "256D3F82F3E760CC8DAF90BD19E6D48CA4A30F7D0F935F2AEEF03993E5D88D96"
+    ]
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -4038,16 +4038,16 @@
     }
   },
   "Infracost.Infracost": {
-    "manifestHash": "2ED249F18C3F4B4D3BF554431FA543888EBDF6DBBCFD067A6C77167855986111",
     "validationCount": 1,
-    "lastUpdated": "2026-11-27T20:43:44.5650047Z",
     "state": "VALIDATION_PASSED",
-    "version": "0.10.51",
+    "manifestHash": "B0456358A921A70DCAB89558EFAC76422B8E85A34BCB26A25F7520BC3C203A33",
+    "description": "",
+    "lastUpdated": "2026-12-03T08:52:14.7449239Z",
+    "version": "0.10.52",
     "installerHashes": [
-      "F2B6D290D8E4214BFB23ED3B7FD85324DFE0552C689B1920FF0F7F70D374DD9D",
-      "17D41EDA4C96C5166DE3AD09B0646C29AC9C6397425E6EBAD092E57A52C72513"
-    ],
-    "description": ""
+      "189717DC9970BC7095CD715F5D24270E099389971DE2D453843F80C4A448B66C",
+      "5E465DD89EEB7EECF560031DE1137376838883629D53C39D16B08D4465EB47E7"
+    ]
   },
   "Inkle.Inky": {
     "lastUpdated": "2026-08-18T01:43:26.3502487Z",
@@ -7670,14 +7670,14 @@
   },
   "rizukirr.apic-gui": {
     "validationCount": 1,
-    "lastUpdated": "2026-08-29T17:06:32.8982446Z",
-    "description": "",
-    "installerHashes": [
-      "3C1C234A838BE73EC9D2AE9816E6FA7E89BB5ED98E9B7B573787E1907D6B5D87"
-    ],
-    "manifestHash": "1E86392822FC30BDBC4D49D02098E9F520CE06A82F416C3170A97A4B406E83F5",
     "state": "VALIDATION_PASSED",
-    "version": "0.5.1"
+    "manifestHash": "52E0891108F384C32D67DF47127857A890A898C101A90FEE59D521307D5DD4CC",
+    "description": "",
+    "lastUpdated": "2026-12-03T08:52:14.7142008Z",
+    "version": "1.2.1",
+    "installerHashes": [
+      "90361AC04785A0ED7E55D3AF2CA814AEAA25A181CACC55EE73E32FFED42ED345"
+    ]
   },
   "Rnwood.Smtp4dev": {
     "state": "VALIDATION_PASSED",
@@ -9869,16 +9869,16 @@
     "lastUpdated": "2026-08-16T17:10:10.9168706Z"
   },
   "WebCodr.jwtd": {
-    "description": "",
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "ED2B8BF17192AD4E818AF3FCF9E93C6B17FD53C3491AC6C3C0F96EF19E20EAC3",
-    "installerHashes": [
-      "2329B16082C358853815CBE1B24A4C5A1BE0D5A80FAA273FBD5AC124D2D0C624",
-      "7EB61CD57297BF0317270725DC76980B114471058C2F8ECEAA61DF8C19415AD8"
-    ],
     "validationCount": 1,
-    "version": "5.10.0",
-    "lastUpdated": "2026-12-02T08:37:59.1931137Z"
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "50CE493FF541C2DEF5530FCDDE9074AF2A850525853027D5A556B3A1735CE668",
+    "description": "",
+    "lastUpdated": "2026-12-03T08:52:14.7694516Z",
+    "version": "5.11.0",
+    "installerHashes": [
+      "6324E3A3157C9922E2B2597B56A12F9C019BB6604A160291173D096DFD8DF3F2",
+      "13E7BC7253824A4BF784A00DC26E7DFD6A7901C7CA2B0CDB33EFD57761206783"
+    ]
   },
   "webosbrew.webOSDevManager": {
     "description": "",
@@ -10154,15 +10154,15 @@
     "version": "0.25.0"
   },
   "xpipe-io.xpipe.portable": {
-    "version": "24.13",
-    "manifestHash": "FB27AA2FC1120698EA7751657699BC16F4F51E0274403ABA82AC57F7AEF30A75",
-    "lastUpdated": "2026-11-23T01:04:04.729323Z",
-    "state": "VALIDATION_PASSED",
     "validationCount": 1,
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "F955BF27CDB6E2C5DEAE6427D4D86D9F9F24F9B239DF4F58013E4FFAA6475F9A",
+    "description": "",
+    "lastUpdated": "2026-12-03T08:52:14.6568546Z",
+    "version": "24.14",
     "installerHashes": [
-      "5681B4D39ABC31FA3333BA361E402B9F6C29A21BF0E3B2975C078993F801F92A"
-    ],
-    "description": ""
+      "370DA0CEEDF31D69676B3B793C95DE6B53E641E950E8C835B0AB9F9C54C2F32A"
+    ]
   },
   "xssnick.TON-Torrent": {
     "state": "VALIDATION_PASSED",
