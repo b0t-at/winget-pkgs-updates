@@ -1078,19 +1078,15 @@
     "state": "VALIDATION_PASSED"
   },
   "BirdNETTeam.BirdNETLive": {
-    "lastUpdated": "2026-08-17T17:04:35.0641504Z",
-    "description": "",
-    "installerHashes": [
-      "BA368E88882FD437A269D3E780C94BE762D17BE7BDAEEEF6F5EDCE872F4A486C"
-    ],
-    "validationCount": 1,
-    "manifestHash": "5053499624EE2A985584F4995536A1030EBBD69070D1009E8F745B44ED056D03",
-    "version": "1.1.2",
+    "version": "1.4.0",
+    "lastUpdated": "2026-12-03T01:19:13.9425095Z",
     "state": "VALIDATION_PASSED",
-    "openPr": {
-      "version": "1.3.0",
-      "checkedAt": "2026-11-02T16:19:04.2020757Z"
-    }
+    "description": "",
+    "manifestHash": "77274C7D4EFCD32572DEE7BE38EB6EE14FA49C2ADABD22606E9CADEA48F5F486",
+    "installerHashes": [
+      "1646CAE0D1F6555D6F4E107C969E4E8F326A0B065F18F2224A1A74936AD789F6"
+    ],
+    "validationCount": 1
   },
   "Bitcraze.cfcli": {
     "description": "",
@@ -1492,15 +1488,15 @@
     }
   },
   "ChiaNetwork.GUIforChiaBlockchain": {
-    "version": "2.7.5",
-    "validationCount": 1,
-    "description": "",
-    "manifestHash": "51FF6E7905A67306A6DAFBC803C8896AD5BFB94D9F45484BBBC6829B6925BEC6",
+    "version": "2.7.6",
+    "lastUpdated": "2026-12-03T01:19:13.8473577Z",
     "state": "VALIDATION_PASSED",
+    "description": "",
+    "manifestHash": "E5DCA2311DDF06E4B927CB12B212FFB5D64578D67A4FC58E317ACFA82BD70F4F",
     "installerHashes": [
-      "E4B3AF4375CDA715B66B46DFA5C3D0EDF1FF0E24F2B40E981C96393E5E0FABB3"
+      "2749B1089DA6AAE98E8ACA1685388B225812BED821B81EFCD1807F54122A5045"
     ],
-    "lastUpdated": "2026-10-20T01:14:16.4716659Z"
+    "validationCount": 1
   },
   "ChristopherHotchkiss.SkylanderPortalController": {
     "lastUpdated": "2026-08-16T21:14:49.0140175Z",
@@ -3063,14 +3059,14 @@
     "manifestHash": "EFB8FAEAFB225E96D1924106515C4DDAFA8CD75EA456012FADD2A624ADA7D96B"
   },
   "Gardener.gardenctl": {
-    "installerHashes": [
-      "4CA245E2658118E6627C12C93191FB6D0B98A56BF017273ED2FA98F6A3258D3F"
-    ],
+    "version": "2.20.0",
+    "lastUpdated": "2026-12-03T01:19:14.0197216Z",
     "state": "VALIDATION_PASSED",
     "description": "",
-    "version": "2.19.1",
-    "lastUpdated": "2026-11-05T20:45:37.9151608Z",
-    "manifestHash": "66A1E1DE4265285AE7EE7FEF16515E7574B320368FEAA65B920AA25469755E96",
+    "manifestHash": "68829AF43448C4A335357E056549C486FF3C02E2E242C700994B269621A75B58",
+    "installerHashes": [
+      "F61A9FDAEAB64AF7FEBF54A7793761C4AC7BA6716ABDA6A0829AA3A30889329B"
+    ],
     "validationCount": 1
   },
   "Gardener.gardenlogin": {
@@ -4902,16 +4898,16 @@
     "description": ""
   },
   "LiveKit.LiveKitCLI": {
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "610C9A084059776C4984723BEBA3D8A29ABCF255119747C4311B8AF6377E84B8",
-      "129807CA3622E3DC8F878CD6E83E6C7E6AF211CD9592BA3D28839AE69215FC98"
-    ],
-    "validationCount": 1,
-    "version": "2.20.1",
-    "lastUpdated": "2026-11-20T20:06:18.8622425Z",
     "description": "",
-    "manifestHash": "30DE11FA0A5FEAB9F085844F34D12C9306443E660C1C3B31A03DFE070EC557DB"
+    "installerHashes": [
+      "1339B99077C565F2D713CAAC3342956BCA94357AB8D56AB2C6196A6C60CDCB9A",
+      "BD40AAE1786E2130A78EA9F8404C5DFD2CFE8E53827E6C08B717960BC70A8A24"
+    ],
+    "lastUpdated": "2026-12-03T01:19:13.9889005Z",
+    "manifestHash": "57B5DB680EE9575927E4636F53CC48FC8A7366CC3C464F87322BF4C6D8529C8D",
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1,
+    "version": "2.20.2"
   },
   "LocalStack.localstack-cli": {
     "description": "",
@@ -6455,15 +6451,15 @@
     "version": "1.13.0"
   },
   "OneKey.OneKey": {
+    "version": "6.8.0",
+    "lastUpdated": "2026-12-03T01:19:13.9704522Z",
+    "state": "VALIDATION_PASSED",
     "description": "",
+    "manifestHash": "6B91391CF3750DC354864E69C65D6E8464109B009327CBE6BCD55B8500145669",
     "installerHashes": [
-      "7FF639C8BECFC88237D982CEA552F44DBC132B3EC1EBDD91186E76056A22660A"
+      "007FBF19F0658B3386D69F7197A377185B4942F9038F92738A29F8A4B2096D01"
     ],
-    "version": "6.7.0",
-    "validationCount": 4,
-    "manifestHash": "A84644C823FE162A009B350E7511BCE8ABDD97A7FFF4DA9AE772C135EAE1477B",
-    "lastUpdated": "2026-11-20T20:06:18.8378873Z",
-    "state": "VALIDATION_PASSED"
+    "validationCount": 1
   },
   "OneWare.OneWareStudio": {
     "state": "VALIDATION_PASSED",
