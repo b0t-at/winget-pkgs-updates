@@ -1583,8 +1583,8 @@
     "validationCount": 1,
     "version": "1.0.48275",
     "openPr": {
-      "version": "1.21.0",
-      "checkedAt": "2026-12-02T16:22:20.1435786Z"
+      "checkedAt": "2026-12-03T20:20:04.960502Z",
+      "version": "1.22.0"
     }
   },
   "ciromattia.KCC": {
@@ -2839,8 +2839,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.3.8",
-      "checkedAt": "2026-12-03T12:29:00.8710734Z"
+      "checkedAt": "2026-12-03T20:20:10.0628932Z",
+      "version": "3.3.9"
     }
   },
   "Fly-io.flyctl": {
@@ -2855,8 +2855,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.24",
-      "checkedAt": "2026-12-02T20:21:10.9120005Z"
+      "checkedAt": "2026-12-03T20:20:10.5818696Z",
+      "version": "0.5.26"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -4365,8 +4365,8 @@
     "lastUpdated": "2026-08-06T14:10:17.3921348Z",
     "manifestHash": "1E843D90602194E32EF0F84E333BE9BC20D09621BCA43AA304BDA7952A621BAB",
     "openPr": {
-      "checkedAt": "2026-11-20T14:26:26.4814739Z",
-      "version": "0.47.1"
+      "checkedAt": "2026-12-03T20:20:14.381709Z",
+      "version": "0.48.0"
     }
   },
   "jmrplens.gitlab-mcp-server": {
@@ -6716,11 +6716,7 @@
     "description": "",
     "lastUpdated": "2026-10-15T20:57:38.017868Z",
     "state": "VALIDATION_PASSED",
-    "version": "0.28.0",
-    "openPr": {
-      "version": "0.28.0",
-      "checkedAt": "2026-10-17T00:51:33.2719206Z"
-    }
+    "version": "0.28.0"
   },
   "OpenTofu.Tofu": {
     "manifestHash": "571C3ED5E5775EFCB2225E378FDD973CB373B3D587751A8300B766463D11CB2D",
@@ -8708,8 +8704,8 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "version": "1.55.15",
-      "checkedAt": "2026-11-24T20:14:36.6742303Z"
+      "checkedAt": "2026-12-03T20:21:05.7915932Z",
+      "version": "1.55.19"
     }
   },
   "stuncloud.uwscr": {
