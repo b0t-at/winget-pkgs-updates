@@ -1764,7 +1764,7 @@
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
       "version": "0.35.0",
-      "checkedAt": "2026-12-02T12:28:49.9910178Z"
+      "checkedAt": "2026-12-03T12:28:57.5765554Z"
     }
   },
   "CrewHaus.CLI": {
@@ -2839,8 +2839,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.3.7",
-      "checkedAt": "2026-12-01T00:50:18.1628085Z"
+      "version": "3.3.8",
+      "checkedAt": "2026-12-03T12:29:00.8710734Z"
     }
   },
   "Fly-io.flyctl": {
@@ -4662,7 +4662,7 @@
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
       "version": "4.5.1",
-      "checkedAt": "2026-12-02T12:28:58.3125796Z"
+      "checkedAt": "2026-12-03T12:29:05.1724557Z"
     }
   },
   "kmiya-culti.RLogin": {
