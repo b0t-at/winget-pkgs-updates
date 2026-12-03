@@ -136,7 +136,11 @@
     ],
     "manifestHash": "B834C5A1F3F32C056FB9596089C4C4977C8445CC06F8593D7A37D2211A5F35DA",
     "lastUpdated": "2026-12-03T04:41:41.4911159Z",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "version": "1.0.1",
+      "checkedAt": "2026-12-03T08:25:39.0469275Z"
+    }
   },
   "AdGuard.dnsproxy": {
     "installerHashes": [
@@ -4267,8 +4271,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "version": "2026.12.1",
-      "checkedAt": "2026-12-02T12:28:57.8127568Z"
+      "version": "2026.12.2",
+      "checkedAt": "2026-12-03T08:26:23.3828256Z"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -4549,7 +4553,11 @@
     "manifestHash": "1B7D562145110A2AB4483E50909945476B8ED7491B1F57E8408A373E465946E7",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "18.1.1"
+    "version": "18.1.1",
+    "openPr": {
+      "version": "18.1.12",
+      "checkedAt": "2026-12-03T08:26:24.4227326Z"
+    }
   },
   "KellyBrazil.jc": {
     "validationCount": 1,
@@ -5415,7 +5423,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-02T04:23:47.3345198Z"
+      "checkedAt": "2026-12-03T08:26:24.8755319Z"
     }
   },
   "Microsoft.DSC": {
@@ -5525,7 +5533,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-02T04:23:47.8521254Z"
+      "checkedAt": "2026-12-03T08:26:25.4779552Z"
     }
   },
   "Microsoft.Wassette": {
@@ -9030,7 +9038,7 @@
     "validationCount": 1,
     "openPr": {
       "version": "5.7.1",
-      "checkedAt": "2026-12-02T04:23:50.9071671Z"
+      "checkedAt": "2026-12-03T08:26:29.2540102Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
@@ -9686,7 +9694,7 @@
     "version": "1.4.2",
     "openPr": {
       "version": "1.5.2",
-      "checkedAt": "2026-12-02T08:26:04.6969223Z"
+      "checkedAt": "2026-12-03T08:26:32.7877842Z"
     }
   },
   "venipa.ytmdesktop": {
