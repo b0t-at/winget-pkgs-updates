@@ -685,8 +685,8 @@
       "90139843007D028966DC761177BBE689FB29459D50E8E4EC903F99BB2CC02FC1"
     ],
     "openPr": {
-      "checkedAt": "2026-11-27T20:16:07.9223802Z",
-      "version": "1.4.91"
+      "checkedAt": "2026-12-04T16:20:08.7438257Z",
+      "version": "1.4.92"
     }
   },
   "AtaraxyLabs.sem": {
@@ -1757,8 +1757,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "version": "0.35.0",
-      "checkedAt": "2026-12-03T12:28:57.5765554Z"
+      "checkedAt": "2026-12-04T16:18:55.736172Z",
+      "version": "0.35.0"
     }
   },
   "CrewHaus.CLI": {
@@ -2463,11 +2463,7 @@
     "version": "3.3.4",
     "state": "VALIDATION_PASSED",
     "validationCount": 6,
-    "manifestHash": "3630B6D855E126CB037364A230066995072C9BC084F34B2B02B24165B9EBEB41",
-    "openPr": {
-      "version": "3.3.4",
-      "checkedAt": "2026-11-20T20:30:14.4719822Z"
-    }
+    "manifestHash": "3630B6D855E126CB037364A230066995072C9BC084F34B2B02B24165B9EBEB41"
   },
   "ErichDonahue.SpinnerforDiscogs": {
     "state": "VALIDATION_PASSED",
@@ -4655,8 +4651,8 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "version": "4.5.1",
-      "checkedAt": "2026-12-03T12:29:05.1724557Z"
+      "checkedAt": "2026-12-04T16:19:05.7601822Z",
+      "version": "4.5.1"
     }
   },
   "kmiya-culti.RLogin": {
