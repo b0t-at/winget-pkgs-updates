@@ -2356,11 +2356,7 @@
     "version": "0.232.0",
     "lastUpdated": "2026-11-20T20:06:19.2553249Z",
     "description": "",
-    "manifestHash": "4455B3C9BCA74C0647B4124B0A16B00CB09B4E894A13243A11A418CD4E077C4B",
-    "openPr": {
-      "version": "0.232.0",
-      "checkedAt": "2026-11-20T20:30:14.0057289Z"
-    }
+    "manifestHash": "4455B3C9BCA74C0647B4124B0A16B00CB09B4E894A13243A11A418CD4E077C4B"
   },
   "electerm.electerm": {
     "lastUpdated": "2026-08-06T10:56:40.3920689Z",
@@ -8763,7 +8759,7 @@
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
       "version": "1.30.0",
-      "checkedAt": "2026-12-03T00:48:11.0284913Z"
+      "checkedAt": "2026-12-04T00:55:57.3122884Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
