@@ -1370,14 +1370,14 @@
   },
   "CarthageSoftware.Mago": {
     "description": "",
-    "manifestHash": "D105ECAAFB20173414455644C1F4FD736084C5BA13F9337C60CA2B1213B40ADF",
-    "lastUpdated": "2026-11-30T20:46:30.0060717Z",
-    "validationCount": 1,
+    "version": "1.63.2",
     "installerHashes": [
-      "5C1411368497BD8DB30C8BD8CAB2FE05352F5E6A9AB984CD8EBA285D659B33EB"
+      "F5B1371251D770A626542873E6DA54F840B840EBCA6AF4F6B1B29B7178102926"
     ],
-    "version": "1.62.0",
-    "state": "VALIDATION_PASSED"
+    "validationCount": 1,
+    "lastUpdated": "2026-12-04T08:41:44.6699915Z",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "74D443FF4D3F03A545C58DA71B1FC998B2DEEED60EED8F654BBED2594D0244F3"
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -4205,12 +4205,12 @@
     "version": "5.2.4"
   },
   "JanProchazka.dbgate": {
-    "lastUpdated": "2026-12-03T20:49:55.6012343Z",
+    "lastUpdated": "2026-12-04T08:41:44.7353021Z",
     "description": "",
     "manifestHash": "C2118138FD17A55DE92D3AAC0650ECB37C522648C1D3E4272B210BC64BB8B76A",
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "version": "7.3.7",
-    "validationCount": 1,
+    "validationCount": 2,
     "installerHashes": [
       "A1929F16048FCE6D6F7D44A7A4E0FAB90BEC8C1B0E1B6157679A25FDF570C4F0",
       "68DCF0E4B10AAD2B2337C12A10C44056BA8887CF6A46DA87161B701852D60060",
@@ -4565,15 +4565,15 @@
     "manifestHash": "E337D31194DC262BD749953DC26C6BFACBD02D0059B32FCA8B2569DE89179D58"
   },
   "KellyElton.Max.Backup": {
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-08-22T12:51:56.3902863Z",
+    "description": "",
+    "version": "0.2.35",
     "installerHashes": [
-      "2A14B5381D67945D91696FAE69FAE8BF986147408857B26C5DB333EBCC63F59A"
+      "6B94539C8903404F60496ADBA1844F4833C90FE4347AE457F997391B1C503DD9"
     ],
     "validationCount": 1,
-    "manifestHash": "D58A6888CFF79B3F7BA09ADE8979C3D830B3A9868D0C14034DB12915EAD99208",
-    "version": "0.2.32",
-    "description": ""
+    "lastUpdated": "2026-12-04T08:41:44.7193099Z",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "97E3B63CB2BA1A409A286C78D53D8B07F6D7807DC5A0B100E43F490FA3884D8C"
   },
   "Kesomannen.Gale": {
     "version": "1.21.0",
