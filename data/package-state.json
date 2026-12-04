@@ -1347,7 +1347,11 @@
     "validationCount": 1,
     "manifestHash": "1B5ECCC78B9CC5E4DF9AA68E4510E4A72E3B4291480EFB4131EFA936FC5F1CB1",
     "lastUpdated": "2026-12-04T01:29:07.9654862Z",
-    "version": "1.2.4"
+    "version": "1.2.4",
+    "openPr": {
+      "version": "1.2.4",
+      "checkedAt": "2026-12-04T08:20:20.6074023Z"
+    }
   },
   "CargoLambda.CargoLambda": {
     "manifestHash": "B8DD0B022742F2371ED57474DE9FEE6CB654CD7DD96A113241259E85D6F5ABF3",
