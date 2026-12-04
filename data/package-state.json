@@ -3019,16 +3019,16 @@
     }
   },
   "GAM-Team.gam.Portable": {
-    "manifestHash": "A44DFEA7EBCB72FC56770CB9F8A644509B70C72A3E2C56A75F869A4C687DA89D",
+    "version": "7.53.04",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-02T17:02:46.4019274Z",
+    "lastUpdated": "2026-12-04T12:43:08.8545238Z",
+    "manifestHash": "7C8D8D4B2B1822BA8C365DC1D1237386D4DE3A35D71A4476D6CA5E2B00049177",
     "installerHashes": [
-      "C5A0B5AD9AF9B3A23F37B12B3EC70E47DCD6DBDA188FE3E940520E44E81BFEE3",
-      "513F22A62E768EFDC9A30759C2471E5AF13381B47035C0650A2225EF5ADF5644"
+      "B89D9B5F10E644A537A8322FB139454F39F6EDF5517AAC998995A77A08FFDF99",
+      "749F5F152B21B4CBEF8BF329497B1529B49B5E4F34E5C18335C1E5C1CC6EF2E7"
     ],
-    "version": "7.53.03",
-    "description": "",
-    "validationCount": 1
+    "description": ""
   },
   "GAM-Team.GotYourBack": {
     "description": "",
@@ -3776,15 +3776,15 @@
     "state": "VALIDATION_PASSED"
   },
   "HiroyukiFuruno.katana-desktop": {
-    "lastUpdated": "2026-08-26T17:03:52.1051721Z",
-    "version": "0.22.41",
+    "version": "0.22.48",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "description": "",
-    "manifestHash": "7A0AB54DD8FE5CDD704D9B42AD2339955148C805043A7B7F89E5828C956EAEC3",
+    "lastUpdated": "2026-12-04T12:43:08.830126Z",
+    "manifestHash": "E94803507E521F326231C8DB73D41874A45B69DADB7E102F2BA173A86F56B9CE",
     "installerHashes": [
-      "3653767B1350890D9D94847F7DCC1A3F7748C3B21E16BF38916AE7BEA7F2A7D9"
+      "52101B4C66E14DA235D1AE39BC3E2BE7E7FC639DA0A1EA2A30A5A7AEA24AB664"
     ],
-    "validationCount": 1
+    "description": ""
   },
   "HishamMedhat.PortPeek": {
     "lastUpdated": "2026-08-19T17:46:50.1862956Z",
@@ -8376,14 +8376,14 @@
     "version": "3.30.103"
   },
   "Snyk.Snyk": {
-    "version": "1.1309.0",
-    "manifestHash": "77BC8EEAF2E894E7B60FB32887485D8D9DE6B9B64DEB705DBD23CD2FB370B867",
-    "installerHashes": [
-      "659F2BB5E86A2F72E0EC880EAB57B841B251FE58EF18A50733ED86C705F14CF1"
-    ],
-    "lastUpdated": "2026-11-20T11:53:50.6836665Z",
+    "version": "1.1309.1",
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-04T12:43:08.7819208Z",
+    "manifestHash": "172F9ACD3445E669C7BFACBD054F6CAA30BBB73D3F3A58F52039CC69222F0BAB",
+    "installerHashes": [
+      "A9E5124A5B97484280D9F84891D331EB01F08B94D2AB4868CEDA9A96A3D16627"
+    ],
     "description": ""
   },
   "soldforaloss.DevHUD": {
