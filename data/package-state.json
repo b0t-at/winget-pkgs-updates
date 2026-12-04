@@ -233,15 +233,15 @@
   },
   "aimotrens.impulsar": {
     "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-04T20:48:21.0265041Z",
     "installerHashes": [
-      "2AEA84501BC5BECA988BC21AD1188513E36174052D53FD4ADB672891EDC161AB",
-      "5E048978C471B1758B8F22677B9C9C2D96BDDB4950AADA36AD6E8288D555997E"
+      "13901C1DB5B041947D347F1B6F1629DADB20B39412EA18A4CEE2875BE773DC96",
+      "367215D987B92FA39FD69380EB51D4BF4CB39786A235F8B530FEBBC79531AB43"
     ],
-    "validationCount": 2,
-    "version": "0.19.16",
-    "lastUpdated": "2026-11-21T08:35:45.343938Z",
+    "manifestHash": "97037393D7F635946F96529C68056D999DCF0485B4C4F032F628A202EB4E4495",
+    "validationCount": 1,
     "description": "",
-    "manifestHash": "62C4085E7154F71F73D513F7B22D7C0C13CAC07B33C99E599084961AAE4613F5"
+    "version": "0.19.17"
   },
   "alegauss.ClaudeCodeTray": {
     "validationCount": 1,
@@ -1120,12 +1120,12 @@
     "manifestHash": "26D0A7F49641079F26377A9289FD7FA7C221A1EF6A551341C94C0ED0FCC671EE"
   },
   "bkryza.clang-uml": {
-    "lastUpdated": "2026-12-03T20:49:55.7379892Z",
+    "lastUpdated": "2026-12-04T20:48:21.0764128Z",
     "description": "",
     "manifestHash": "00B8B72C0A4A342B705A653AB38F316042AD8F3A058CFD06E628D12E48541927",
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "version": "0.7.0",
-    "validationCount": 1,
+    "validationCount": 2,
     "installerHashes": [
       "43FA528160C4B0CCF01F68EDDB44502E5DEDC22C0A8F90E35DCE6AC6A06B648D"
     ]
@@ -2905,15 +2905,15 @@
     "version": "7.3.5"
   },
   "FOSSA.FOSSA-cli": {
-    "manifestHash": "1B909BF0F5D33F1F5DB7C84AF9A7B8A8115AE399484D6EE64DE05D490D03E45B",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-02T17:02:46.3784672Z",
+    "lastUpdated": "2026-12-04T20:48:21.1403762Z",
     "installerHashes": [
-      "9327D7ECF5E36C531E867503075BC0DF40E54EBD7ACFCAB38479E7EDA551E9F6"
+      "9CA766B34D899542E80DB1AD15F4124073C3290C57DB55CF268D7D02E4252726"
     ],
-    "version": "3.22.0",
+    "manifestHash": "0E0A7B6F8618F43DCF02C453C884D7D63C3C98FC3EAADD732A32FDBAD7E5544F",
+    "validationCount": 1,
     "description": "",
-    "validationCount": 1
+    "version": "3.24.0"
   },
   "FrancisBanyikwa.MediaDownloader": {
     "installerHashes": [
@@ -3590,15 +3590,15 @@
     "lastUpdated": "2026-12-02T04:46:40.770396Z"
   },
   "Happ.Happ": {
-    "validationCount": 1,
-    "version": "4.8.11",
-    "manifestHash": "D31B419F04C5E30A2146C8B89049FEDC4BB2C6D30B48D5C3EFA637DAB2991684",
-    "description": "",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-01T08:47:15.4904647Z",
+    "lastUpdated": "2026-12-04T20:48:21.0958511Z",
     "installerHashes": [
-      "BF454AB83EFC53E33BFA080030831A33ED66FCB22557E2247AC1015E2F4CE32B"
-    ]
+      "5A6887FECC2D98D83E47A0ABD8EF4DF3C6DDEF234F6AD799CA820328219DFDEE"
+    ],
+    "manifestHash": "EA6EA77AC1F8268494A1A453DA5273EE702AEB79C61AD1F019235847E9B432C4",
+    "validationCount": 1,
+    "description": "",
+    "version": "4.8.14"
   },
   "happycola233.tchMaterial-parser": {
     "state": "VALIDATION_PASSED",
@@ -3912,16 +3912,16 @@
     ]
   },
   "Humanity.DJV2": {
-    "version": "3.7.7",
-    "manifestHash": "65CCC4E810F91B9C6193D85BD2D1E4EE3DC918FC79AA2440B51C04A8E99C7767",
-    "installerHashes": [
-      "29D59760C97E28DD7A55CED0B14135AACA06E0D5230629BB0A39ED62253D8FF6",
-      "CF077F389440E98F1C39F5D1E41143A163D250A6EF15373BA5662090D4750233"
-    ],
-    "lastUpdated": "2026-11-20T11:53:50.6594235Z",
-    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "description": ""
+    "lastUpdated": "2026-12-04T20:48:20.9797786Z",
+    "installerHashes": [
+      "9893681A744C0160C2DCC911F57233DD70134DF0123BA0CCA002E3A9480C0C29",
+      "19B568A5C171FDC111023ECFA2183483AD5AD61D4AE7EF8621A352261D989898"
+    ],
+    "manifestHash": "F33C1D98CE0170DC0D53D747EFF7B8AC23A6C5CF8BA327B3F5046593C3EBED84",
+    "validationCount": 1,
+    "description": "",
+    "version": "3.8.0"
   },
   "humbinal.ParqForge": {
     "lastUpdated": "2026-08-20T21:12:49.3909731Z",
@@ -5071,6 +5071,17 @@
     "manifestHash": "537A26448C06C50895587F549ED14CA81DB1BD7C24979A731E0DD681DC4B2D4D",
     "validationCount": 1,
     "lastUpdated": "2026-11-20T20:06:20.2575468Z"
+  },
+  "LutzRoeder.Netron": {
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-04T20:48:21.0478182Z",
+    "installerHashes": [
+      "5AF48D7FAF7EA102157AFEA03F9D482B5DE43867BD71066351DF019FB9F9A28C"
+    ],
+    "manifestHash": "BC7B0F6D4A865E35077B51B125B01924F5CBC77AC98AE1D172CFA4C97CEB1A4E",
+    "validationCount": 1,
+    "description": "",
+    "version": "9.3.9"
   },
   "Luxview.AgainstMe": {
     "installerHashes": [
@@ -6705,15 +6716,15 @@
     "manifestHash": "74D0D4B2494780FE736A25A57D8F65A74038AEBB4916107E80C1B6558F702485"
   },
   "OpenTelemetry.Weaver": {
-    "validationCount": 1,
-    "manifestHash": "F6711620AAC2D37CC47CD1CC0F233CE6D7F439976BCECAE419FA810A28D9178E",
-    "installerHashes": [
-      "23204DB0D97BEE60A51BB4E9EE0C185EA3CC5F788CEB51B0DED2135D297CCF10"
-    ],
-    "description": "",
-    "lastUpdated": "2026-10-15T20:57:38.017868Z",
     "state": "VALIDATION_PASSED",
-    "version": "0.28.0"
+    "lastUpdated": "2026-12-04T20:48:21.1160978Z",
+    "installerHashes": [
+      "362E9669CD67A5469B2F310D6733EC8273A4F72A7168B2EE906A9A22256DD1A8"
+    ],
+    "manifestHash": "81143A76EC024E8E0DA75900394C05DC2B81C5EEC4193AB8B56F8BCBD5F1A7C3",
+    "validationCount": 1,
+    "description": "",
+    "version": "0.29.0"
   },
   "OpenTofu.Tofu": {
     "manifestHash": "571C3ED5E5775EFCB2225E378FDD973CB373B3D587751A8300B766463D11CB2D",
