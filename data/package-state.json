@@ -2504,15 +2504,15 @@
     "lastUpdated": "2026-11-20T20:06:20.9139544Z"
   },
   "errata-ai.Vale": {
-    "lastUpdated": "2026-11-27T04:48:05.7448572Z",
-    "version": "3.29.0",
     "description": "",
-    "manifestHash": "45D9FE69219F2E07BA16681463459059C469004584DE88F705E0DE4DDEB51297",
-    "state": "VALIDATION_PASSED",
     "validationCount": 1,
+    "manifestHash": "B2F2447381B0676F6A2B7B80CC691F0D334E4AAFA5B50220EED0BA02F058A58B",
     "installerHashes": [
-      "5977EFCB833248B69C870759C74D368CDAF8845103AC59B986CAD1467AFFC1A0"
-    ]
+      "83D386E01822990132E40CDAA7290F72DD06622B3198B49EBFCFC6EF915DCF6D"
+    ],
+    "lastUpdated": "2026-12-05T20:32:25.3462592Z",
+    "state": "VALIDATION_PASSED",
+    "version": "3.30.0"
   },
   "Essenciary.Githical": {
     "version": "0.1.5",
@@ -2943,16 +2943,16 @@
     }
   },
   "FrankZhu.ZManagerCLI": {
-    "manifestHash": "43543788683E66293D76D8358E11BE10BC83F72BFB37E18292D8877552725BFA",
-    "lastUpdated": "2026-11-26T17:06:01.8858282Z",
-    "version": "2.3.0",
     "description": "",
-    "validationCount": 2,
+    "validationCount": 1,
+    "manifestHash": "313E2358DAFECDD798BC076CC86449E8E141630939E895C9FDFA066703535C1F",
     "installerHashes": [
-      "3AA3274E4E8D35E226485DC963A3DE4631186FD495671938B09EC7823E3941CB",
-      "3B50F93510EF2E75364D801D7AEB74158F5E95DF3D5E783FD74ED8A6262FEC69"
+      "DABD073D2DBFD4CD08189FF53FF5EA16C4BA2CE759573D62BC664557163044B8",
+      "7122DB873FE599BA245CC329E6FA9E3D93CECDEB0A79A4D224826C1CDC31B60F"
     ],
-    "state": "VALIDATION_PASSED"
+    "lastUpdated": "2026-12-05T20:32:25.4527996Z",
+    "state": "VALIDATION_PASSED",
+    "version": "2.4.0"
   },
   "Frnsys.Half_earth": {
     "lastUpdated": "2026-11-20T20:06:19.9378517Z",
@@ -3500,15 +3500,15 @@
     "description": ""
   },
   "h3poteto.fedistar": {
-    "lastUpdated": "2026-10-09T17:09:08.5222604Z",
-    "manifestHash": "D25784CAF7A566CFB98C0536FCDB96F098A0B55ABAE0FBA6547FBF50B4EAE189",
-    "installerHashes": [
-      "3EFD445C4FB631A2F7B94ABA2FD6F917DE62B129594479AFBC0F95620644F28C"
-    ],
-    "state": "VALIDATION_PASSED",
-    "version": "1.13.3",
     "description": "",
-    "validationCount": 2
+    "validationCount": 1,
+    "manifestHash": "A53B08293DF9C622E2ECF32DE47A3111CFDFC289CD257B1261B4B03178DF8684",
+    "installerHashes": [
+      "B2BCAFD830AF556E5F321049E29A529D1A3CEF022E51ADB3D21B55A37F9F4270"
+    ],
+    "lastUpdated": "2026-12-05T20:32:25.4179767Z",
+    "state": "VALIDATION_PASSED",
+    "version": "1.13.4"
   },
   "h3poteto.whalebird-desktop": {
     "state": "VALIDATION_PASSED",
