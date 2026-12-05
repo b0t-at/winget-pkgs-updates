@@ -2825,8 +2825,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-03T20:20:10.0628932Z",
-      "version": "3.3.9"
+      "version": "3.3.9",
+      "checkedAt": "2026-12-05T00:34:50.4996578Z"
     }
   },
   "Fly-io.flyctl": {
@@ -3896,8 +3896,8 @@
   },
   "houmain.keymapper": {
     "openPr": {
-      "version": "5.8.1",
-      "checkedAt": "2026-11-15T23:34:42.7317664Z"
+      "version": "5.8.2",
+      "checkedAt": "2026-12-05T00:34:52.7263082Z"
     }
   },
   "hrkfdn.ncspot": {
