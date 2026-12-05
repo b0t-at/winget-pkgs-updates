@@ -1757,7 +1757,7 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-12-04T16:18:55.736172Z",
+      "checkedAt": "2026-12-05T20:14:03.0289756Z",
       "version": "0.35.0"
     }
   },
@@ -4651,7 +4651,7 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "checkedAt": "2026-12-04T16:19:05.7601822Z",
+      "checkedAt": "2026-12-05T20:14:08.9708037Z",
       "version": "4.5.1"
     }
   },
