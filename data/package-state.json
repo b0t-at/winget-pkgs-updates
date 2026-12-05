@@ -2825,8 +2825,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.3.9",
-      "checkedAt": "2026-12-05T00:34:50.4996578Z"
+      "checkedAt": "2026-12-05T04:16:17.1512019Z",
+      "version": "3.3.10"
     }
   },
   "Fly-io.flyctl": {
@@ -6364,6 +6364,12 @@
     "version": "2.25.0",
     "state": "VALIDATION_PASSED"
   },
+  "Odamex.Odamex": {
+    "openPr": {
+      "checkedAt": "2026-12-05T04:16:19.2740934Z",
+      "version": "12.4.0"
+    }
+  },
   "Odonno.jj-commit": {
     "validationCount": 2,
     "installerHashes": [
@@ -7455,7 +7461,11 @@
     "lastUpdated": "2026-12-05T00:59:05.9425074Z",
     "version": "0.63.0",
     "state": "VALIDATION_PASSED",
-    "manifestHash": "CD13C6A4E7B4B754F857BF6B0B8B4A2C4B625D4485EE1249B9A5324B34769A92"
+    "manifestHash": "CD13C6A4E7B4B754F857BF6B0B8B4A2C4B625D4485EE1249B9A5324B34769A92",
+    "openPr": {
+      "checkedAt": "2026-12-05T04:16:19.7804481Z",
+      "version": "0.63.0"
+    }
   },
   "ramdor.Thetis": {
     "version": "2.10.3.15",
@@ -8759,8 +8769,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "version": "1.30.0",
-      "checkedAt": "2026-12-04T00:55:57.3122884Z"
+      "checkedAt": "2026-12-05T04:16:21.7329678Z",
+      "version": "1.30.0"
     }
   },
   "SuperRadCompany.Microsandbox": {
