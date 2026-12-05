@@ -1264,15 +1264,15 @@
     }
   },
   "BytecodeAlliance.Wasmtime.Portable": {
-    "state": "VALIDATION_PASSED",
-    "version": "50.0.3",
-    "validationCount": 1,
-    "manifestHash": "6B7A04A6DA7B76E00C28A9DE36280A525CF780441891644E0ED70B039AEDBF64",
     "description": "",
-    "lastUpdated": "2026-11-20T13:02:07.3985775Z",
+    "validationCount": 1,
     "installerHashes": [
-      "D1E3FBCA4AF955381104065AFC5147770A58D02ABB768CBA547909C8BF0B455A"
-    ]
+      "B4BC72CDBF04E8FEEE4EA0C16F4BD83FC46CE2136B7C77C99A7C6534B771D12A"
+    ],
+    "lastUpdated": "2026-12-05T00:59:05.9827933Z",
+    "version": "48.0.11",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "26FC7A4A6C4446F10CC3E9E9467A30E678900E15CACE5A8FC2394C6E4010541F"
   },
   "ByteNess.AWSVault": {
     "validationCount": 1,
@@ -6376,15 +6376,15 @@
     "state": "VALIDATION_PASSED"
   },
   "OliverSchwendener.ueli": {
-    "installerHashes": [
-      "D60B26136B5C08362C51C1863FF3BE545B34E46366CBC6FF602E8FBE9BBCA166"
-    ],
-    "state": "VALIDATION_PASSED",
-    "validationCount": 1,
     "description": "",
-    "lastUpdated": "2026-10-24T01:34:46.1250883Z",
-    "version": "9.29.1",
-    "manifestHash": "BB6475F3B5F13DC2C755E611AA80625CAF9D46FE6ED65EFCBA91F6FA4B93A860"
+    "validationCount": 1,
+    "installerHashes": [
+      "7808D051B8B80F2833F8C694481146C5CDC561D6B459A26D400D2D9FE24B63B5"
+    ],
+    "lastUpdated": "2026-12-05T00:59:06.0308715Z",
+    "version": "9.29.2",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "77CB4201D75BB9FA83A9625C2E1AD40B36D10481EB992F4C0F0994D0A8B06868"
   },
   "Ollama.Ollama": {
     "manifestHash": "3095272F9F77F21226E7F8E45CF4BF059B0DA07179C98CD1AAC9530BADCA7BB3",
@@ -7447,15 +7447,15 @@
     "state": "VALIDATION_PASSED"
   },
   "Radius.Radius": {
-    "installerHashes": [
-      "431E5D16A6CDA68D2EEF3344734C4C6E0A5D6281F09FACE4F505149DC62D73FE"
-    ],
     "description": "",
-    "manifestHash": "0DFBFA11734A4987502C231650FB9EFD9B53F5082B091F90ED8B2C4F88A33960",
     "validationCount": 1,
-    "lastUpdated": "2026-10-31T01:27:04.101188Z",
-    "version": "0.62.0",
-    "state": "VALIDATION_PASSED"
+    "installerHashes": [
+      "3EF0F82C3102C4F151652CDA189B6570B7DD190F0F820CA741FD16380E644CD9"
+    ],
+    "lastUpdated": "2026-12-05T00:59:05.9425074Z",
+    "version": "0.63.0",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "CD13C6A4E7B4B754F857BF6B0B8B4A2C4B625D4485EE1249B9A5324B34769A92"
   },
   "ramdor.Thetis": {
     "version": "2.10.3.15",
@@ -7535,15 +7535,15 @@
     "description": ""
   },
   "rejetto.hfs": {
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "10CB7786B0205AA5078FED4FEBC39DA90A15F7BE384AA528CC1E907061539687",
-    "installerHashes": [
-      "E4154323B19ACD34A46384F4ECBD63FAAA725886B8B6F38CC36B0FECFADE7408"
-    ],
     "description": "",
-    "version": "3.4.2",
-    "validationCount": 2,
-    "lastUpdated": "2026-11-27T08:52:14.5557786Z"
+    "validationCount": 1,
+    "installerHashes": [
+      "728184D2C6A32FEF5DFBD4D7F98CE20E67D1D92CE78C8ADA660B876DEC3C3B6C"
+    ],
+    "lastUpdated": "2026-12-05T00:59:06.0039093Z",
+    "version": "3.4.3",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "726CE87FDABFAE1D3CF4BB6A0614D1820721D373C0D3ACC0ABB7E1461D1B7722"
   },
   "Rela.RelaGit": {
     "version": "0.16.11",
