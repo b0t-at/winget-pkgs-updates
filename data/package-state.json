@@ -139,7 +139,7 @@
     "state": "VALIDATION_PASSED",
     "openPr": {
       "version": "1.0.1",
-      "checkedAt": "2026-12-04T12:21:57.5580032Z"
+      "checkedAt": "2026-12-05T16:14:35.2266227Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -4262,7 +4262,7 @@
   "jdx.mise": {
     "openPr": {
       "version": "2026.12.3",
-      "checkedAt": "2026-12-04T12:22:08.3826593Z"
+      "checkedAt": "2026-12-05T16:14:43.797079Z"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -4546,7 +4546,7 @@
     "version": "18.1.1",
     "openPr": {
       "version": "18.1.12",
-      "checkedAt": "2026-12-04T12:22:08.8768403Z"
+      "checkedAt": "2026-12-05T16:14:44.2481147Z"
     }
   },
   "KellyBrazil.jc": {
@@ -5435,7 +5435,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-04T12:22:09.398407Z"
+      "checkedAt": "2026-12-05T16:14:44.6777705Z"
     }
   },
   "Microsoft.DSC": {
@@ -5545,7 +5545,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-04T12:22:09.9172525Z"
+      "checkedAt": "2026-12-05T16:14:45.0679428Z"
     }
   },
   "Microsoft.Wassette": {
@@ -9060,7 +9060,7 @@
     "validationCount": 1,
     "openPr": {
       "version": "5.7.1",
-      "checkedAt": "2026-12-04T12:23:04.4197061Z"
+      "checkedAt": "2026-12-05T16:15:37.6733311Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
@@ -9716,7 +9716,7 @@
     "version": "1.4.2",
     "openPr": {
       "version": "1.5.2",
-      "checkedAt": "2026-12-04T12:23:08.4988354Z"
+      "checkedAt": "2026-12-05T16:15:41.0548956Z"
     }
   },
   "venipa.ytmdesktop": {
