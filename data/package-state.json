@@ -2825,8 +2825,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-05T04:16:17.1512019Z",
-      "version": "3.3.10"
+      "version": "3.3.10",
+      "checkedAt": "2026-12-06T04:16:25.6602918Z"
     }
   },
   "Fly-io.flyctl": {
@@ -8769,8 +8769,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "checkedAt": "2026-12-05T04:16:21.7329678Z",
-      "version": "1.30.0"
+      "version": "1.30.0",
+      "checkedAt": "2026-12-06T04:16:28.6907143Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
