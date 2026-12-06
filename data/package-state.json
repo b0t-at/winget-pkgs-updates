@@ -1349,8 +1349,8 @@
     "lastUpdated": "2026-12-04T01:29:07.9654862Z",
     "version": "1.2.4",
     "openPr": {
-      "version": "1.2.4",
-      "checkedAt": "2026-12-05T12:20:10.5657147Z"
+      "checkedAt": "2026-12-06T16:15:22.5206067Z",
+      "version": "1.2.4"
     }
   },
   "CargoLambda.CargoLambda": {
@@ -4389,11 +4389,7 @@
     ],
     "state": "VALIDATION_PASSED",
     "description": "",
-    "manifestHash": "9A4DF16EBDCE59232C54B5DF04D449A66D61F5A11ADD46BF707CB15A166AB223",
-    "openPr": {
-      "checkedAt": "2026-11-30T00:39:09.7687231Z",
-      "version": "20.2.0"
-    }
+    "manifestHash": "9A4DF16EBDCE59232C54B5DF04D449A66D61F5A11ADD46BF707CB15A166AB223"
   },
   "JosephFinney.Text-Grab": {
     "version": "4.16.0",
@@ -4404,11 +4400,7 @@
     "validationCount": 1,
     "manifestHash": "A8F513FD60ECFA675DF100FFBF558D87A2595E4F4E30C5559AB5EB7E247472B5",
     "description": "",
-    "state": "VALIDATION_PASSED",
-    "openPr": {
-      "checkedAt": "2026-10-30T08:22:15.6442749Z",
-      "version": "4.16.0"
-    }
+    "state": "VALIDATION_PASSED"
   },
   "JReleaser.jreleaser": {
     "validationCount": 1,
