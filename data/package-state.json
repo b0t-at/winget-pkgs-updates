@@ -139,7 +139,7 @@
     "state": "VALIDATION_PASSED",
     "openPr": {
       "version": "1.0.1",
-      "checkedAt": "2026-12-05T16:14:35.2266227Z"
+      "checkedAt": "2026-12-06T20:14:27.3084015Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1757,8 +1757,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-12-05T20:14:03.0289756Z",
-      "version": "0.35.0"
+      "version": "0.35.0",
+      "checkedAt": "2026-12-06T20:14:30.165442Z"
     }
   },
   "CrewHaus.CLI": {
@@ -4538,7 +4538,7 @@
     "version": "18.1.1",
     "openPr": {
       "version": "18.1.12",
-      "checkedAt": "2026-12-05T16:14:44.2481147Z"
+      "checkedAt": "2026-12-06T20:14:38.0184573Z"
     }
   },
   "KellyBrazil.jc": {
@@ -4643,8 +4643,8 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "checkedAt": "2026-12-05T20:14:08.9708037Z",
-      "version": "4.5.1"
+      "version": "4.5.1",
+      "checkedAt": "2026-12-06T20:14:38.5594871Z"
     }
   },
   "kmiya-culti.RLogin": {
@@ -5427,7 +5427,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-05T16:14:44.6777705Z"
+      "checkedAt": "2026-12-06T20:14:39.1484476Z"
     }
   },
   "Microsoft.DSC": {
@@ -5537,7 +5537,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-05T16:14:45.0679428Z"
+      "checkedAt": "2026-12-06T20:14:39.671339Z"
     }
   },
   "Microsoft.Wassette": {
@@ -9052,7 +9052,7 @@
     "validationCount": 1,
     "openPr": {
       "version": "5.7.1",
-      "checkedAt": "2026-12-05T16:15:37.6733311Z"
+      "checkedAt": "2026-12-06T20:15:29.0744692Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
@@ -9708,7 +9708,7 @@
     "version": "1.4.2",
     "openPr": {
       "version": "1.5.2",
-      "checkedAt": "2026-12-05T16:15:41.0548956Z"
+      "checkedAt": "2026-12-06T20:15:33.714925Z"
     }
   },
   "venipa.ytmdesktop": {
