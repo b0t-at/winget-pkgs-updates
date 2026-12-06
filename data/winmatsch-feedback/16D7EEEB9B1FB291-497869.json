@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 497869,
+  "classification": "TransientInternalError",
+  "state": "RetryScheduled",
+  "recordedAt": "2026-12-06T06:48:56.2671545+00:00",
+  "retryAfter": "2026-12-06T07:48:56.2655148+00:00",
+  "learnedOverrideSignal": null,
+  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "packageIdentifier": "LacyMorrow.CrossOver",
+  "packageVersion": "3.4.13",
+  "evidence": [],
+  "installerTraits": null
+}
