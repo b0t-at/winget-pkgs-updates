@@ -142,11 +142,7 @@
     ],
     "manifestHash": "B834C5A1F3F32C056FB9596089C4C4977C8445CC06F8593D7A37D2211A5F35DA",
     "lastUpdated": "2026-12-03T04:41:41.4911159Z",
-    "state": "VALIDATION_PASSED",
-    "openPr": {
-      "version": "1.0.1",
-      "checkedAt": "2026-12-06T20:14:27.3084015Z"
-    }
+    "state": "VALIDATION_PASSED"
   },
   "AdGuard.dnsproxy": {
     "installerHashes": [
@@ -1341,7 +1337,7 @@
     "lastUpdated": "2026-12-04T01:29:07.9654862Z",
     "version": "1.2.4",
     "openPr": {
-      "checkedAt": "2026-12-06T16:15:22.5206067Z",
+      "checkedAt": "2026-12-07T16:19:03.0027657Z",
       "version": "1.2.4"
     }
   },
@@ -1806,11 +1802,7 @@
     ],
     "manifestHash": "BAD0DEA91AE99BC67E1E0C0F38F864F30DA4BCEF7CF24D050E095E6375AB1085",
     "description": "",
-    "version": "1.8.2",
-    "openPr": {
-      "checkedAt": "2026-10-28T00:43:22.0006198Z",
-      "version": "1.8.2"
-    }
+    "version": "1.8.2"
   },
   "CrowdSecurity.CrowdSecWindowsFirewallBouncer": {
     "version": "0.0.6",
