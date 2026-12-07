@@ -398,16 +398,16 @@
     "version": "0.2.0"
   },
   "AnInsomniacy.Aria2Next": {
-    "validationCount": 2,
-    "version": "3.1.3",
-    "manifestHash": "515DC2878B3E27095F7943335630C0880668C9EFCF49FEF4C55796FFBA362A7C",
-    "description": "",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-02T04:46:40.7365933Z",
+    "version": "3.1.4",
+    "validationCount": 1,
+    "manifestHash": "AD217988A60EAAC9405DBF8E69423B246C46BBAB18A5930196AEE445F91674B2",
+    "lastUpdated": "2026-12-07T20:36:18.7950822Z",
     "installerHashes": [
-      "A60BA810E74D99AF122A86B4CDD6B034F29BFF791C2B39EF8101823A66AAAFB6",
-      "EFCD83FC5D04B0D2A2A0FA5F0CED5AD29F2D651744B3270237952D8DD67463EF"
-    ]
+      "96807543D0E7661CAA92B053E4713B74FD97FE02958B1061A49D568BD3209EA2",
+      "E5373E90DB54B3981D0771E6C4598504279091924ACA03A91467E33128F49FFF"
+    ],
+    "description": ""
   },
   "Anki.Anki": {
     "description": "",
@@ -791,14 +791,14 @@
   },
   "Babashka.Babashka": {
     "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "E49F1992A3D4E73E46F2245707DECB02163CE07A84B48F64BBD3C5A9BA6B5FB8"
-    ],
+    "version": "1.13.231",
     "validationCount": 1,
-    "version": "1.13.230",
-    "lastUpdated": "2026-11-20T20:06:18.7035473Z",
-    "description": "",
-    "manifestHash": "DC7677D12A2C884A25FDEDBC77142DBC906181EC75334E241402FD43084A2D68"
+    "manifestHash": "ACF1D9A2C55B97E0B59A238ABEFBBCBFCB9E56F98B288DFBC6634E2D92CFB2FD",
+    "lastUpdated": "2026-12-07T20:36:18.7318877Z",
+    "installerHashes": [
+      "C6E5FE2111F36C85EDBF85303A240C0B87294F5DB0D732E5E1FC74D8B09A64F7"
+    ],
+    "description": ""
   },
   "badboy.mdbook-mermaid": {
     "lastUpdated": "2026-08-14T12:36:40.1220884Z",
@@ -3499,15 +3499,15 @@
     "description": ""
   },
   "hadolint.hadolint": {
-    "lastUpdated": "2026-08-17T17:04:35.1900863Z",
-    "description": "",
-    "installerHashes": [
-      "01D927294962B5387F9EAD4F18679158452BE4F17C765AD0BDFFE5264B9C7B0A"
-    ],
+    "state": "VALIDATION_PASSED",
+    "version": "2.16.1",
     "validationCount": 1,
-    "manifestHash": "197A399E1CC468155E819D02C9EB33469821830A16A9F80DF1B6D7AA73A1FE05",
-    "version": "2.15.1",
-    "state": "VALIDATION_PASSED"
+    "manifestHash": "4946DCF580AB32A4D0CD299D0722001C2F82DD1FE3C21ADBA9A400B5B2CB5933",
+    "lastUpdated": "2026-12-07T20:36:18.7732047Z",
+    "installerHashes": [
+      "5A6143AFE4DEF7CAB2D0F7DEB1038171EE16095C2A020DF648FDB75D541301DA"
+    ],
+    "description": ""
   },
   "Haivision.libsrt": {
     "manifestHash": "A3CFEF3577A63940C6D7042D7815BEC1C2538526B17F0FDA9D87F359D4F81AEB",
