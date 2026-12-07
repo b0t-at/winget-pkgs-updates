@@ -2933,15 +2933,15 @@
     "version": "2.4.0"
   },
   "Frnsys.Half_earth": {
-    "lastUpdated": "2026-11-20T20:06:19.9378517Z",
+    "lastUpdated": "2026-12-07T12:44:09.9041642Z",
+    "validationCount": 1,
+    "state": "VALIDATION_FAILED",
+    "version": "1.0.19",
+    "manifestHash": "3151D52029FFDB17241D5805C7C96E115A1D99F5351672D61C080C44083DD9D2",
     "description": "",
     "installerHashes": [
-      "66C4FC21E1EC7A852646A022442666AB1FEA3F49A1E37FA05AAAE77D2E8C8295"
-    ],
-    "validationCount": 2,
-    "state": "VALIDATION_PASSED",
-    "version": "1.0.18",
-    "manifestHash": "8E5963DDA433A1FFF7E326BD68A19A60674A93A7495D49200E9E34E3EF31BCF1"
+      "DC0641712105731770550235B1B2824AA9224CCCA2A5E43F565A5499C644877D"
+    ]
   },
   "fselect.fselect": {
     "state": "VALIDATION_PASSED",
@@ -3568,15 +3568,15 @@
     "manifestHash": "CC1D6133F1CFC0C966EA3666143C2752F9357E52018881721000F62755F9D57A"
   },
   "Happ.Happ": {
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-04T20:48:21.0958511Z",
-    "installerHashes": [
-      "5A6887FECC2D98D83E47A0ABD8EF4DF3C6DDEF234F6AD799CA820328219DFDEE"
-    ],
-    "manifestHash": "EA6EA77AC1F8268494A1A453DA5273EE702AEB79C61AD1F019235847E9B432C4",
+    "lastUpdated": "2026-12-07T12:44:09.9561724Z",
     "validationCount": 1,
+    "state": "VALIDATION_PASSED",
+    "version": "4.8.17",
+    "manifestHash": "78FEE0C3EBB4FD5B4D58B912B3C957A6F16564CB0DEC825D98F68C2C0473E3AC",
     "description": "",
-    "version": "4.8.14"
+    "installerHashes": [
+      "60D8A3139D58231D4450156DF4B4FC8F89DC218DA0BEFEFAB55FAC62FFA7EC8D"
+    ]
   },
   "happycola233.tchMaterial-parser": {
     "state": "VALIDATION_PASSED",
@@ -5355,15 +5355,15 @@
     }
   },
   "Microsoft.Azure.GuestProxyAgent.AllowListTool": {
-    "version": "1.0.52",
-    "validationCount": 3,
-    "manifestHash": "911E611D226665BC1B6EB9C306418B4151756249CE062968ACA1D0DA898689F1",
-    "lastUpdated": "2026-10-09T05:25:50.6222621Z",
-    "installerHashes": [
-      "3D3A3512A0759034EF8AF670A40F2D9F301671E37354C67847D6554DA6553747"
-    ],
+    "lastUpdated": "2026-12-07T12:44:09.9834197Z",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "description": ""
+    "version": "1.0.54",
+    "manifestHash": "BE2FB694A32AE599475D25835EADE0521BBCA9DDA6275B7AF168477E35E1C058",
+    "description": "",
+    "installerHashes": [
+      "3B5355E69719C743F5D80D2A6D9866EC0F0A1836A04F3393690C46D4EDF09DA2"
+    ]
   },
   "Microsoft.Azure.TemplateAnalyzer": {
     "manifestHash": "9839DCB8411645A535E800F194840DEC617BF1159688EF5BB43A79536F8D6A4A",
