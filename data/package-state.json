@@ -486,11 +486,7 @@
     "installerHashes": [
       "7CA3952D876B2226B506156131EF390C5130C9372E974011649D90AC15094721"
     ],
-    "lastUpdated": "2026-11-20T20:06:19.3058991Z",
-    "openPr": {
-      "version": "0.15.1",
-      "checkedAt": "2026-11-20T20:30:05.0465094Z"
-    }
+    "lastUpdated": "2026-11-20T20:06:19.3058991Z"
   },
   "AppiumDevelopers.AppiumInspector": {
     "state": "VALIDATION_FAILED",
@@ -2365,8 +2361,8 @@
     "state": "VALIDATION_PASSED",
     "manifestHash": "3EAB1E5A6E607AC40A8D48C149D5E5B2207604A2D465245704CB6FD111942437",
     "openPr": {
-      "version": "5.15.0",
-      "checkedAt": "2026-11-25T04:18:09.4623237Z"
+      "version": "6.3.6",
+      "checkedAt": "2026-12-07T04:19:07.8672012Z"
     }
   },
   "elfpie.TizenAppInstaller": {
@@ -3899,7 +3895,7 @@
   "houmain.keymapper": {
     "openPr": {
       "version": "5.8.2",
-      "checkedAt": "2026-12-06T00:37:12.8665987Z"
+      "checkedAt": "2026-12-07T04:19:11.9784309Z"
     }
   },
   "hrkfdn.ncspot": {
@@ -8764,7 +8760,7 @@
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
       "version": "1.30.0",
-      "checkedAt": "2026-12-06T04:16:28.6907143Z"
+      "checkedAt": "2026-12-07T04:19:29.8139564Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
