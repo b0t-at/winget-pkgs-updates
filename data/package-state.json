@@ -341,15 +341,15 @@
     "manifestHash": "3732F45FB0F3D6BBD8A7E65D2940BDC0D022EB4DF1A79424C5C131AB34B3C595"
   },
   "altair-graphql.altair": {
-    "manifestHash": "6AF54DDDA513F52F713B2C1D036E1AE9BCE10ED83F671695C4E8C34A77EBF75B",
-    "description": "",
     "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "091D098BD1DBF8FCE5DB80913DA0E449EEFE1396C60C600CD5BA60113FD15305"
-    ],
     "validationCount": 1,
-    "lastUpdated": "2026-12-05T08:31:18.2336813Z",
-    "version": "8.5.12"
+    "description": "",
+    "version": "8.5.13",
+    "lastUpdated": "2026-12-07T16:41:29.6070872Z",
+    "installerHashes": [
+      "6FE75BB86DB20EB8FDBDCAC72F2CDDB9D52DD550F4D06FA633502B441978E2E1"
+    ],
+    "manifestHash": "8E2D090D2C423E18BE47D7C6A4880F990D577D380BEC01FE1EF869CE52938776"
   },
   "altfins.af": {
     "manifestHash": "3EDAB9AA3C96CFBE37C97A49EC92F411F787E3EABA40DDC866595F9DA5615865",
@@ -840,15 +840,15 @@
     "validationCount": 1
   },
   "bcssov.IronyModManager": {
-    "installerHashes": [
-      "DC9535B14B0AE06AC826FFFDF1126B25E579175C62696E8F8930890BE920B782"
-    ],
-    "description": "",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "1.28.115",
-    "lastUpdated": "2026-12-07T04:45:07.8852993Z",
-    "manifestHash": "34D1B8CC790A85EAB34B4C7AA0D63AC9CA8D867F7152C277AB71697329289C3B"
+    "description": "",
+    "version": "1.28.116",
+    "lastUpdated": "2026-12-07T16:41:29.5844321Z",
+    "installerHashes": [
+      "BBF214C8669AC30F15102E5392E6AEC1AA36BA5723D26F71CD4DEA1A69B62169"
+    ],
+    "manifestHash": "6C1DB6C7741472754EC3DB8D3C99DE2555B0721507D778EBBE81BE3CF08FFEDA"
   },
   "bdash-app.bdash": {
     "installerHashes": [
@@ -9154,14 +9154,14 @@
   },
   "Thurbeen.thurbox": {
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-04T16:49:58.1433468Z",
     "validationCount": 1,
-    "installerHashes": [
-      "E685817273EC1751DBB59902EE32DDD67D3DBF3C20C2462F374B220F37786B4F"
-    ],
     "description": "",
-    "manifestHash": "1AB732CC0BC8A7C1E8BD10FA75D3F832CCDE2F6343D5A5B918E78A5F6B20F45B",
-    "version": "3.38.0"
+    "version": "3.42.2",
+    "lastUpdated": "2026-12-07T16:41:29.5464917Z",
+    "installerHashes": [
+      "5836AC120C808A442E49E4E12EA3E4E6327B81CF1AE54E528224372DE5F2D55B"
+    ],
+    "manifestHash": "6B255F4EA58BFB106F8BB8C1746A1177CEB2EEC748D3C69B2F139C4D0279725A"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
