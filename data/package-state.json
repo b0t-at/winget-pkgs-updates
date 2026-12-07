@@ -1369,7 +1369,11 @@
     "validationCount": 1,
     "version": "1.65.1",
     "lastUpdated": "2026-12-07T04:45:07.7463677Z",
-    "manifestHash": "787DAB78BF3E3A97290C84B6F90BED89414C468A72ED978151B8E91689A6AAC0"
+    "manifestHash": "787DAB78BF3E3A97290C84B6F90BED89414C468A72ED978151B8E91689A6AAC0",
+    "openPr": {
+      "checkedAt": "2026-12-07T08:22:34.3807941Z",
+      "version": "1.65.1"
+    }
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -2805,8 +2809,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.3.11",
-      "checkedAt": "2026-12-07T00:37:06.7933158Z"
+      "checkedAt": "2026-12-07T08:22:06.8991274Z",
+      "version": "3.3.12"
     }
   },
   "Fly-io.flyctl": {
