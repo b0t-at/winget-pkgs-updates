@@ -60,6 +60,12 @@
     ],
     "version": "5.3.0"
   },
+  "activescott.lessmsi": {
+    "openPr": {
+      "version": "2.12.10",
+      "checkedAt": "2026-12-07T00:37:00.5154529Z"
+    }
+  },
   "ActivityWatch.ActivityWatch": {
     "manifestHash": "4FA53D269DFFB8E9E334B8375D1B74418AAC5A70CBFB681B54E52F3EFCAB1EEE",
     "installerHashes": [
@@ -850,11 +856,7 @@
     "installerHashes": [
       "04EF0D703638CC31556E982945068CAD2FADD991B8B11E6C7205C41C4BAEB78F"
     ],
-    "validationCount": 1,
-    "openPr": {
-      "version": "1.28.113",
-      "checkedAt": "2026-12-02T04:23:32.6529645Z"
-    }
+    "validationCount": 1
   },
   "bdash-app.bdash": {
     "installerHashes": [
@@ -2219,8 +2221,8 @@
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "version": "0.66.0",
-      "checkedAt": "2026-12-01T04:23:03.6661968Z"
+      "version": "0.66.2",
+      "checkedAt": "2026-12-07T00:37:03.5098076Z"
     }
   },
   "dragonflylee.switchfin": {
@@ -2825,8 +2827,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.3.10",
-      "checkedAt": "2026-12-06T04:16:25.6602918Z"
+      "version": "3.3.11",
+      "checkedAt": "2026-12-07T00:37:06.7933158Z"
     }
   },
   "Fly-io.flyctl": {
