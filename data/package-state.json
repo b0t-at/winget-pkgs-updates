@@ -3829,15 +3829,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-04T16:49:58.1090968Z",
-    "validationCount": 1,
-    "installerHashes": [
-      "EBE7997E2E5C19E3E7F06B7D21A6DED68332090FF06423D54268A52698567B1F"
-    ],
     "description": "",
-    "manifestHash": "1D9500D73DB833719CB1A29615907E699203744F1A0C7AB030FB08ECDB3E62AD",
-    "version": "3.208.0"
+    "manifestHash": "AB3E19377244D57D752E478B890E4695DDD08869099F59CFE1FBC8FB3E6FF297",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-07T00:55:39.3428882Z",
+    "version": "3.212.0",
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "EEC5ED6C7EFE13A033BD7FDAFF5812931AF783ED9C0414536B37E257FDA33ED7"
+    ]
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -8137,15 +8137,15 @@
     }
   },
   "shakaran.whatly": {
-    "lastUpdated": "2026-12-02T01:26:30.4391087Z",
     "description": "",
+    "manifestHash": "F9D79E84593F1FB2DC49BF6E45AF5A2F7482F18A2E6E2B37CCDD158248B6549E",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-07T00:55:39.384474Z",
+    "version": "7.8.0",
     "state": "VALIDATION_PASSED",
-    "version": "7.6.7",
-    "manifestHash": "F8D2DAEA4FBE9885056BA8904DAB31D34E7013CF5BD813466F495E09742B8921",
     "installerHashes": [
-      "0BE836FFB78A28DCBC2057903180EABC8DEE0ACEFB6B0E92CC3EB92B25963247"
-    ],
-    "validationCount": 1
+      "602BFE81017B08432324FA0D5583276E26E727D45866444EC8E2B6DF3E57209B"
+    ]
   },
   "ShatteredChaos.FightPlanner": {
     "version": "3.3.34",
