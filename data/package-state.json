@@ -407,7 +407,11 @@
       "96807543D0E7661CAA92B053E4713B74FD97FE02958B1061A49D568BD3209EA2",
       "E5373E90DB54B3981D0771E6C4598504279091924ACA03A91467E33128F49FFF"
     ],
-    "description": ""
+    "description": "",
+    "openPr": {
+      "version": "3.1.4",
+      "checkedAt": "2026-12-08T00:34:34.37103Z"
+    }
   },
   "Anki.Anki": {
     "description": "",
@@ -9663,7 +9667,7 @@
     "version": "1.4.2",
     "openPr": {
       "version": "1.5.2",
-      "checkedAt": "2026-12-06T20:15:33.714925Z"
+      "checkedAt": "2026-12-08T00:34:29.0662656Z"
     }
   },
   "venipa.ytmdesktop": {
