@@ -142,7 +142,11 @@
       "6C2525C05C40A588D97144AB82E520B214EFC0EB8CC96EA418E36BA0B5586BD4",
       "3EBB7126F159271870586C591A5506225F9E3AEEA933B3B9A21F0A00CF13C04A",
       "E5D19389B3399818532B2CF3AA3AAEA28888594FC563BD564F5CA06D889634C9"
-    ]
+    ],
+    "openPr": {
+      "version": "1.0.2",
+      "checkedAt": "2026-12-08T20:15:06.4036114Z"
+    }
   },
   "AdGuard.dnsproxy": {
     "version": "0.87.1",
@@ -1579,8 +1583,8 @@
     "validationCount": 1,
     "version": "1.0.48275",
     "openPr": {
-      "checkedAt": "2026-12-03T20:20:04.960502Z",
-      "version": "1.22.0"
+      "version": "1.23.0",
+      "checkedAt": "2026-12-08T20:15:09.4648844Z"
     }
   },
   "ciromattia.KCC": {
@@ -1760,7 +1764,7 @@
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
       "version": "0.35.0",
-      "checkedAt": "2026-12-07T20:14:53.6178191Z"
+      "checkedAt": "2026-12-08T20:15:10.0847246Z"
     }
   },
   "CrewHaus.CLI": {
@@ -2205,8 +2209,8 @@
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "version": "0.66.2",
-      "checkedAt": "2026-12-07T00:37:03.5098076Z"
+      "version": "0.66.3",
+      "checkedAt": "2026-12-08T20:15:10.6500039Z"
     }
   },
   "dragonflylee.switchfin": {
@@ -2652,7 +2656,11 @@
     "validationCount": 1,
     "installerHashes": [
       "D07828E7B51C539D36944A0719C67F3E417C7F1CB10928D62099BAD0622934CE"
-    ]
+    ],
+    "openPr": {
+      "version": "8.3.0",
+      "checkedAt": "2026-12-08T20:15:12.1862118Z"
+    }
   },
   "facebook.pyrefly": {
     "description": "",
@@ -2827,8 +2835,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.28",
-      "checkedAt": "2026-12-07T20:14:57.1676296Z"
+      "version": "0.5.29",
+      "checkedAt": "2026-12-08T20:15:14.9039966Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -4519,7 +4527,7 @@
     "version": "18.1.1",
     "openPr": {
       "version": "18.1.12",
-      "checkedAt": "2026-12-07T20:15:13.2136971Z"
+      "checkedAt": "2026-12-08T20:15:33.6137629Z"
     }
   },
   "KellyBrazil.jc": {
@@ -4625,7 +4633,7 @@
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
       "version": "4.5.1",
-      "checkedAt": "2026-12-07T20:15:13.7391996Z"
+      "checkedAt": "2026-12-08T20:15:34.2893063Z"
     }
   },
   "kmiya-culti.RLogin": {
@@ -5402,7 +5410,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-07T20:15:14.2647295Z"
+      "checkedAt": "2026-12-08T20:15:38.6080847Z"
     }
   },
   "Microsoft.DSC": {
@@ -5512,7 +5520,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-07T20:15:14.8153289Z"
+      "checkedAt": "2026-12-08T20:15:39.3529464Z"
     }
   },
   "Microsoft.Wassette": {
@@ -9021,7 +9029,7 @@
     "validationCount": 1,
     "openPr": {
       "version": "5.7.2",
-      "checkedAt": "2026-12-07T20:15:17.7165668Z"
+      "checkedAt": "2026-12-08T20:15:42.7080279Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
