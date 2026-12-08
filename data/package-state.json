@@ -3866,8 +3866,8 @@
   },
   "houmain.keymapper": {
     "openPr": {
-      "version": "5.8.2",
-      "checkedAt": "2026-12-07T04:19:11.9784309Z"
+      "checkedAt": "2026-12-08T08:19:26.5419217Z",
+      "version": "5.8.2"
     }
   },
   "hrkfdn.ncspot": {
@@ -8720,8 +8720,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "version": "1.30.0",
-      "checkedAt": "2026-12-07T04:19:29.8139564Z"
+      "checkedAt": "2026-12-08T08:19:28.309735Z",
+      "version": "1.30.0"
     }
   },
   "SuperRadCompany.Microsandbox": {
