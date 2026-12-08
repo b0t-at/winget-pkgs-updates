@@ -2925,9 +2925,9 @@
     "version": "2.4.0"
   },
   "Frnsys.Half_earth": {
-    "lastUpdated": "2026-12-07T12:44:09.9041642Z",
-    "validationCount": 1,
-    "state": "VALIDATION_FAILED",
+    "lastUpdated": "2026-12-08T00:53:54.9064331Z",
+    "validationCount": 2,
+    "state": "VALIDATION_PASSED",
     "version": "1.0.19",
     "manifestHash": "3151D52029FFDB17241D5805C7C96E115A1D99F5351672D61C080C44083DD9D2",
     "description": "",
@@ -4720,14 +4720,14 @@
     "lastUpdated": "2026-11-20T20:06:20.5823134Z"
   },
   "LacyMorrow.CrossOver": {
-    "lastUpdated": "2026-12-05T12:49:10.8110118Z",
-    "description": "",
-    "manifestHash": "2C272FAC9D34BB12CF114C9E52A59C05032595897AC5F25A2B441F9FA152C906",
+    "version": "3.4.14",
     "state": "VALIDATION_PASSED",
-    "version": "3.4.13",
-    "validationCount": 2,
+    "validationCount": 1,
+    "lastUpdated": "2026-12-08T00:53:54.9461223Z",
+    "manifestHash": "93B201A1816C303630F7C6D1216A1CF68DCDD202E3942D3EE134F70BDF1F9CBB",
+    "description": "",
     "installerHashes": [
-      "0C12BF343582F6B078C295297663F56298E97162DD33E67CA6BEA5CFAF628CE8"
+      "88E22915A2B397521455D8345624727D269522CD00E8092A88E10396736449FC"
     ]
   },
   "LANCommander.Launcher": {
@@ -9087,15 +9087,15 @@
     "lastUpdated": "2026-08-17T21:15:38.1861418Z"
   },
   "ThePandemoniumInstitute.BloodontheClocktowerOnline": {
+    "version": "3.58.3",
     "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "92CCD0549F959B8813D390230A0BEF2DF578CAD64A3EC136C7B39658231EF890"
-    ],
     "validationCount": 1,
-    "version": "3.58.2",
-    "lastUpdated": "2026-11-20T20:06:20.4431423Z",
+    "lastUpdated": "2026-12-08T00:53:54.8350074Z",
+    "manifestHash": "66CE97B1724740B75A9EB8671E6AEA9A9BD4FB45EF50797CC9869D08E4C2A943",
     "description": "",
-    "manifestHash": "1C7E99F0ACF98BEB91A1ED936D85FAD084B21620374E20243F8045E14E4C6CE7"
+    "installerHashes": [
+      "DB344329D6EA58F622FFF154ECCD3D29B76D39591EA71B72D442FF5A89EFCEFE"
+    ]
   },
   "ThePyzoteam.pyzo": {
     "state": "VALIDATION_PASSED",
