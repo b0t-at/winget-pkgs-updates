@@ -155,7 +155,11 @@
     "lastUpdated": "2026-12-08T12:46:10.36208Z",
     "description": "",
     "manifestHash": "228669FD58D1E35B9EFCD18E9E099EC9D05A2EF96559FAF914F64CB113A41975",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "checkedAt": "2026-12-08T16:18:04.4721712Z",
+      "version": "0.87.1"
+    }
   },
   "AES256Afro.VideoKidnapper": {
     "description": "",
@@ -697,6 +701,12 @@
       "721B72B2E05BB86B19474BDD9EB4D5B8EF21949C6ACAF835BECE07B132183213"
     ],
     "description": ""
+  },
+  "Automattic.Simplenote": {
+    "openPr": {
+      "checkedAt": "2026-12-08T16:19:18.0479721Z",
+      "version": "2.27.2"
+    }
   },
   "Automattic.Wordpress": {
     "version": "8.2.6",
@@ -4231,7 +4241,7 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-07T12:21:11.4573547Z",
+      "checkedAt": "2026-12-08T16:18:14.5454719Z",
       "version": "2026.12.5"
     }
   },
@@ -6974,7 +6984,11 @@
     "state": "VALIDATION_FAILED",
     "lastUpdated": "2026-07-09T17:52:24.6713678Z",
     "description": "",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "checkedAt": "2026-12-08T16:18:16.7345657Z",
+      "version": "9.7.0"
+    }
   },
   "pdfcpu.pdfcpu": {
     "description": "",
