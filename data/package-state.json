@@ -2801,8 +2801,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-07T08:22:06.8991274Z",
-      "version": "3.3.12"
+      "version": "3.3.12",
+      "checkedAt": "2026-12-08T12:20:58.59495Z"
     }
   },
   "Fly-io.flyctl": {
@@ -6974,11 +6974,7 @@
     "state": "VALIDATION_FAILED",
     "lastUpdated": "2026-07-09T17:52:24.6713678Z",
     "description": "",
-    "validationCount": 1,
-    "openPr": {
-      "checkedAt": "2026-11-16T18:49:26.6278444Z",
-      "version": "9.5.5"
-    }
+    "validationCount": 1
   },
   "pdfcpu.pdfcpu": {
     "description": "",
