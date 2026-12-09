@@ -3892,8 +3892,8 @@
   },
   "houmain.keymapper": {
     "openPr": {
-      "checkedAt": "2026-12-08T08:19:26.5419217Z",
-      "version": "5.8.2"
+      "version": "5.8.2",
+      "checkedAt": "2026-12-09T08:22:32.0298989Z"
     }
   },
   "hrkfdn.ncspot": {
@@ -8754,8 +8754,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "checkedAt": "2026-12-08T08:19:28.309735Z",
-      "version": "1.30.0"
+      "version": "1.30.0",
+      "checkedAt": "2026-12-09T08:22:36.8569353Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
@@ -9207,6 +9207,12 @@
     "validationCount": 1,
     "manifestHash": "D2040345CAAB9D7A51C7843CE96DA3FA5482A53459E1AE7CBEB7CF1A7756A124",
     "version": "1.6.0"
+  },
+  "tinygo-org.tinygo": {
+    "openPr": {
+      "version": "0.45.0",
+      "checkedAt": "2026-12-09T08:23:24.7674456Z"
+    }
   },
   "tinyrack.dotweave": {
     "version": "2.4.0",
