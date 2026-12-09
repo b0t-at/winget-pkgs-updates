@@ -1353,11 +1353,7 @@
     "validationCount": 1,
     "manifestHash": "1B5ECCC78B9CC5E4DF9AA68E4510E4A72E3B4291480EFB4131EFA936FC5F1CB1",
     "lastUpdated": "2026-12-04T01:29:07.9654862Z",
-    "version": "1.2.4",
-    "openPr": {
-      "checkedAt": "2026-12-07T16:19:03.0027657Z",
-      "version": "1.2.4"
-    }
+    "version": "1.2.4"
   },
   "CargoLambda.CargoLambda": {
     "manifestHash": "B8DD0B022742F2371ED57474DE9FEE6CB654CD7DD96A113241259E85D6F5ABF3",
@@ -1385,8 +1381,8 @@
     "lastUpdated": "2026-12-07T04:45:07.7463677Z",
     "manifestHash": "787DAB78BF3E3A97290C84B6F90BED89414C468A72ED978151B8E91689A6AAC0",
     "openPr": {
-      "checkedAt": "2026-12-07T08:22:34.3807941Z",
-      "version": "1.65.1"
+      "version": "1.65.1",
+      "checkedAt": "2026-12-09T04:20:47.465893Z"
     }
   },
   "Carvel.ytt": {
@@ -3086,7 +3082,11 @@
     ],
     "lastUpdated": "2026-12-09T00:51:35.8071361Z",
     "description": "",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "1.44.2",
+      "checkedAt": "2026-12-09T04:19:40.0983394Z"
+    }
   },
   "GavinGe021.hasher": {
     "description": "",
@@ -4909,7 +4909,11 @@
     ],
     "lastUpdated": "2026-12-09T00:51:35.7444178Z",
     "description": "",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "3.0.0",
+      "checkedAt": "2026-12-09T04:19:42.0403761Z"
+    }
   },
   "LocalStack.localstack-cli": {
     "description": "",
@@ -7151,7 +7155,11 @@
     "manifestHash": "B3A3A8674BE06CFAAD655FF4338F4D42AF5803599A02D237D1C94C5E7867AAAA",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "12.28.0"
+    "version": "12.28.0",
+    "openPr": {
+      "version": "12.28.0",
+      "checkedAt": "2026-12-09T04:19:43.1411168Z"
+    }
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
