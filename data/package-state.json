@@ -128,7 +128,7 @@
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
       "version": "0.2.2",
-      "checkedAt": "2026-12-07T20:15:25.6392972Z"
+      "checkedAt": "2026-12-09T00:35:14.9982166Z"
     }
   },
   "AdGuard.AdGuardHome": {
@@ -195,7 +195,11 @@
     ],
     "manifestHash": "5ADC4DCEA6068F2C4EED2BEC60B1A8C32C1AC188E632521E980F9705A58FCF58",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "3.1.1",
+      "checkedAt": "2026-12-09T00:35:15.4025213Z"
+    }
   },
   "agentteamland.atl": {
     "manifestHash": "217D464B3AF5A976B3692E72C12E09689A5A54B67DD5964B66C9032DF1B6D2C9",
@@ -418,7 +422,7 @@
     "description": "",
     "openPr": {
       "version": "3.1.4",
-      "checkedAt": "2026-12-08T00:34:34.37103Z"
+      "checkedAt": "2026-12-09T00:35:17.0523107Z"
     }
   },
   "Anki.Anki": {
@@ -691,8 +695,8 @@
       "90139843007D028966DC761177BBE689FB29459D50E8E4EC903F99BB2CC02FC1"
     ],
     "openPr": {
-      "checkedAt": "2026-12-04T16:20:08.7438257Z",
-      "version": "1.4.92"
+      "version": "1.4.99",
+      "checkedAt": "2026-12-09T00:35:18.1277622Z"
     }
   },
   "AtaraxyLabs.sem": {
@@ -1816,7 +1820,11 @@
     ],
     "manifestHash": "588F1F543144497B8846E9F0DF6BA5509676E80678745055D9F1C39FA2F718E0",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "1.8.3",
+      "checkedAt": "2026-12-09T00:35:13.7793173Z"
+    }
   },
   "CrowdSecurity.CrowdSecWindowsFirewallBouncer": {
     "version": "0.0.6",
@@ -4804,7 +4812,11 @@
     ],
     "manifestHash": "C16A7930BCA6750AAD468F6E5382FEA5BD7EC2BF5E10F4AE16BED23111C2CEF5",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "8.10.0",
+      "checkedAt": "2026-12-09T00:34:19.6090808Z"
+    }
   },
   "leonsnajdr.sast": {
     "validationCount": 1,
@@ -7139,11 +7151,7 @@
     "manifestHash": "878CDB880AE2ABE4E99C90C07BB026A461BE063A617F0FA3A355CEACFC84198D",
     "version": "12.23.0",
     "lastUpdated": "2026-11-24T08:44:06.2158649Z",
-    "state": "VALIDATION_PASSED",
-    "openPr": {
-      "version": "12.26.0",
-      "checkedAt": "2026-12-03T16:23:40.4441663Z"
-    }
+    "state": "VALIDATION_PASSED"
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
@@ -9685,7 +9693,7 @@
     "version": "1.4.2",
     "openPr": {
       "version": "1.5.2",
-      "checkedAt": "2026-12-08T00:34:29.0662656Z"
+      "checkedAt": "2026-12-09T00:35:11.6394986Z"
     }
   },
   "venipa.ytmdesktop": {
