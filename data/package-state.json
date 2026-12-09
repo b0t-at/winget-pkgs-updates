@@ -718,15 +718,15 @@
     }
   },
   "Automattic.Wordpress": {
-    "version": "8.2.6",
-    "manifestHash": "F69AFEB0E170104A0DDF9A7D54F0B4B02C19B2138ABA2DF536823631FB8B0661",
-    "installerHashes": [
-      "B95E6E5F24C72F726B909FB8E139934ECADE020EC7D31DFAED70AA0C2CA8686E"
-    ],
-    "lastUpdated": "2026-11-24T01:10:42.3286301Z",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
     "description": "",
-    "validationCount": 1
+    "lastUpdated": "2026-12-09T16:38:53.2107149Z",
+    "version": "8.2.7",
+    "manifestHash": "F26E293E8662CAF5C881DF0452868F4CD8B80EB16AC78891D034C796714D46FA",
+    "installerHashes": [
+      "20E0E7C9ACD2762954232602B112B7F869C69264B0476FFE642739645222D736"
+    ]
   },
   "Avidemux.Avidemux": {
     "configHealth": {
@@ -1618,15 +1618,15 @@
     ]
   },
   "closeio.Close": {
-    "manifestHash": "AFCA3988F5BAB14FEEC27AB3C3ABBFF74BE253DF6E314E52D1CE9D812EC23B3D",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-02T17:02:46.3570775Z",
-    "installerHashes": [
-      "BEA3DB48267A0ED6F1E537ADBFFCED515BDD036A51F74DF7F606E630B507FC0E"
-    ],
-    "version": "9.5.0",
     "description": "",
-    "validationCount": 1
+    "lastUpdated": "2026-12-09T16:38:53.2259386Z",
+    "version": "9.6.0",
+    "manifestHash": "35A0F07CFBA79CA38A27DD03A8960C4E5A60264A3AE1AC8299FF38FA2D481928",
+    "installerHashes": [
+      "66794CD5C8CF8BC9215767EEC6B8792B2B356CA555AF2A8C8AEFA91E9175FC3F"
+    ]
   },
   "Cloudreve.Cloudreve": {
     "installerHashes": [
@@ -6513,15 +6513,15 @@
     "state": "VALIDATION_PASSED"
   },
   "open-policy-agent.opa": {
-    "installerHashes": [
-      "CEAC79FC9F9EE73A27429E8F291F8841D6638768DB2E93BE2BAB277F5FDFAF1C"
-    ],
-    "manifestHash": "6AEC12820C05E907E5B4893440B6CB87639425574250808C8F25C2CA13FF350C",
     "validationCount": 1,
-    "lastUpdated": "2026-11-27T00:59:04.4333147Z",
+    "state": "VALIDATION_PASSED",
     "description": "",
-    "version": "1.23.0",
-    "state": "VALIDATION_PASSED"
+    "lastUpdated": "2026-12-09T16:38:53.1681383Z",
+    "version": "1.23.1",
+    "manifestHash": "0704FCFC12204E194EA7239B7954AE90FEBAC4600E314D366EB386CB135ADD8E",
+    "installerHashes": [
+      "7A16F0423A111532CF809673DEBC6ECEB819466D148E90219D8DC2CFB64E0ACC"
+    ]
   },
   "OpenChemistry.Avogadro2": {
     "state": "VALIDATION_PASSED",
