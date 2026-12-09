@@ -1726,7 +1726,11 @@
     "lastUpdated": "2026-12-08T12:46:10.4000203Z",
     "description": "",
     "manifestHash": "784F850556FEE7347783104C9E18FABB13300C9068230E3308D310360B9F8465",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "checkedAt": "2026-12-09T12:25:51.4759723Z",
+      "version": "0.0.25"
+    }
   },
   "cpvalente.ontime": {
     "installerHashes": [
@@ -2823,8 +2827,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.3.12",
-      "checkedAt": "2026-12-08T12:20:58.59495Z"
+      "checkedAt": "2026-12-09T12:24:44.351132Z",
+      "version": "3.3.12"
     }
   },
   "Fly-io.flyctl": {
@@ -4257,8 +4261,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-08T16:18:14.5454719Z",
-      "version": "2026.12.5"
+      "checkedAt": "2026-12-09T12:24:46.9770851Z",
+      "version": "2026.12.6"
     }
   },
   "jeffaristi92.Sweeft": {
