@@ -161,7 +161,7 @@
     "manifestHash": "228669FD58D1E35B9EFCD18E9E099EC9D05A2EF96559FAF914F64CB113A41975",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-12-08T16:18:04.4721712Z",
+      "checkedAt": "2026-12-09T16:20:46.2794061Z",
       "version": "0.87.1"
     }
   },
@@ -696,8 +696,8 @@
       "90139843007D028966DC761177BBE689FB29459D50E8E4EC903F99BB2CC02FC1"
     ],
     "openPr": {
-      "version": "1.4.99",
-      "checkedAt": "2026-12-09T00:35:18.1277622Z"
+      "checkedAt": "2026-12-09T16:21:57.3678577Z",
+      "version": "1.5.0"
     }
   },
   "AtaraxyLabs.sem": {
@@ -1354,7 +1354,11 @@
     "validationCount": 1,
     "version": "1.2.6",
     "description": "",
-    "manifestHash": "4E62A2E0A7243AD865FC02A25CF7C0887D29C2DEA86A9D62FEFF80437F814A36"
+    "manifestHash": "4E62A2E0A7243AD865FC02A25CF7C0887D29C2DEA86A9D62FEFF80437F814A36",
+    "openPr": {
+      "checkedAt": "2026-12-09T16:22:01.9975171Z",
+      "version": "1.2.6"
+    }
   },
   "CargoLambda.CargoLambda": {
     "manifestHash": "B8DD0B022742F2371ED57474DE9FEE6CB654CD7DD96A113241259E85D6F5ABF3",
@@ -3316,11 +3320,7 @@
       "1266AD2E315FA11297C67D65093C7B8DE83C29DDBD192221878D8EEAEF4F5FE8",
       "CD7EA6063C95DE245E17E5246E42BDC14BB221792C429DBD239AB3A6ADE6CA6A",
       "4FB8988ABF186158E30AF1B8A0FB3671CF2CB02BC91D7E6CE6996F4C1E922E9A"
-    ],
-    "openPr": {
-      "version": "2.15.0",
-      "checkedAt": "2026-10-19T00:56:40.3764273Z"
-    }
+    ]
   },
   "Google.ContainerTools.Skaffold": {
     "installerHashes": [
@@ -7015,7 +7015,7 @@
     "description": "",
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-08T16:18:16.7345657Z",
+      "checkedAt": "2026-12-09T16:21:00.7875836Z",
       "version": "9.7.0"
     }
   },
