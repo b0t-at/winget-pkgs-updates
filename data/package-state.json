@@ -589,7 +589,11 @@
     "lastUpdated": "2026-12-10T08:48:02.3980548Z",
     "validationCount": 1,
     "description": "",
-    "manifestHash": "5EAC111430F4C0C20238F91FF91D3A373500B13AA4212CAB7247E99285D5633C"
+    "manifestHash": "5EAC111430F4C0C20238F91FF91D3A373500B13AA4212CAB7247E99285D5633C",
+    "openPr": {
+      "checkedAt": "2026-12-10T12:25:12.4457977Z",
+      "version": "3.6.6"
+    }
   },
   "Arihant25.Chargle": {
     "description": "",
@@ -4266,7 +4270,7 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-09T12:24:46.9770851Z",
+      "checkedAt": "2026-12-10T12:25:23.9791912Z",
       "version": "2026.12.6"
     }
   },
