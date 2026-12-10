@@ -161,7 +161,7 @@
     "manifestHash": "228669FD58D1E35B9EFCD18E9E099EC9D05A2EF96559FAF914F64CB113A41975",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-12-09T16:20:46.2794061Z",
+      "checkedAt": "2026-12-10T20:17:06.2632656Z",
       "version": "0.87.1"
     }
   },
@@ -1364,7 +1364,7 @@
     "description": "",
     "manifestHash": "4E62A2E0A7243AD865FC02A25CF7C0887D29C2DEA86A9D62FEFF80437F814A36",
     "openPr": {
-      "checkedAt": "2026-12-09T16:22:01.9975171Z",
+      "checkedAt": "2026-12-10T20:18:19.5548114Z",
       "version": "1.2.6"
     }
   },
@@ -2856,8 +2856,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:17.2425655Z",
-      "version": "0.5.30"
+      "checkedAt": "2026-12-10T20:17:13.7452963Z",
+      "version": "0.5.31"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -7029,7 +7029,7 @@
     "description": "",
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-09T16:21:00.7875836Z",
+      "checkedAt": "2026-12-10T20:17:15.6056065Z",
       "version": "9.7.0"
     }
   },
@@ -9063,7 +9063,7 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:26.8807608Z",
+      "checkedAt": "2026-12-10T20:18:07.3559175Z",
       "version": "5.7.2"
     }
   },
