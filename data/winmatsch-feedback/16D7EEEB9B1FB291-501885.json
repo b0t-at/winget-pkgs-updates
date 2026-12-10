@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 501885,
+  "classification": "ScannerBlocked",
+  "state": "Escalated",
+  "recordedAt": "2026-12-10T06:59:32.0363643+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Defender or the ESRP installer scan blocked the binaries; resubmitting the same files fails again. Quarantine the package until the scanner verdict changes or upstream ships new binaries.",
+  "packageIdentifier": "OakwoodCommons.kvx",
+  "packageVersion": "0.20.0",
+  "evidence": [],
+  "installerTraits": null
+}
