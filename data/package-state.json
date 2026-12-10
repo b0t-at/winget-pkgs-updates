@@ -3385,7 +3385,11 @@
       "52C6D9C7E3172F1B4FDD4FE4701F6F743ACD95A0CB8CBC8D780CF540CE98EC54"
     ],
     "description": "",
-    "lastUpdated": "2026-12-10T01:02:30.340183Z"
+    "lastUpdated": "2026-12-10T01:02:30.340183Z",
+    "openPr": {
+      "checkedAt": "2026-12-10T04:21:17.5078754Z",
+      "version": "37.0"
+    }
   },
   "goplus.xgo": {
     "version": "1.8.0",
@@ -7162,8 +7166,8 @@
     "validationCount": 1,
     "version": "12.28.0",
     "openPr": {
-      "version": "12.28.0",
-      "checkedAt": "2026-12-09T04:19:43.1411168Z"
+      "checkedAt": "2026-12-10T04:21:18.7492383Z",
+      "version": "12.28.0"
     }
   },
   "PocketBase.PocketBase": {
@@ -8712,8 +8716,8 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "checkedAt": "2026-12-04T20:15:54.770434Z",
-      "version": "1.56.0"
+      "checkedAt": "2026-12-10T04:21:20.3839839Z",
+      "version": "1.56.2"
     }
   },
   "stuncloud.uwscr": {
