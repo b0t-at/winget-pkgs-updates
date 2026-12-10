@@ -127,8 +127,8 @@
   },
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
-      "version": "0.2.2",
-      "checkedAt": "2026-12-09T00:35:14.9982166Z"
+      "checkedAt": "2026-12-10T00:40:08.6001348Z",
+      "version": "0.2.2"
     }
   },
   "AdGuard.AdGuardHome": {
@@ -421,8 +421,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.1.4",
-      "checkedAt": "2026-12-09T00:35:17.0523107Z"
+      "checkedAt": "2026-12-10T00:40:10.1277825Z",
+      "version": "3.1.4"
     }
   },
   "Anki.Anki": {
@@ -435,7 +435,11 @@
     "manifestHash": "02C2E030ACB63BA6FB6BDACC29BD44299091F2405A5DF77B00A0090957ABF297",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "26.11"
+    "version": "26.11",
+    "openPr": {
+      "checkedAt": "2026-12-10T00:39:10.7462202Z",
+      "version": "26.11"
+    }
   },
   "ankitshuxe.Neko": {
     "installerHashes": [
@@ -2828,8 +2832,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-09T12:24:44.351132Z",
-      "version": "3.3.12"
+      "checkedAt": "2026-12-10T00:39:17.4148579Z",
+      "version": "3.4.0"
     }
   },
   "Fly-io.flyctl": {
@@ -9707,8 +9711,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "version": "1.5.2",
-      "checkedAt": "2026-12-09T00:35:11.6394986Z"
+      "checkedAt": "2026-12-10T00:40:04.9929815Z",
+      "version": "1.5.2"
     }
   },
   "venipa.ytmdesktop": {
