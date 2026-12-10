@@ -1386,8 +1386,8 @@
     "lastUpdated": "2026-12-07T04:45:07.7463677Z",
     "manifestHash": "787DAB78BF3E3A97290C84B6F90BED89414C468A72ED978151B8E91689A6AAC0",
     "openPr": {
-      "version": "1.65.1",
-      "checkedAt": "2026-12-09T04:20:47.465893Z"
+      "checkedAt": "2026-12-10T08:24:42.2180436Z",
+      "version": "1.65.1"
     }
   },
   "Carvel.ytt": {
@@ -8763,8 +8763,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "version": "1.30.0",
-      "checkedAt": "2026-12-09T08:22:36.8569353Z"
+      "checkedAt": "2026-12-10T08:23:42.075556Z",
+      "version": "1.30.0"
     }
   },
   "SuperRadCompany.Microsandbox": {
@@ -9219,8 +9219,8 @@
   },
   "tinygo-org.tinygo": {
     "openPr": {
-      "version": "0.45.0",
-      "checkedAt": "2026-12-09T08:23:24.7674456Z"
+      "checkedAt": "2026-12-10T08:23:43.1890917Z",
+      "version": "0.45.0"
     }
   },
   "tinyrack.dotweave": {
