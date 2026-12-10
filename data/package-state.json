@@ -1295,7 +1295,11 @@
     ],
     "manifestHash": "C4A9A4A9FB585C58A53C4091B004297493D35EBE3D252146A312BB2EA5C01F1E",
     "lastUpdated": "2026-12-10T12:50:32.1920347Z",
-    "version": "7.19.5"
+    "version": "7.19.5",
+    "openPr": {
+      "version": "7.19.5",
+      "checkedAt": "2026-12-10T16:19:57.5833726Z"
+    }
   },
   "C-POPLO.Unreal-GUI": {
     "installerHashes": [
@@ -1737,8 +1741,8 @@
     "manifestHash": "784F850556FEE7347783104C9E18FABB13300C9068230E3308D310360B9F8465",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-12-09T12:25:51.4759723Z",
-      "version": "0.0.25"
+      "version": "0.0.25",
+      "checkedAt": "2026-12-10T16:20:03.9152217Z"
     }
   },
   "cpvalente.ontime": {
@@ -2836,8 +2840,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-10T00:39:17.4148579Z",
-      "version": "3.4.0"
+      "version": "3.4.1",
+      "checkedAt": "2026-12-10T16:18:51.8339587Z"
     }
   },
   "Fly-io.flyctl": {
