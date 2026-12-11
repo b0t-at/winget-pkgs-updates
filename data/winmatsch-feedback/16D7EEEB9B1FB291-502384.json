@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 502384,
+  "classification": "ScannerBlocked",
+  "state": "Escalated",
+  "recordedAt": "2026-12-11T06:59:38.3356373+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Defender or the ESRP installer scan blocked the binaries; resubmitting the same files fails again. Quarantine the package until the scanner verdict changes or upstream ships new binaries.",
+  "packageIdentifier": "Hanthor.BluefinCLI",
+  "packageVersion": "0.15.12",
+  "evidence": [],
+  "installerTraits": null
+}

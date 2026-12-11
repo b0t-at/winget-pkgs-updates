@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 503119,
+  "classification": "ScannerBlocked",
+  "state": "Escalated",
+  "recordedAt": "2026-12-11T06:59:38.3025326+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Defender or the ESRP installer scan blocked the binaries; resubmitting the same files fails again. Quarantine the package until the scanner verdict changes or upstream ships new binaries.",
+  "packageIdentifier": "holland-built.Bloxsmith",
+  "packageVersion": "3.236.0",
+  "evidence": [],
+  "installerTraits": null
+}
