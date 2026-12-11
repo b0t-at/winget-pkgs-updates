@@ -3395,7 +3395,7 @@
     "description": "",
     "lastUpdated": "2026-12-10T01:02:30.340183Z",
     "openPr": {
-      "checkedAt": "2026-12-10T04:21:17.5078754Z",
+      "checkedAt": "2026-12-11T08:22:28.3836927Z",
       "version": "37.0"
     }
   },
@@ -5391,11 +5391,7 @@
       "2C68C29A4DA486815AB9B36A0EF945A6A5128AF2D1ADE298AEB3763F046875F5"
     ],
     "validationCount": 1,
-    "description": "",
-    "openPr": {
-      "checkedAt": "2026-11-25T00:36:23.9068349Z",
-      "version": "5.2.8"
-    }
+    "description": ""
   },
   "Microsoft.Azure.GuestProxyAgent.AllowListTool": {
     "lastUpdated": "2026-12-07T12:44:09.9834197Z",
@@ -7174,7 +7170,11 @@
     "manifestHash": "B3A3A8674BE06CFAAD655FF4338F4D42AF5803599A02D237D1C94C5E7867AAAA",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "12.28.0"
+    "version": "12.28.0",
+    "openPr": {
+      "checkedAt": "2026-12-11T08:22:29.7017435Z",
+      "version": "12.29.0"
+    }
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
@@ -8722,7 +8722,7 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "checkedAt": "2026-12-10T04:21:20.3839839Z",
+      "checkedAt": "2026-12-11T08:23:22.2736437Z",
       "version": "1.56.2"
     }
   },
