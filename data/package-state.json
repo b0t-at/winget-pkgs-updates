@@ -1855,16 +1855,16 @@
     "lastUpdated": "2026-08-19T15:56:01.4509515Z"
   },
   "CryptoPro.Chromium-Gost": {
-    "validationCount": 1,
-    "version": "156.0.8078.129",
-    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "B9C4287B3BF3EEB75B254CF0D913973E58E7993BF07129CB9AB241DB7AA48B6F",
-      "A7676E47AE1A058D6313743EC329E3E6E9EE495E1FCA1B67296685991B9C23AE"
+      "2599A1E20148D10D0B8AB8B9CA438B87B587B7132F07AC8C023A12F1D8CB0EDF",
+      "1B1DFB9EB871494AA19523951488B87C28005857FB14BEA4BD094B9AE7D20FA1"
     ],
-    "description": "",
-    "lastUpdated": "2026-12-05T16:33:19.1807395Z",
-    "manifestHash": "66709FAAEE5960AAE6ED4B50733F7C26A5DFAB5AA2A34E5DBD126205DA5DE61C"
+    "validationCount": 1,
+    "manifestHash": "9F35BD172EDCD0B94291FD86A05DCD52C500DF8C544DCAA10C3C91EEC5218F5C",
+    "lastUpdated": "2026-12-11T16:55:57.3660667Z",
+    "version": "156.0.8078.149",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "cubezombies.MidnightAthenaeum": {
     "version": "0.24.0",
@@ -3844,15 +3844,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "version": "3.240.0",
-    "lastUpdated": "2026-12-11T08:39:29.0333306Z",
-    "description": "",
-    "state": "VALIDATION_PASSED",
-    "validationCount": 1,
-    "manifestHash": "188CB2DF37CFE7AF5128C6D563BA260EB515100E78BD878C89EA714562659279",
     "installerHashes": [
-      "BA98295CF5BAE460F3D15189EE511E97552E511E2DF22A00A4E07A1E9142DC4D"
-    ]
+      "3CC579406CE4DE885AFFD9CF563366680A03FA5CA4871DB1CCA339E6A8B82451"
+    ],
+    "validationCount": 1,
+    "manifestHash": "253E2BE5B8D18EA96E403B0D0062BBF94B4ED33C6A7C474748AE52559C7C174B",
+    "lastUpdated": "2026-12-11T16:55:57.1884813Z",
+    "version": "3.248.0",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -4693,15 +4693,15 @@
     }
   },
   "koedame.chordsketch": {
-    "state": "VALIDATION_PASSED",
-    "version": "0.9.1",
-    "validationCount": 1,
-    "manifestHash": "1DBE6240A7E55E3EFA037B0B52BB320369461050C73E31CDCECBF0EC147FD94B",
-    "description": "",
-    "lastUpdated": "2026-11-20T13:02:07.2789383Z",
     "installerHashes": [
-      "C1918B0B8C9418A3ED8BC63401E9E1D6FF8BB1F9C65A887B215197F83CF1E38D"
-    ]
+      "FE4741955061BFF5683BBC840AB2ACDEF8C6BC7B265DABF09ACAB739E4D46501"
+    ],
+    "validationCount": 1,
+    "manifestHash": "9F412907E154EBC2F9F43289ABCB6EC4F411936B34459C2DE2105BD9AAE5D070",
+    "lastUpdated": "2026-12-11T16:55:57.3095062Z",
+    "version": "0.10.0",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "KRTirtho.Spotube": {
     "manifestHash": "48B938BDAA7E2ADCDF3C6E7B71A7214AF24FFD5388F587258C452A189DDE760D",
@@ -5387,14 +5387,14 @@
     "description": ""
   },
   "Micronaut.Launch": {
-    "manifestHash": "82686070FA51F68864F49C7356DD517B2C3E5C930B00C7E549ED8F2F62324AB6",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-11-24T20:38:13.4208554Z",
-    "version": "5.2.8",
     "installerHashes": [
-      "2C68C29A4DA486815AB9B36A0EF945A6A5128AF2D1ADE298AEB3763F046875F5"
+      "3D85EAECFF9474F92728CBFC121CDD107904E3F9C86A6E421FB40BA22E7EF566"
     ],
     "validationCount": 1,
+    "manifestHash": "E77EE7A3E34D8C0C3BBA879C655AD122DB7CDFF51E611CAD73224A4B2BB9310A",
+    "lastUpdated": "2026-12-11T16:55:57.4153911Z",
+    "version": "5.2.9",
+    "state": "VALIDATION_PASSED",
     "description": ""
   },
   "Microsoft.Azure.GuestProxyAgent.AllowListTool": {
@@ -5581,16 +5581,16 @@
     "manifestHash": "D27B9887E10667D00156C71BE8BE02FB353CAA440DF7D4FB37C853177DDA6530"
   },
   "mikf.gallery-dl.Nightly": {
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "C2FA5157616DA7871D043CE8E1B75786D183F635980A11B3411925FA2E36AC0B",
-    "lastUpdated": "2026-12-08T04:44:09.3371993Z",
-    "version": "2026.12.08",
-    "validationCount": 1,
-    "description": "",
     "installerHashes": [
-      "09654BC03D0BBBDBC809C50BF399A2FE0E02C6977AF07CE82117D2CD54AAF9D8",
-      "F29C67A5DD65D2DFEBADBEECE31954486506FABBCD91B048A5560754027B4955"
-    ]
+      "7F41D159C2775F9DD96B9DD82FBDAFCC1E761EFA03E74431C51B81EB3AC0C228",
+      "262176C843E137647B6ACDD79B8218E2079C517E117BF2A42629812190AF2ACF"
+    ],
+    "validationCount": 1,
+    "manifestHash": "E669C1E9C7180D5A23B33881DDDCD6E842562035B2933E08A2D3C4AE4AA1D50D",
+    "lastUpdated": "2026-12-11T16:55:57.3883305Z",
+    "version": "2026.12.11",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "MilkShift.GoofCord": {
     "state": "VALIDATION_PASSED",
@@ -5743,14 +5743,14 @@
     "state": "VALIDATION_PASSED"
   },
   "Monghoul.Monghoul": {
-    "manifestHash": "A979791E57EEC4644FDB91568AAF7E176484EB0EAFCCE829A9C9FEFC7351C850",
-    "validationCount": 1,
-    "lastUpdated": "2026-11-27T20:43:44.4888713Z",
-    "state": "VALIDATION_PASSED",
-    "version": "2.2.0",
     "installerHashes": [
-      "CCEE231E8BEBC7F31BF7A1032C9B65E43AA8D71F3311015D26689DBC408ABD2A"
+      "AB2AFD4E33FBD2612A21EA24615E76C28D3F6EAEE05EA71098EAD24DEFD75419"
     ],
+    "validationCount": 1,
+    "manifestHash": "DDDDEFFE50274DB28EC7DD8F9B97B233A8387768FC4AA7BD8D676B7201F9A76B",
+    "lastUpdated": "2026-12-11T16:55:57.3303464Z",
+    "version": "2.3.0",
+    "state": "VALIDATION_PASSED",
     "description": ""
   },
   "MongoDB.MongoDBAtlasCLI": {
@@ -8583,15 +8583,15 @@
     "manifestHash": "5A69A6F93E7EC218398D5D9852B270632F14CC7ACAE58A848184EC2261A0128D"
   },
   "StacksLabs.Clarinet": {
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-04T16:49:58.05108Z",
-    "validationCount": 1,
     "installerHashes": [
-      "B5531131E8626480F9B7257285042974146A41BD75D5EFE5BD7B23AFC8102B25"
+      "097E7FC04863AB4960E6C2AB32FD8BC6211C31532A489194AFA20936BD2C98B4"
     ],
-    "description": "",
-    "manifestHash": "8335B0B6447640F75645E29AA6544C0DCAE975F30B491D1CBD5B2583A88D7F42",
-    "version": "4.2.0"
+    "validationCount": 1,
+    "manifestHash": "1E0EB8809D5557C66B1A2C0A87CF508BF56C424457E2CE1BD7A296860E3D6548",
+    "lastUpdated": "2026-12-11T16:55:57.2751376Z",
+    "version": "4.3.0",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "stakpak.agent": {
     "description": "",
