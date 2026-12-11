@@ -127,7 +127,7 @@
   },
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
-      "checkedAt": "2026-12-10T00:40:08.6001348Z",
+      "checkedAt": "2026-12-11T04:20:45.4318432Z",
       "version": "0.2.2"
     }
   },
@@ -421,7 +421,7 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-10T00:40:10.1277825Z",
+      "checkedAt": "2026-12-11T04:20:47.2928389Z",
       "version": "3.1.4"
     }
   },
@@ -9721,7 +9721,7 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "checkedAt": "2026-12-10T00:40:04.9929815Z",
+      "checkedAt": "2026-12-11T04:20:40.8076533Z",
       "version": "1.5.2"
     }
   },
