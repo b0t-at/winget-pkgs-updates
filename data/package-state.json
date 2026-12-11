@@ -924,15 +924,15 @@
     "version": "0.5"
   },
   "BenjaminLSR.HandheldCompanion": {
-    "lastUpdated": "2026-11-21T20:47:30.1522252Z",
-    "description": "",
-    "state": "VALIDATION_PASSED",
-    "validationCount": 2,
-    "version": "1.4.0.2",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-11T01:01:17.8410515Z",
+    "version": "1.5.2.1",
     "installerHashes": [
-      "044F54A1E53989C26751D564EBCA3FF193695869FE69FCC8CF62748492880E6F"
+      "238FDF41073783C6C6619A01D4994F2B522A2E48F2C43CFFE247A47CB03D9E82"
     ],
-    "manifestHash": "EEBCA3C2F6EB496367C566864BB923FE7B908996E9DB3E8B326F3595E7D2AECF"
+    "description": "",
+    "manifestHash": "03AE6433838D5177222A5FB473098E06119F5B3F1EE3CDBB6C0CB87EFDA6C9C3",
+    "state": "VALIDATION_PASSED"
   },
   "BenModigell.Vibes": {
     "lastUpdated": "2026-08-29T17:06:32.6440726Z",
@@ -3840,15 +3840,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
+    "validationCount": 1,
+    "lastUpdated": "2026-12-11T01:01:17.9302492Z",
+    "version": "3.236.0",
     "installerHashes": [
-      "0A74DCE5AC2288108481654CCBD55E37E6687FCEC6BBC0BC4F6056D07FDCA6AC"
+      "178B0903D414CD2595019DF90BE2693009059D768481225AD9BB0D144443B071"
     ],
-    "manifestHash": "6A0DB84C88D6EA0A43119A7B0DB4727EB3D32049E16A8F96E5BEDA0785BE4325",
     "description": "",
-    "lastUpdated": "2026-12-09T08:49:09.0871321Z",
-    "version": "3.216.0",
-    "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "manifestHash": "13D1C5BF8A7E7A08F4305C6ACDA1BB37EF2EAA58D93C92C888CE7354887D2ED1",
+    "state": "VALIDATION_PASSED"
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -4451,15 +4451,15 @@
   },
   "JustArchiNET.ArchiSteamFarm": {
     "validationCount": 1,
-    "version": "7.0.0.11",
-    "lastUpdated": "2026-12-03T12:57:50.8956684Z",
-    "description": "",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-11T01:01:17.9016825Z",
+    "version": "7.0.0.12",
     "installerHashes": [
-      "2B418E5D595AA2B5DC158CEC25E83479938195F7B775A928BCDCEC25F2F8CBB7",
-      "8740699AF1A66E7520969B6ADD1A4576EBE47515D52F4319D902D97CC9E02CBB"
+      "2F029AEFD3BE1DF1F5442AD8B8EAE119915DCE6D45F0CD5C57E3F76F56C96A8F",
+      "76FD92173E12C2A002B3351F8EB59A28652DE96C92E845EE73CBD5BEA085A2D8"
     ],
-    "manifestHash": "CFFFCF8F7E61219D30FD90ADBE28EE73F72CE33306CD09FD3481FF71E2A96DB5"
+    "description": "",
+    "manifestHash": "109517683D696E69788D29A2F96E119BC18DD3D1618736D62608EACF7D59D738",
+    "state": "VALIDATION_PASSED"
   },
   "k0sproject.k0sctl": {
     "description": "",
@@ -5002,14 +5002,14 @@
     "version": "4.1.26190"
   },
   "LoxSmoke.OpenLogiNet": {
-    "lastUpdated": "2026-12-09T04:41:37.4391659Z",
-    "manifestHash": "39F3D6D9CBF47A138E730CC20C803ECA2945E88A40221AE1CE34D5513CF96FCB",
-    "installerHashes": [
-      "47ECD8C636104C61C760242C7D1C3E6E8BB01E7BF1E2EF0BEE29DDB19D47D789"
-    ],
     "validationCount": 1,
-    "version": "0.30.0",
+    "lastUpdated": "2026-12-11T01:01:17.8806Z",
+    "version": "0.31.0",
+    "installerHashes": [
+      "384BC893629F05A2DFECB534409DECC67C6E61B6515F5330555115B940D305B2"
+    ],
     "description": "",
+    "manifestHash": "DAC7ABD662E1181CC488D5881E988B261C925720921D1B5E258211E9463ED7F3",
     "state": "VALIDATION_PASSED"
   },
   "LuantiTeam.Luanti": {
