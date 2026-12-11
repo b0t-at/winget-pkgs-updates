@@ -1157,7 +1157,11 @@
     "installerHashes": [
       "AABE5013C10209BDBF1EDB869AA2649C30BC6BB019AC0A1CC04097B131984BBE",
       "C013156A7CBF91C94B92538AD0C46815871DC6EADF15BC12A04E605FC44767FF"
-    ]
+    ],
+    "openPr": {
+      "checkedAt": "2026-12-11T12:24:53.4525719Z",
+      "version": "0.27.0"
+    }
   },
   "BlackwellSystems.shelfctl": {
     "manifestHash": "E6A5C090C621B9CC81504F055C837993516333A4A4A711B48325CF67BB128651",
@@ -2374,8 +2378,8 @@
     "state": "VALIDATION_PASSED",
     "manifestHash": "3EAB1E5A6E607AC40A8D48C149D5E5B2207604A2D465245704CB6FD111942437",
     "openPr": {
-      "version": "6.3.6",
-      "checkedAt": "2026-12-07T04:19:07.8672012Z"
+      "checkedAt": "2026-12-11T12:23:15.6833538Z",
+      "version": "6.5.8"
     }
   },
   "elfpie.TizenAppInstaller": {
@@ -8769,7 +8773,7 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "checkedAt": "2026-12-10T08:23:42.075556Z",
+      "checkedAt": "2026-12-11T12:23:54.5724336Z",
       "version": "1.30.0"
     }
   },
@@ -9225,7 +9229,7 @@
   },
   "tinygo-org.tinygo": {
     "openPr": {
-      "checkedAt": "2026-12-10T08:23:43.1890917Z",
+      "checkedAt": "2026-12-11T12:23:55.6706368Z",
       "version": "0.45.0"
     }
   },
@@ -9407,11 +9411,7 @@
     "validationCount": 1,
     "lastUpdated": "2026-09-11T21:04:35.4609329Z",
     "manifestHash": "0599C988F17860456E962C794B5CC4F25F7220EADEFAB4BC51CC0C9CDA439256",
-    "version": "3.0.2",
-    "openPr": {
-      "version": "3.0.2",
-      "checkedAt": "2026-09-12T00:55:26.0225839Z"
-    }
+    "version": "3.0.2"
   },
   "Turin.tmuxw": {
     "validationCount": 1,
