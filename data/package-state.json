@@ -3032,16 +3032,16 @@
     }
   },
   "GAM-Team.gam.Portable": {
-    "installerHashes": [
-      "CD71964DFD9DA9BC3940B1E82C67859DBB6F5954C02ADBC59E401C96D123F5DE",
-      "8ADAB80084240B324B1635C978D860B0268A519BAB7E3CA143C03A1A1775270F"
-    ],
-    "manifestHash": "65A304D6E0151A27E8944FB9BFB2D92ECA77E4D6A2F722FC7A764C451B94C35C",
+    "lastUpdated": "2026-12-11T20:42:46.104919Z",
     "description": "",
-    "lastUpdated": "2026-12-09T08:49:09.0554116Z",
-    "version": "7.56.00",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "version": "7.56.01",
+    "installerHashes": [
+      "A939089DD3E679ADAC6D7C4B0E400AF74BBEDE7E7970CB6805E5CE079E6C99C4",
+      "D3EE86E9CB05325FBCC1ADD0BABC03C317878D0451925D35AB3F7AF93F86E089"
+    ],
+    "manifestHash": "8D9A4067754D481DAAD22AC4B1211C8BD19466700C1653CFA78C615E23A79A7A"
   },
   "GAM-Team.GotYourBack": {
     "description": "",
@@ -4575,15 +4575,15 @@
     "manifestHash": "E337D31194DC262BD749953DC26C6BFACBD02D0059B32FCA8B2569DE89179D58"
   },
   "KellyElton.Max.Backup": {
-    "version": "0.2.36",
+    "lastUpdated": "2026-12-11T20:42:46.1743811Z",
     "description": "",
-    "lastUpdated": "2026-12-06T08:45:40.8972695Z",
-    "manifestHash": "6C8C6A6D9A9B53278655EF8617443207101A14F95CDEEC0852A605E80686F058",
-    "installerHashes": [
-      "69A3275B883872F0C5C86700EC23DF77A2B288B949C0FB915B3835D06F829237"
-    ],
     "validationCount": 1,
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "version": "0.2.37",
+    "installerHashes": [
+      "6419A35A906A0496DC14C7637084387988D517C70B42D7B76FA4DB031A9B54CE"
+    ],
+    "manifestHash": "477A97E58830A3839B51E939483618B93C20AD76A561AA5AAAB1C0DB07C70B3C"
   },
   "Kesomannen.Gale": {
     "version": "1.21.0",
@@ -8501,15 +8501,15 @@
     "validationCount": 3
   },
   "SpikeHD.Dorion": {
-    "installerHashes": [
-      "69177808072584B80943BE340964B17E5D40B2BE68C106A8AFB42CFF7BD22014"
-    ],
-    "version": "7.0.1",
-    "manifestHash": "76EB05A3FE3665E711891555D5779A86EF43E6B691042A986C78B25D0ACDA594",
-    "validationCount": 1,
+    "lastUpdated": "2026-12-11T20:42:46.1563326Z",
     "description": "",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-10-28T01:25:41.8089044Z"
+    "version": "7.1.0",
+    "installerHashes": [
+      "9C66BE1FE7D21553574E95042277B6ED9526F8ECC367CCBDED55A4E48431614B"
+    ],
+    "manifestHash": "E498AF478B1C356E2715504E77288DC1FBF7990ACF8B70B3FDC976456E7C67F8"
   },
   "sprout2000.Elephicon": {
     "version": "4.3.1",
@@ -9407,15 +9407,15 @@
     "version": "1.3.11"
   },
   "tuna-f1sh.cyme": {
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "E40D3D77BEC7C42378ECE627BE832CE0D2FD6B1A571CBAB5317A3FA76C5E7944"
-    ],
+    "lastUpdated": "2026-12-11T20:42:46.1915263Z",
     "description": "",
     "validationCount": 1,
-    "lastUpdated": "2026-09-11T21:04:35.4609329Z",
-    "manifestHash": "0599C988F17860456E962C794B5CC4F25F7220EADEFAB4BC51CC0C9CDA439256",
-    "version": "3.0.2"
+    "state": "VALIDATION_PASSED",
+    "version": "3.1.0",
+    "installerHashes": [
+      "09441B0F8BF75AC7A834CAA4AA98D90E9299834B707B4F9DAF98DAC2235B04E9"
+    ],
+    "manifestHash": "45EBD7DB4DF9940CA79471BDE805F4CC9621ED2E0398AC7D4DB92BE95304852D"
   },
   "Turin.tmuxw": {
     "validationCount": 1,
