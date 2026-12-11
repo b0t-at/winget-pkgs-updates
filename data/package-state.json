@@ -144,7 +144,7 @@
       "E5D19389B3399818532B2CF3AA3AAEA28888594FC563BD564F5CA06D889634C9"
     ],
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:08.0983717Z",
+      "checkedAt": "2026-12-11T00:38:53.0076054Z",
       "version": "1.0.2"
     }
   },
@@ -1780,7 +1780,7 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:13.3956991Z",
+      "checkedAt": "2026-12-11T00:38:56.883611Z",
       "version": "0.35.0"
     }
   },
@@ -2230,7 +2230,7 @@
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:13.9012195Z",
+      "checkedAt": "2026-12-11T00:38:57.8008128Z",
       "version": "0.66.3"
     }
   },
@@ -4657,7 +4657,7 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:21.5356749Z",
+      "checkedAt": "2026-12-11T00:39:10.1304162Z",
       "version": "4.5.1"
     }
   },
@@ -5442,7 +5442,7 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:22.1579145Z",
+      "checkedAt": "2026-12-11T00:39:10.5501152Z",
       "version": "1.7.756201"
     }
   },
@@ -5552,7 +5552,7 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:22.6496682Z",
+      "checkedAt": "2026-12-11T00:39:10.9208999Z",
       "version": "1.11.0"
     }
   },
@@ -7174,11 +7174,7 @@
     "manifestHash": "B3A3A8674BE06CFAAD655FF4338F4D42AF5803599A02D237D1C94C5E7867AAAA",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "12.28.0",
-    "openPr": {
-      "checkedAt": "2026-12-10T04:21:18.7492383Z",
-      "version": "12.28.0"
-    }
+    "version": "12.28.0"
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
