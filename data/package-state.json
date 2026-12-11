@@ -591,7 +591,7 @@
     "description": "",
     "manifestHash": "5EAC111430F4C0C20238F91FF91D3A373500B13AA4212CAB7247E99285D5633C",
     "openPr": {
-      "checkedAt": "2026-12-10T12:25:12.4457977Z",
+      "checkedAt": "2026-12-11T16:19:08.9503556Z",
       "version": "3.6.6"
     }
   },
@@ -791,7 +791,11 @@
     "installerHashes": [
       "AB7E1B51B8BA38D82BA8862ED8CA16BB2733B5490E311D741BBAF4156A3EF33B",
       "563A9948EB86A397F1426317452B7EAEC589D69FED346EC7640B848B4B4C3FDA"
-    ]
+    ],
+    "openPr": {
+      "checkedAt": "2026-12-11T16:19:45.6893322Z",
+      "version": "1.35.0"
+    }
   },
   "axodotdev.dist": {
     "lastUpdated": "2026-11-03T09:08:27.687067Z",
@@ -2840,8 +2844,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.4.1",
-      "checkedAt": "2026-12-10T16:18:51.8339587Z"
+      "checkedAt": "2026-12-11T16:19:17.4978449Z",
+      "version": "3.4.1"
     }
   },
   "Fly-io.flyctl": {
@@ -4274,7 +4278,7 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-10T12:25:23.9791912Z",
+      "checkedAt": "2026-12-11T16:19:28.9091567Z",
       "version": "2026.12.6"
     }
   },
@@ -6403,8 +6407,8 @@
       "933794EE1D670137F5116C9DE7FC7DB092FA97C6B823ABA848DDB8A7EA030828"
     ],
     "openPr": {
-      "version": "0.40.17",
-      "checkedAt": "2026-11-23T08:22:19.4039722Z"
+      "checkedAt": "2026-12-11T16:19:30.2469917Z",
+      "version": "0.40.22"
     }
   },
   "Ombrelin.PandocGui": {
