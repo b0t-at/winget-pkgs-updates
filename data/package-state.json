@@ -1574,15 +1574,15 @@
     }
   },
   "cinnyapp.cinny-desktop": {
-    "version": "5.0.1",
-    "validationCount": 1,
-    "installerHashes": [
-      "AD49758356E47784FE42BDEAE8E5B297830D5BEEC7284DE711B13587E78150FD"
-    ],
-    "lastUpdated": "2026-12-08T12:46:10.3836898Z",
+    "state": "VALIDATION_PASSED",
+    "version": "5.0.2",
     "description": "",
-    "manifestHash": "5E3430F699163A756A6E92566C2E285291BFD52776AABC5F7F23173A2AF04514",
-    "state": "VALIDATION_PASSED"
+    "validationCount": 1,
+    "manifestHash": "5C787957C22A03E13BE7A13F17CE0347BAA391DE3E92BCA79ED76AB95425DB6E",
+    "lastUpdated": "2026-12-11T04:39:26.2222919Z",
+    "installerHashes": [
+      "74147E1FC667C9F65FBB070786949CA0F2AD68593DADE4768401108616992B62"
+    ]
   },
   "CircleCI.CLI": {
     "lastUpdated": "2026-08-18T01:43:26.5735973Z",
@@ -10182,14 +10182,14 @@
     "version": "0.25.0"
   },
   "xpipe-io.xpipe.portable": {
-    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "manifestHash": "F955BF27CDB6E2C5DEAE6427D4D86D9F9F24F9B239DF4F58013E4FFAA6475F9A",
+    "version": "24.15",
     "description": "",
-    "lastUpdated": "2026-12-03T08:52:14.6568546Z",
-    "version": "24.14",
+    "validationCount": 1,
+    "manifestHash": "DB2FA73C069E9CBD53BD410BE72F4D27282ECDE1E348283466407FADE1FBD8C8",
+    "lastUpdated": "2026-12-11T04:39:26.2584593Z",
     "installerHashes": [
-      "370DA0CEEDF31D69676B3B793C95DE6B53E641E950E8C835B0AB9F9C54C2F32A"
+      "46FB9E8305F4A2196428B9F9728D59BAE6773137BDD3FD461B5E3D0118E677BE"
     ]
   },
   "xssnick.TON-Torrent": {
