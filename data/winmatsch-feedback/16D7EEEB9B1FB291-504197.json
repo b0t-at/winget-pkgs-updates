@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 504197,
+  "classification": "TransientInternalError",
+  "state": "RetryScheduled",
+  "recordedAt": "2026-12-12T06:55:23.063881+00:00",
+  "retryAfter": "2026-12-12T07:55:23.0615555+00:00",
+  "learnedOverrideSignal": null,
+  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "packageIdentifier": "OakwoodCommons.kvx",
+  "packageVersion": "0.21.0",
+  "evidence": [],
+  "installerTraits": null
+}
