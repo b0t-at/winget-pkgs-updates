@@ -498,7 +498,11 @@
     "validationCount": 1,
     "installerHashes": [
       "F85E4313A6C34F5F58D31E4C4701943378EB69A323EB670261787014DA957D63"
-    ]
+    ],
+    "openPr": {
+      "version": "0.15.3",
+      "checkedAt": "2026-12-12T12:21:13.804766Z"
+    }
   },
   "AppiumDevelopers.AppiumInspector": {
     "state": "VALIDATION_PASSED",
@@ -2947,7 +2951,11 @@
     "validationCount": 1,
     "installerHashes": [
       "C52B8F05DE7C2B4B5F9D881F02C70E60C4A8A140590CA3A241D7EB2A1F161F77"
-    ]
+    ],
+    "openPr": {
+      "version": "5.6.9",
+      "checkedAt": "2026-12-12T12:21:18.979673Z"
+    }
   },
   "FrankBijnen.ExifToolGUI": {
     "state": "VALIDATION_PASSED",
@@ -3409,8 +3417,8 @@
     "description": "",
     "lastUpdated": "2026-12-10T01:02:30.340183Z",
     "openPr": {
-      "checkedAt": "2026-12-11T08:22:28.3836927Z",
-      "version": "37.0"
+      "version": "37.0",
+      "checkedAt": "2026-12-12T12:21:19.8801501Z"
     }
   },
   "goplus.xgo": {
@@ -4288,8 +4296,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-11T16:19:28.9091567Z",
-      "version": "2026.12.6"
+      "version": "2026.12.7",
+      "checkedAt": "2026-12-12T12:21:20.2030563Z"
     }
   },
   "jeffaristi92.Sweeft": {
