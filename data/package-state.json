@@ -144,7 +144,7 @@
       "E5D19389B3399818532B2CF3AA3AAEA28888594FC563BD564F5CA06D889634C9"
     ],
     "openPr": {
-      "checkedAt": "2026-12-11T00:38:53.0076054Z",
+      "checkedAt": "2026-12-12T00:38:56.9666118Z",
       "version": "1.0.2"
     }
   },
@@ -1788,7 +1788,7 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-12-11T00:38:56.883611Z",
+      "checkedAt": "2026-12-12T00:39:00.0518024Z",
       "version": "0.35.0"
     }
   },
@@ -2238,7 +2238,7 @@
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-12-11T00:38:57.8008128Z",
+      "checkedAt": "2026-12-12T00:39:00.4488898Z",
       "version": "0.66.3"
     }
   },
@@ -2864,8 +2864,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-10T20:17:13.7452963Z",
-      "version": "0.5.31"
+      "checkedAt": "2026-12-12T00:39:03.8596295Z",
+      "version": "0.5.32"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -4934,11 +4934,7 @@
     ],
     "lastUpdated": "2026-12-09T00:51:35.7444178Z",
     "description": "",
-    "validationCount": 1,
-    "openPr": {
-      "version": "3.0.0",
-      "checkedAt": "2026-12-09T04:19:42.0403761Z"
-    }
+    "validationCount": 1
   },
   "LocalStack.localstack-cli": {
     "description": "",
@@ -5446,7 +5442,7 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "checkedAt": "2026-12-11T00:39:10.5501152Z",
+      "checkedAt": "2026-12-12T00:39:59.002742Z",
       "version": "1.7.756201"
     }
   },
@@ -5556,7 +5552,7 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-11T00:39:10.9208999Z",
+      "checkedAt": "2026-12-12T00:39:59.3730785Z",
       "version": "1.11.0"
     }
   },
@@ -7033,7 +7029,7 @@
     "description": "",
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-10T20:17:15.6056065Z",
+      "checkedAt": "2026-12-12T00:39:59.8252937Z",
       "version": "9.7.0"
     }
   },
@@ -8730,8 +8726,8 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "checkedAt": "2026-12-11T08:23:22.2736437Z",
-      "version": "1.56.2"
+      "checkedAt": "2026-12-12T00:40:01.3488382Z",
+      "version": "1.56.3"
     }
   },
   "stuncloud.uwscr": {
@@ -9067,7 +9063,7 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-10T20:18:07.3559175Z",
+      "checkedAt": "2026-12-12T00:40:02.2931663Z",
       "version": "5.7.2"
     }
   },
