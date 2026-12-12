@@ -251,7 +251,11 @@
     "validationCount": 1,
     "version": "0.19.18",
     "manifestHash": "8AB6A8731CCC7E140DC6B05BA80230BC1F61DBABC07B20D0340D41BA3E8ACFE4",
-    "lastUpdated": "2026-12-12T01:06:20.625791Z"
+    "lastUpdated": "2026-12-12T01:06:20.625791Z",
+    "openPr": {
+      "checkedAt": "2026-12-12T04:18:41.579559Z",
+      "version": "0.19.18"
+    }
   },
   "alegauss.ClaudeCodeTray": {
     "validationCount": 1,
@@ -470,8 +474,8 @@
     "lastUpdated": "2026-08-22T08:51:40.3505732Z",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-09-15T12:33:14.6941346Z",
-      "version": "0.2.2"
+      "checkedAt": "2026-12-12T04:19:19.4847296Z",
+      "version": "0.3.0"
     }
   },
   "AntiMicroX.antimicrox": {
@@ -1161,7 +1165,11 @@
     "validationCount": 1,
     "version": "0.27.1",
     "manifestHash": "2117FFE8704484BB71F05349FCBD00838286C7CC123EBD4630B9BA8845C7C988",
-    "lastUpdated": "2026-12-12T01:06:20.7474573Z"
+    "lastUpdated": "2026-12-12T01:06:20.7474573Z",
+    "openPr": {
+      "checkedAt": "2026-12-12T04:19:21.0172598Z",
+      "version": "0.27.1"
+    }
   },
   "BlackwellSystems.shelfctl": {
     "manifestHash": "E6A5C090C621B9CC81504F055C837993516333A4A4A711B48325CF67BB128651",
@@ -1650,7 +1658,11 @@
     "validationCount": 1,
     "version": "4.20.0",
     "manifestHash": "1EAE42D0218B7BC0BF31A998822FD40FCB1109FDEE353FAD74936AB5E98ACA79",
-    "lastUpdated": "2026-12-12T01:06:20.8178695Z"
+    "lastUpdated": "2026-12-12T01:06:20.8178695Z",
+    "openPr": {
+      "checkedAt": "2026-12-12T04:20:12.8474279Z",
+      "version": "4.20.0"
+    }
   },
   "CoderKinley.Musik": {
     "version": "2.1.1",
@@ -4661,7 +4673,7 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "checkedAt": "2026-12-11T00:39:10.1304162Z",
+      "checkedAt": "2026-12-12T04:18:48.6095694Z",
       "version": "4.5.1"
     }
   },
