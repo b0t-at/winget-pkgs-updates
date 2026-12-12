@@ -490,15 +490,15 @@
     "description": ""
   },
   "AppFlowy.AppFlowy": {
+    "manifestHash": "7B93B651ACBC3617747DE64915A0920685779FAB60E1CF98C2911B613F389B3D",
     "description": "",
-    "version": "0.15.2",
-    "manifestHash": "2232B21B8A44E276BD4048E776377A191B79202277B6A3ABAA9F35072637AF95",
-    "installerHashes": [
-      "F9A235B91B527EA0C88782A1AC2F25670C90DB366FCDCB4B5B50A446C3DFE61B"
-    ],
-    "lastUpdated": "2026-12-07T08:43:52.3250727Z",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "version": "0.15.3",
+    "lastUpdated": "2026-12-12T08:40:28.0345346Z",
+    "validationCount": 1,
+    "installerHashes": [
+      "F85E4313A6C34F5F58D31E4C4701943378EB69A323EB670261787014DA957D63"
+    ]
   },
   "AppiumDevelopers.AppiumInspector": {
     "state": "VALIDATION_PASSED",
@@ -2939,15 +2939,15 @@
     "version": "3.24.0"
   },
   "FrancisBanyikwa.MediaDownloader": {
-    "installerHashes": [
-      "5A7D69B1F36D9E25CDEAB01612AFB7C08E929C15E43476EFD9D380B335BB50FD"
-    ],
+    "manifestHash": "4F866DE25E2D8771E313DD7670ABAA5FEFCFF4962DB67F69768711A71D3B6AB9",
     "description": "",
-    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "version": "5.6.8",
-    "lastUpdated": "2026-11-04T12:53:32.4115594Z",
-    "manifestHash": "2BF0E09958265785D471E44B1AFE21DDA62D732C2FA0B22B4705441E917564BB"
+    "version": "5.6.9",
+    "lastUpdated": "2026-12-12T08:40:27.8911833Z",
+    "validationCount": 1,
+    "installerHashes": [
+      "C52B8F05DE7C2B4B5F9D881F02C70E60C4A8A140590CA3A241D7EB2A1F161F77"
+    ]
   },
   "FrankBijnen.ExifToolGUI": {
     "state": "VALIDATION_PASSED",
@@ -3345,15 +3345,15 @@
     "version": "2.16.0"
   },
   "Google.ContainerTools.Skaffold": {
-    "installerHashes": [
-      "4CA20B716F4756B0F5E2A06B13BF9CB189EBC8E6978665F274F8FD23FBCF47D6"
-    ],
+    "manifestHash": "D20A5E8B8E3886F49A349F60D77C87312ECC7EB6F3ED20198A720E6058EAEEB8",
     "description": "",
     "state": "VALIDATION_PASSED",
-    "manifestHash": "5E1CDA481E149E101C04B3135FB786B370625EC4CBF5314E552A7A3C182D2C4D",
+    "version": "2.26.0",
+    "lastUpdated": "2026-12-12T08:40:28.0107131Z",
     "validationCount": 1,
-    "version": "2.25.0",
-    "lastUpdated": "2026-09-17T20:53:14.2050338Z"
+    "installerHashes": [
+      "7A5CE21A55FB668D4FC629DEC727D7D56A3A38A5BE886E614FCAFF74EE5FC28A"
+    ]
   },
   "Google.FirebaseCLI": {
     "state": "VALIDATION_PASSED",
