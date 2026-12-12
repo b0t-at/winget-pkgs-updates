@@ -1764,14 +1764,14 @@
     }
   },
   "cpvalente.ontime": {
-    "installerHashes": [
-      "915BE5CAA1AECDFA513C21DED7FF1762CCED5BCDF8702B6D308A07ECADD17C85"
-    ],
-    "version": "4.16.0",
-    "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "lastUpdated": "2026-11-27T16:46:51.3084773Z",
-    "manifestHash": "AC5F328C42B848947431411F1710809C45F83DFE0D2197BFAF29A2CDD7300D96",
+    "installerHashes": [
+      "9B87BE4EE9BF3504BBD930A328A3536352D2282E1934AB8109C63CB9ED9ADA7D"
+    ],
+    "manifestHash": "3FE372E78D79CDA5BF6D8EDA0F0DC6A461A9434315211A5F15681495568529B6",
+    "lastUpdated": "2026-12-12T16:28:48.311901Z",
+    "version": "4.16.1",
+    "state": "VALIDATION_PASSED",
     "description": ""
   },
   "Crate-CI.Typos": {
@@ -2277,14 +2277,14 @@
     "validationCount": 1
   },
   "Dystroy.broot": {
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-11-03T05:06:03.8608388Z",
-    "manifestHash": "BCF9C2219EA90214A7C4AF53D2F3C726AC3F21F0291CB228219CBC3B930179B7",
-    "version": "1.62.0",
     "validationCount": 1,
     "installerHashes": [
-      "13630AE5D3B011DDC81FCA05CB80DBEE6189DAD3BA393DD477F5F687C7B5106D"
+      "F13DFBFBEB4069AFDA24CA336B8869B87266BC3FF439361D02DA45D3C5BE5D2E"
     ],
+    "manifestHash": "D629D3604521DEB0581CC65D37786A871E261DE336B0DA74F95621BF447BA4F1",
+    "lastUpdated": "2026-12-12T16:28:48.2532782Z",
+    "version": "1.63.0",
+    "state": "VALIDATION_PASSED",
     "description": ""
   },
   "Easure.HelpMePrint": {
