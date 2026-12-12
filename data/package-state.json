@@ -1165,11 +1165,7 @@
     "validationCount": 1,
     "version": "0.27.1",
     "manifestHash": "2117FFE8704484BB71F05349FCBD00838286C7CC123EBD4630B9BA8845C7C988",
-    "lastUpdated": "2026-12-12T01:06:20.7474573Z",
-    "openPr": {
-      "checkedAt": "2026-12-12T04:19:21.0172598Z",
-      "version": "0.27.1"
-    }
+    "lastUpdated": "2026-12-12T01:06:20.7474573Z"
   },
   "BlackwellSystems.shelfctl": {
     "manifestHash": "E6A5C090C621B9CC81504F055C837993516333A4A4A711B48325CF67BB128651",
@@ -1374,11 +1370,7 @@
     "installerHashes": [
       "744CB121C9DF77595F8AE19AD19A964D9F2F6ADB2F013592DC5EFB2D913D7D70",
       "3DA8D6AD5B4A14CC44C330C44CCDC26386860DC5EB8E6C5BC690EFA0B53A7F8F"
-    ],
-    "openPr": {
-      "version": "1.2.7",
-      "checkedAt": "2026-12-11T20:17:47.451389Z"
-    }
+    ]
   },
   "CargoLambda.CargoLambda": {
     "manifestHash": "B8DD0B022742F2371ED57474DE9FEE6CB654CD7DD96A113241259E85D6F5ABF3",
@@ -1647,6 +1639,12 @@
     "installerHashes": [
       "66794CD5C8CF8BC9215767EEC6B8792B2B356CA555AF2A8C8AEFA91E9175FC3F"
     ]
+  },
+  "CloudCDN.Stratos": {
+    "openPr": {
+      "version": "0.0.25",
+      "checkedAt": "2026-12-12T08:21:48.4362386Z"
+    }
   },
   "Cloudreve.Cloudreve": {
     "state": "VALIDATION_PASSED",
@@ -4942,7 +4940,11 @@
       "8AFF1E9D8D7D2C6B70FFEAFD5CFC07B26FDD533E31384480B29C0421BE9166CE",
       "8ABEC9D19F684A5BC099D408E41A391B9E691553C8E9A182B0A1F21BEA7F6D79"
     ],
-    "manifestHash": "7364990C84B97990CA3211873CBF206E526C93EAC89A2A52E9FD425B824DDB2D"
+    "manifestHash": "7364990C84B97990CA3211873CBF206E526C93EAC89A2A52E9FD425B824DDB2D",
+    "openPr": {
+      "version": "3.0.1",
+      "checkedAt": "2026-12-12T08:20:32.4281627Z"
+    }
   },
   "LocalStack.localstack-cli": {
     "description": "",
@@ -9729,8 +9731,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "checkedAt": "2026-12-11T04:20:40.8076533Z",
-      "version": "1.5.2"
+      "version": "1.5.2",
+      "checkedAt": "2026-12-12T08:20:50.7228887Z"
     }
   },
   "venipa.ytmdesktop": {
