@@ -3421,8 +3421,8 @@
     "description": "",
     "lastUpdated": "2026-12-10T01:02:30.340183Z",
     "openPr": {
-      "version": "37.0",
-      "checkedAt": "2026-12-12T12:21:19.8801501Z"
+      "checkedAt": "2026-12-13T12:22:21.4730821Z",
+      "version": "37.0"
     }
   },
   "goplus.xgo": {
@@ -4300,8 +4300,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "version": "2026.12.7",
-      "checkedAt": "2026-12-12T12:21:20.2030563Z"
+      "checkedAt": "2026-12-13T12:22:21.9529427Z",
+      "version": "2026.12.7"
     }
   },
   "jeffaristi92.Sweeft": {
