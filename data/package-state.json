@@ -599,8 +599,8 @@
     "description": "",
     "manifestHash": "5EAC111430F4C0C20238F91FF91D3A373500B13AA4212CAB7247E99285D5633C",
     "openPr": {
-      "checkedAt": "2026-12-12T20:15:46.4586528Z",
-      "version": "3.6.6"
+      "version": "3.6.6",
+      "checkedAt": "2026-12-13T20:16:18.3544741Z"
     }
   },
   "Arihant25.Chargle": {
@@ -2862,8 +2862,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-12T20:15:50.7458111Z",
-      "version": "3.4.1"
+      "version": "3.4.1",
+      "checkedAt": "2026-12-13T20:16:23.2362675Z"
     }
   },
   "Fly-io.flyctl": {
