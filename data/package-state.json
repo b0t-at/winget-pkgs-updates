@@ -2190,7 +2190,11 @@
     "manifestHash": "3FE0E11A58FEF1E6FF99B2746E602E38DC06429FCCD91E7BCDC4C05C1565FAAE",
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-10T04:36:27.8655665Z"
+    "lastUpdated": "2026-12-10T04:36:27.8655665Z",
+    "openPr": {
+      "version": "0.9.14",
+      "checkedAt": "2026-12-13T04:20:50.3619707Z"
+    }
   },
   "Docker.DockerCompose": {
     "validationCount": 1,
@@ -4679,8 +4683,8 @@
     "description": "",
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
-      "checkedAt": "2026-12-12T04:18:48.6095694Z",
-      "version": "4.5.1"
+      "version": "4.5.1",
+      "checkedAt": "2026-12-13T04:19:31.6481423Z"
     }
   },
   "kmiya-culti.RLogin": {
