@@ -1397,14 +1397,14 @@
   },
   "CarthageSoftware.Mago": {
     "installerHashes": [
-      "3B1A50EC77712AB7E0A496482A195F3610A143F11FA63DC37F3CAE5CD2D6D30F"
+      "04BDAAF536EFB2E1DA467F3542CD6B89DFBA270EFD5EC113AE8160B866B822C2"
     ],
-    "description": "",
+    "version": "1.66.2",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "1.65.1",
-    "lastUpdated": "2026-12-07T04:45:07.7463677Z",
-    "manifestHash": "787DAB78BF3E3A97290C84B6F90BED89414C468A72ED978151B8E91689A6AAC0"
+    "lastUpdated": "2026-12-13T04:39:19.1716279Z",
+    "description": "",
+    "manifestHash": "321F650F9B55EC28D69A91125E4CEEF72B39A3D3A90E63B9B4F4C46CE973F9A2"
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -2537,15 +2537,15 @@
     "lastUpdated": "2026-11-20T20:06:20.9139544Z"
   },
   "errata-ai.Vale": {
-    "description": "",
-    "validationCount": 1,
-    "manifestHash": "B2F2447381B0676F6A2B7B80CC691F0D334E4AAFA5B50220EED0BA02F058A58B",
     "installerHashes": [
-      "83D386E01822990132E40CDAA7290F72DD06622B3198B49EBFCFC6EF915DCF6D"
+      "414C2BAF39A70FA38C326BC39BC9B34C5AA78AA2A0E1BB28750EA5FF0BBE4ABA"
     ],
-    "lastUpdated": "2026-12-05T20:32:25.3462592Z",
+    "version": "3.31.0",
     "state": "VALIDATION_PASSED",
-    "version": "3.30.0"
+    "validationCount": 1,
+    "lastUpdated": "2026-12-13T04:39:19.2052625Z",
+    "description": "",
+    "manifestHash": "820019D49A6C5E5AA369760C0D34F49BBE65680689ED21BA638BA93CCC0E7B1A"
   },
   "Essenciary.Githical": {
     "version": "0.1.5",
