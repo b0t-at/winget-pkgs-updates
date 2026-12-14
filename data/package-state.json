@@ -2188,8 +2188,8 @@
     "state": "VALIDATION_PASSED",
     "lastUpdated": "2026-12-10T04:36:27.8655665Z",
     "openPr": {
-      "version": "0.9.14",
-      "checkedAt": "2026-12-13T04:20:50.3619707Z"
+      "checkedAt": "2026-12-14T08:26:47.5104659Z",
+      "version": "0.9.14"
     }
   },
   "Docker.DockerCompose": {
@@ -9757,8 +9757,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "version": "1.5.2",
-      "checkedAt": "2026-12-13T08:20:56.4508752Z"
+      "checkedAt": "2026-12-14T08:24:55.7465825Z",
+      "version": "1.5.2"
     }
   },
   "venipa.ytmdesktop": {
