@@ -600,7 +600,7 @@
     "manifestHash": "5EAC111430F4C0C20238F91FF91D3A373500B13AA4212CAB7247E99285D5633C",
     "openPr": {
       "version": "3.6.6",
-      "checkedAt": "2026-12-13T20:16:18.3544741Z"
+      "checkedAt": "2026-12-14T20:16:47.8772038Z"
     }
   },
   "Arihant25.Chargle": {
@@ -2859,7 +2859,7 @@
     "description": "",
     "openPr": {
       "version": "3.4.1",
-      "checkedAt": "2026-12-13T20:16:23.2362675Z"
+      "checkedAt": "2026-12-14T20:17:08.6515209Z"
     }
   },
   "Fly-io.flyctl": {
@@ -2874,8 +2874,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-12T00:39:03.8596295Z",
-      "version": "0.5.32"
+      "version": "0.5.34",
+      "checkedAt": "2026-12-14T20:17:18.288638Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
