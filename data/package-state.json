@@ -225,9 +225,9 @@
     "version": "0.9.2",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/1ay1/agentty/releases/download/v0.9.73/agentty-windows-x86_64.msi",
-      "tag": "v0.9.73",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/1ay1/agentty/releases/download/v0.9.76/agentty-windows-x86_64.msi",
+      "tag": "v0.9.76",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "Aiden1020.LocalSubs": {
@@ -1003,9 +1003,9 @@
     ],
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/biglexj/Ely-Tesia/releases/download/v1.0.9/ElyTesia-Windows-1.0.9.msi",
-      "tag": "v1.0.9",
-      "checkedAt": "2026-11-02T05:23:42.730629Z"
+      "detail": "No release asset matches: https://github.com/biglexj/Ely-Tesia/releases/download/v1.1.0/ElyTesia-Windows-1.1.0.msi",
+      "tag": "v1.1.0",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "binbat.live777": {
@@ -1933,9 +1933,9 @@
   "CyberTimon.RapidRAW": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.2/01_RapidRAW_v1.7.2_windows_x64.msi https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.2/01_RapidRAW_v1.7.2_windows-11-arm_arm64.msi",
-      "tag": "v1.7.2",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.3/01_RapidRAW_v1.7.3_windows_x64.msi https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.3/01_RapidRAW_v1.7.3_windows-11-arm_arm64.msi",
+      "tag": "v1.7.3",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "CycloneDX.CLI": {
@@ -2714,17 +2714,17 @@
     "manifestHash": "B71804EBD6739D98C6E34F0D3613216C18D387E56278378D0033B1DC3D56B99D",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/facebook/pyrefly/releases/download/1.5.2/pyrefly-windows-x86_64.zip https://github.com/facebook/pyrefly/releases/download/1.5.2/pyrefly-windows-arm64.zip",
-      "tag": "1.5.2",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/facebook/pyrefly/releases/download/1.5.3/pyrefly-windows-x86_64.zip https://github.com/facebook/pyrefly/releases/download/1.5.3/pyrefly-windows-arm64.zip",
+      "tag": "1.5.3",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "FahrenheitResearch.ArWen": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/FahrenheitResearch/arwen/releases/download/v3.0.12/gpuwm-bridges-v3.0.12-win-x86_64.zip",
-      "tag": "v3.0.12",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/FahrenheitResearch/arwen/releases/download/v3.0.15/gpuwm-bridges-v3.0.15-win-x86_64.zip",
+      "tag": "v3.0.15",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "fairdataihub.SODA-for-SPARC": {
@@ -3032,9 +3032,9 @@
     ],
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/futrime/lip/releases/download/v0.46.0/lip-0.46.0-win-arm64.zip https://github.com/futrime/lip/releases/download/v0.46.0/lip-0.46.0-win-x64.zip",
-      "tag": "v0.46.0",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/futrime/lip/releases/download/v0.48.0/lip-0.48.0-win-arm64.zip https://github.com/futrime/lip/releases/download/v0.48.0/lip-0.48.0-win-x64.zip",
+      "tag": "v0.48.0",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "fwupd.fwupd": {
@@ -4154,9 +4154,9 @@
   "j178.Prek": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/j178/prek/releases/download/v0.6.0/prek-i686-pc-windows-msvc.zip",
-      "tag": "v0.6.0",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/j178/prek/releases/download/v0.6.1/prek-i686-pc-windows-msvc.zip",
+      "tag": "v0.6.1",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "JackTrip.JackTrip": {
@@ -4733,9 +4733,9 @@
     "validationCount": 0,
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/KRTirtho/spotube/releases/download/v6.1.0/Spotube-windows-x86_64-setup.exe https://github.com/KRTirtho/spotube/releases/download/v6.1.0/Spotube-windows-x86_64-setup.exe",
-      "tag": "v6.1.0",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/KRTirtho/spotube/releases/download/v6.2.0/Spotube-windows-x86_64-setup.exe https://github.com/KRTirtho/spotube/releases/download/v6.2.0/Spotube-windows-x86_64-setup.exe",
+      "tag": "v6.2.0",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "Kubernetes.clusterctl": {
@@ -4917,9 +4917,9 @@
   "Litenova.Fuse": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/Litenova-Solutions/Fuse/releases/download/v7.2.0/fuse-7.2.0-setup.exe",
-      "tag": "v7.2.0",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/Litenova-Solutions/Fuse/releases/download/v7.3.0/fuse-7.3.0-setup.exe",
+      "tag": "v7.3.0",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "LittleTijn.SpookyView": {
@@ -5070,9 +5070,9 @@
     "validationCount": 1,
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop-Setup-2.0.3.exe",
-      "tag": "v2.0.3",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop-Setup-2.1.1.exe",
+      "tag": "v2.1.1",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "lukehaas.RunJS": {
@@ -5343,9 +5343,9 @@
   "Metanorma.Metanorma": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/metanorma/packed-mn/releases/download/v1.19.1-1/metanorma-windows-x86_64.zip",
-      "tag": "v1.19.1-1",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/metanorma/packed-mn/releases/download/v1.19.2-2/metanorma-windows-x86_64.zip",
+      "tag": "v1.19.2-2",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "Mew.Wrec": {
@@ -5424,7 +5424,13 @@
     "description": "",
     "installerHashes": [
       "3B5355E69719C743F5D80D2A6D9866EC0F0A1836A04F3393690C46D4EDF09DA2"
-    ]
+    ],
+    "configHealth": {
+      "status": "AssetMissing",
+      "detail": "No release asset matches: https://github.com/Azure/GuestProxyAgent/releases/download/1.0.55/allowListTool.exe",
+      "tag": "1.0.55",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
+    }
   },
   "Microsoft.Azure.TemplateAnalyzer": {
     "manifestHash": "9839DCB8411645A535E800F194840DEC617BF1159688EF5BB43A79536F8D6A4A",
@@ -6707,9 +6713,9 @@
     "lastUpdated": "2026-09-25T16:53:52.6738769Z",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/getopenscreen/openscreen/releases/download/v2.4.0/Openscreen.Setup.2.4.0.exe",
-      "tag": "v2.4.0",
-      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+      "detail": "No release asset matches: https://github.com/getopenscreen/openscreen/releases/download/v2.5.0/Openscreen.Setup.2.5.0.exe",
+      "tag": "v2.5.0",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "OpenStenoProject.Plover": {
@@ -7278,9 +7284,9 @@
   "Prey.Prey": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/prey/prey-node-client/releases/download/v1.13.44/prey-windows-1.13.44-x86.msi",
-      "tag": "v1.13.44",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/prey/prey-node-client/releases/download/v1.13.45/prey-windows-1.13.45-x86.msi",
+      "tag": "v1.13.45",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "Primecount.Primecount": {
@@ -7365,7 +7371,13 @@
       "D1B7C882A310DC97925D69B7CA50864B05BF01A597A8B4C3E0EEBE3093553B4D"
     ],
     "lastUpdated": "2026-11-06T12:45:16.930934Z",
-    "manifestHash": "3CD83BD397A96F746C169A3759C8840AA9851C1EFC9C244B5480BDCF820152B0"
+    "manifestHash": "3CD83BD397A96F746C169A3759C8840AA9851C1EFC9C244B5480BDCF820152B0",
+    "configHealth": {
+      "status": "AssetMissing",
+      "detail": "No release asset matches: https://github.com/PSerban93/Achievements/releases/download/1.3.4/Achievements-Setup-1.3.4.exe",
+      "tag": "v1.3.4",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
+    }
   },
   "Pulsar-Edit.Pulsar": {
     "installerHashes": [
@@ -7427,9 +7439,9 @@
     "validationCount": 1,
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/opengisch/QField/releases/download/v4.4.0/qfield-v4.4.0-windows-x64.exe",
-      "tag": "v4.4.0",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/opengisch/QField/releases/download/v4.4.1/qfield-v4.4.1-windows-x64.exe",
+      "tag": "v4.4.1",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "qp888n.Yumedana": {
@@ -7744,7 +7756,13 @@
     ],
     "state": "VALIDATION_PASSED",
     "description": "",
-    "manifestHash": "2A4E4393181F6A9F31EF912BB48DB4EF2082C681D78BC977BC40135029AD03FD"
+    "manifestHash": "2A4E4393181F6A9F31EF912BB48DB4EF2082C681D78BC977BC40135029AD03FD",
+    "configHealth": {
+      "status": "RepoMissing",
+      "detail": "The GitHub repository does not exist or is not readable.",
+      "tag": "",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
+    }
   },
   "RohitKumarNaidu.Forgevena": {
     "validationCount": 1,
@@ -8011,9 +8029,9 @@
     "lastUpdated": "2026-05-20T22:15:05.5255716Z",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Windows-ARM.zip",
-      "tag": "v11.6.9",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/schollz/croc/releases/download/v11.7.2/croc_v11.7.2_Windows-ARM.zip",
+      "tag": "v11.7.2",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "scimusmn.stele": {
@@ -8537,9 +8555,9 @@
     "lastUpdated": "2026-10-28T05:05:30.1273085Z",
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/sprout2000/elephicon/releases/download/v5.0.1/Elephicon-5.0.1-win32-x64-installer.exe",
-      "tag": "v5.0.1",
-      "checkedAt": "2026-11-30T05:27:02.3515351Z"
+      "detail": "No release asset matches: https://github.com/sprout2000/elephicon/releases/download/v5.0.2/Elephicon-5.0.2-win32-x64-installer.exe",
+      "tag": "v5.0.2",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "sprout2000.LeafView": {
@@ -8695,9 +8713,9 @@
   "StirlingTools.StirlingPDF": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-win-installer.exe",
-      "tag": "v3.5.0",
-      "checkedAt": "2026-11-23T05:25:09.1687664Z"
+      "detail": "No release asset matches: https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-win-installer.exe",
+      "tag": "v3.6.1",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "Storj.Uplink": {
@@ -9276,9 +9294,9 @@
     ],
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/tldraw/tldraw-offline/releases/download/v1.26.0/tldraw-offline-win-x64.exe https://github.com/tldraw/tldraw-offline/releases/download/v1.26.0/tldraw-offline-win-arm64.exe",
-      "tag": "v1.26.0",
-      "checkedAt": "2026-12-07T05:28:34.6789865Z"
+      "detail": "No release asset matches: https://github.com/tldraw/tldraw-offline/releases/download/v1.27.0/tldraw-offline-win-x64.exe https://github.com/tldraw/tldraw-offline/releases/download/v1.27.0/tldraw-offline-win-arm64.exe",
+      "tag": "v1.27.0",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   },
   "tobylai-toby.qmcli": {
@@ -10465,7 +10483,13 @@
       "4E701479BD982379D37D6B3146129FAFD6DA0B66B791693A7CB58CEA5D3C5A46"
     ],
     "state": "VALIDATION_PASSED",
-    "manifestHash": "86EBA9F4DD8BF10F06FE55AB1433EB873A98011FB9F7C564ACDFCC46B33F6685"
+    "manifestHash": "86EBA9F4DD8BF10F06FE55AB1433EB873A98011FB9F7C564ACDFCC46B33F6685",
+    "configHealth": {
+      "status": "AssetMissing",
+      "detail": "No release asset matches: https://github.com/ZauJulio/ZeroWhats/releases/download/vmain/ZeroWhats_main_x64_en-US.msi",
+      "tag": "main",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
+    }
   },
   "zemoto.WhatAmIHearing": {
     "state": "VALIDATION_PASSED",
@@ -10564,9 +10588,9 @@
   "ZugferdCommunity.QubaViewer": {
     "configHealth": {
       "status": "AssetMissing",
-      "detail": "No release asset matches: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.0.0/Quba.2.0.0.msi",
-      "tag": "2.0.0",
-      "checkedAt": "2026-10-26T05:33:55.3656372Z"
+      "detail": "No release asset matches: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba.2.1.0.msi",
+      "tag": "v2.1.0",
+      "checkedAt": "2026-12-14T05:29:20.6752601Z"
     }
   }
 }
