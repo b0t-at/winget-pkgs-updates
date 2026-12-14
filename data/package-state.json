@@ -6626,15 +6626,15 @@
     "description": ""
   },
   "OpenGeos.GeoLibre": {
-    "installerHashes": [
-      "C5671EA5516440196F534FE6C95BFE899FF2B10BBD8DB58DFA33C8EC84524CB3"
-    ],
+    "validationCount": 1,
     "description": "",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1,
-    "version": "3.13.0",
-    "lastUpdated": "2026-12-07T04:45:07.8099197Z",
-    "manifestHash": "561A2B8E734CC2A4A03288189848B7A4BB78F471D9B9B3EBF2D3E2537F63747C"
+    "installerHashes": [
+      "4206C69E5E3295C79EFAD03CAEA998743047387A6FA21242568F9C91E7727D2F"
+    ],
+    "version": "3.14.0",
+    "lastUpdated": "2026-12-14T12:41:33.8466757Z",
+    "manifestHash": "8D5B8D2B4794DAD6C8633746B6E774DFE4200CC0A8005E5BABCD590F39BCE6F2"
   },
   "OpenHV.OpenHV": {
     "description": "",
@@ -9242,15 +9242,15 @@
     "manifestHash": "EB77E211E0242B3ADEDC3475B18A93E4CA0ADB79A7E687CB894BB3B7DEA0A83B"
   },
   "Thurbeen.thurbox": {
-    "description": "",
-    "manifestHash": "368752E5687B9C9D08EBFC9E3D74FD94D896A8CD7A4976AB7855CA3FEC6F35DA",
-    "lastUpdated": "2026-12-13T12:38:24.50283Z",
     "validationCount": 1,
-    "version": "3.44.0",
+    "description": "",
     "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "B101F6AAE20BB6E198AA61029A8CA4F697E6959552F0CF31A95E28020C5F8CA1"
-    ]
+      "77F264393F4A66E1810F119DDD25250DBC8B9DF2B3BA91E15F2FEE2C4376690D"
+    ],
+    "version": "3.44.1",
+    "lastUpdated": "2026-12-14T12:41:33.7669098Z",
+    "manifestHash": "53648DE23DA98CBB241B9A24E5CC02F363A525F1EDC53864E57DC56E9BF77DFE"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
