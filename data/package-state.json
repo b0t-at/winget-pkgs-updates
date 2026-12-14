@@ -1305,8 +1305,8 @@
     "lastUpdated": "2026-12-10T12:50:32.1920347Z",
     "version": "7.19.5",
     "openPr": {
-      "checkedAt": "2026-12-13T00:44:07.9614356Z",
-      "version": "7.19.5"
+      "version": "7.19.5",
+      "checkedAt": "2026-12-14T04:23:11.8055063Z"
     }
   },
   "C-POPLO.Unreal-GUI": {
@@ -1400,11 +1400,7 @@
     "validationCount": 1,
     "lastUpdated": "2026-12-13T04:39:19.1716279Z",
     "description": "",
-    "manifestHash": "321F650F9B55EC28D69A91125E4CEEF72B39A3D3A90E63B9B4F4C46CE973F9A2",
-    "openPr": {
-      "version": "1.66.2",
-      "checkedAt": "2026-12-13T08:21:08.7767573Z"
-    }
+    "manifestHash": "321F650F9B55EC28D69A91125E4CEEF72B39A3D3A90E63B9B4F4C46CE973F9A2"
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -4684,7 +4680,7 @@
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
       "version": "4.5.1",
-      "checkedAt": "2026-12-13T04:19:31.6481423Z"
+      "checkedAt": "2026-12-14T04:22:10.3048752Z"
     }
   },
   "kmiya-culti.RLogin": {
@@ -8748,8 +8744,8 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "checkedAt": "2026-12-13T00:43:58.0343538Z",
-      "version": "1.56.3"
+      "version": "1.56.3",
+      "checkedAt": "2026-12-14T04:22:11.7496874Z"
     }
   },
   "stuncloud.uwscr": {
@@ -9085,8 +9081,8 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-13T00:43:58.9065625Z",
-      "version": "5.7.2"
+      "version": "5.7.2",
+      "checkedAt": "2026-12-14T04:22:12.6837353Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
