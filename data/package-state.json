@@ -2254,8 +2254,8 @@
   },
   "dragonflylee.switchfin": {
     "manifestHash": "DF859E47D11C6D0F7E194632F11C45B35A3690E30E17EF82A9EE0779229007D1",
-    "lastUpdated": "2026-12-14T20:25:13.8428662Z",
-    "validationCount": 1,
+    "lastUpdated": "2026-12-15T01:05:17.2057441Z",
+    "validationCount": 2,
     "version": "1.0.1",
     "installerHashes": [
       "8725BA7FDDBCCAA4EB50686D3971913C15230FCB71977000F803C2559C7BC9E7",
@@ -2263,7 +2263,7 @@
       "E98B332E8CBDF9D417E2AD4B86B0AB0A59B190FCD9D74158DE14F27F743F9195"
     ],
     "description": "",
-    "state": "VALIDATION_FAILED"
+    "state": "VALIDATION_PASSED"
   },
   "Dweymouth.Supersonic": {
     "description": "",
@@ -2701,6 +2701,17 @@
       "checkedAt": "2026-12-08T20:15:12.1862118Z"
     }
   },
+  "Fabio286.antares": {
+    "installerHashes": [
+      "CA26B1AE0F80A1A239ABAA3DC5737ECEFD7F6E1D7B3F81C221B46B1AAD25F07F"
+    ],
+    "manifestHash": "3F388D95FFFA9E67517468DC51312F395D1A54F6C55F8817D17601BCF6C21E55",
+    "lastUpdated": "2026-12-15T01:05:17.1676273Z",
+    "validationCount": 1,
+    "version": "1.0.0",
+    "state": "VALIDATION_PASSED",
+    "description": ""
+  },
   "facebook.pyrefly": {
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -2744,14 +2755,14 @@
   },
   "Fangyuan025.Chaty": {
     "manifestHash": "F7522F6848E8C1C7192F9CDA6CF7914A92DC47208960F2936EA252628A57C3E8",
-    "lastUpdated": "2026-12-14T20:25:13.7858772Z",
-    "validationCount": 1,
+    "lastUpdated": "2026-12-15T01:05:17.1145249Z",
+    "validationCount": 2,
     "version": "2.4.7",
     "installerHashes": [
       "9A1F2B2F7CFE2A5D946EE2BE5EB08B37B7A82B826579F32DCE7BCD55686B539F"
     ],
     "description": "",
-    "state": "VALIDATION_FAILED"
+    "state": "VALIDATION_PASSED"
   },
   "Feho.LogNav": {
     "installerHashes": [
@@ -4809,14 +4820,14 @@
   },
   "LANCommander.Server": {
     "installerHashes": [
-      "C2C4BCE67DFA8EE025D51FE337E57D4D11FB868359CCB1821764C8C8A7CD3CD7",
-      "4BC7B84C40D0D6AA5744B395AF99B97E015374690DEADC3687B840ACAC67F08E"
+      "C3039353D7E11417581A01E9EDCD467BA90CCC9C227756687D054D465FE83C27",
+      "121ED8338C7301FCCF35C23A6E6811637AB1DF5CFA1E20D723C3D94C9A19ED9D"
     ],
-    "version": "2.2.1",
-    "state": "VALIDATION_PASSED",
+    "manifestHash": "3479AE9782935C9B021AB788B26B90C845351EE1127634FCCB565E3978900154",
+    "lastUpdated": "2026-12-15T01:05:17.1416996Z",
     "validationCount": 1,
-    "lastUpdated": "2026-11-27T16:46:51.3753971Z",
-    "manifestHash": "91BE3EA694DFE910419DD10E29861B20115FFEA473B47B26AAEA8C5A42A479C2",
+    "version": "2.2.2",
+    "state": "VALIDATION_PASSED",
     "description": ""
   },
   "Lando.Lando": {
@@ -7094,7 +7105,7 @@
   },
   "PicGo.PicGo": {
     "description": "",
-    "validationCount": 2,
+    "validationCount": 3,
     "version": "3.1.0",
     "state": "VALIDATION_FAILED",
     "manifestHash": "10426F0FC9AA07523409B5B0B37324A71AC185A0DCB7881FFB7FBF76F946F56F",
@@ -7103,7 +7114,7 @@
       "3F113AB379A9060D317C9FAB3FB818A7E98605785A18DC35152A75BD8E3A3720",
       "2BDD6AC79EC443025F00F79526B28F85E7872CA4CB022969EFFAFB04368A56B3"
     ],
-    "lastUpdated": "2026-12-14T16:45:32.411603Z"
+    "lastUpdated": "2026-12-15T01:05:17.0572007Z"
   },
   "Picocrypt-NG.Picocrypt-NG": {
     "state": "VALIDATION_PASSED",
