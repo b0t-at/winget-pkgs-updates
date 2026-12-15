@@ -3057,15 +3057,15 @@
     }
   },
   "GAM-Team.gam.Portable": {
-    "manifestHash": "E6EB1B58B9686DAB7C564809446EA4432C63F84444CB2885FA83AEA1BE94B421",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-14T04:54:40.6099329Z",
-    "version": "7.56.03",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-15T04:36:54.2698155Z",
+    "manifestHash": "27BE85902423C086F264E45B3DAF25CF38DEDA8C7F07D52F75BFEE86A1F25376",
     "installerHashes": [
-      "5A2B27991B4571B2A0F9957ED63D77087240F04505C3E8E9AB635F85561906AC",
-      "A4089A0B7DAE480F0A5C07281F609467DD3493795F6CE5B9B3351FCCCE24182D"
+      "1BF89FA1EBDDF73C76198E5EADF4120D4CD4F79D189A65AD8697B33660490FBA",
+      "72FDE9902966D3981665CD7136525EFDD32A63533C1B5B7EE7B2935A03F6F893"
     ],
+    "validationCount": 1,
+    "version": "7.56.04",
+    "state": "VALIDATION_PASSED",
     "description": ""
   },
   "GAM-Team.GotYourBack": {
@@ -3873,15 +3873,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "manifestHash": "4FB693B24640372ACEAF74857CEB9D9F63E5C273438EE02680A4E68A94AA2D55",
+    "lastUpdated": "2026-12-15T04:36:54.2902063Z",
+    "manifestHash": "FDE63900BD22FDCB96EFCEF41EECB291221FCFDB591D94C439EE8E0723172ED9",
     "installerHashes": [
-      "7A20C26FBC14E1CCFC9B7F69A2CCACFBC992E622C8F0CC39BD2FF9C760B8F980"
+      "DBC68A77EF5F83A4F26BD5C9CD347F35E1A0F317847F0ACBC70D04E332CD6179"
     ],
-    "state": "VALIDATION_PASSED",
-    "version": "3.250.1",
     "validationCount": 1,
-    "description": "",
-    "lastUpdated": "2026-12-13T00:53:18.8165974Z"
+    "version": "3.252.1",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -4808,15 +4808,15 @@
   },
   "LANCommander.Launcher": {
     "manifestHash": "68AEC5D5937E4BF7D3BD7B2558BB200DFB7D2EE205C98A6517DD544CF6A62261",
-    "lastUpdated": "2026-12-14T20:25:13.9063431Z",
-    "validationCount": 1,
+    "lastUpdated": "2026-12-15T04:36:54.2355485Z",
+    "validationCount": 2,
     "version": "2.2.2",
     "installerHashes": [
       "3C6B1A768BCF07AC29FA3A68AF603307831B55C3852008F512C045666F88BDDD",
       "6D2B97296338ED3701BA32EB76874800AF569ABEC1D094E263B96A972C65501B"
     ],
     "description": "",
-    "state": "VALIDATION_FAILED"
+    "state": "VALIDATION_PASSED"
   },
   "LANCommander.Server": {
     "installerHashes": [
