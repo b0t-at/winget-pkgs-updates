@@ -593,11 +593,7 @@
     "lastUpdated": "2026-12-10T08:48:02.3980548Z",
     "validationCount": 1,
     "description": "",
-    "manifestHash": "5EAC111430F4C0C20238F91FF91D3A373500B13AA4212CAB7247E99285D5633C",
-    "openPr": {
-      "version": "3.6.6",
-      "checkedAt": "2026-12-14T20:16:47.8772038Z"
-    }
+    "manifestHash": "5EAC111430F4C0C20238F91FF91D3A373500B13AA4212CAB7247E99285D5633C"
   },
   "Arihant25.Chargle": {
     "description": "",
@@ -1299,11 +1295,7 @@
     ],
     "manifestHash": "C4A9A4A9FB585C58A53C4091B004297493D35EBE3D252146A312BB2EA5C01F1E",
     "lastUpdated": "2026-12-10T12:50:32.1920347Z",
-    "version": "7.19.5",
-    "openPr": {
-      "version": "7.19.5",
-      "checkedAt": "2026-12-15T08:23:16.0660514Z"
-    }
+    "version": "7.19.5"
   },
   "C-POPLO.Unreal-GUI": {
     "installerHashes": [
@@ -2881,8 +2873,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.34",
-      "checkedAt": "2026-12-14T20:17:18.288638Z"
+      "checkedAt": "2026-12-15T20:17:39.3513102Z",
+      "version": "0.5.35"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
