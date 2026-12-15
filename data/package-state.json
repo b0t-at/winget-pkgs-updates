@@ -3336,15 +3336,15 @@
     "manifestHash": "F1342582E0FF441FE1D78F5CC9C91517EA55630E7DD115903870F35748E90B19"
   },
   "GoHarbor.Harbor": {
-    "installerHashes": [
-      "065AD0A4E4D99B9BC3F693961BFA923C80A79BF150D1549214577BE85A3EE5B6"
-    ],
-    "manifestHash": "171AA1E7E140586EBED9079E09EC770F5180974E53922DB1B256E0983CD01A6E",
     "validationCount": 1,
-    "lastUpdated": "2026-11-27T00:59:04.4149339Z",
+    "state": "VALIDATION_PASSED",
+    "version": "0.0.29",
     "description": "",
-    "version": "0.0.28",
-    "state": "VALIDATION_PASSED"
+    "manifestHash": "358DDC939C18F3D319D881279BEE44DC371A8A860597194CB91170EFA812A38C",
+    "installerHashes": [
+      "F4B5A522816B12190D0F35ABFFF0C0E3613F7AC70DC36CCE4F659E246F842CBA"
+    ],
+    "lastUpdated": "2026-12-15T16:30:52.7094567Z"
   },
   "GolangCI.golangci-lint": {
     "validationCount": 1,
@@ -10227,12 +10227,12 @@
   "xpipe-io.xpipe.portable": {
     "description": "",
     "version": "25.2",
-    "validationCount": 1,
+    "validationCount": 2,
     "installerHashes": [
       "2B7ACBE0461CD226985B3718A870BC309057A59C3EC59FBF80DDC863908F9DA6"
     ],
     "manifestHash": "4BAA68CFC4E25DD5979C2FA5B0FDF6131ED786A35D72E6888B5AAEC86AD58889",
-    "lastUpdated": "2026-12-14T16:45:32.3233525Z",
+    "lastUpdated": "2026-12-15T16:30:52.6766072Z",
     "state": "VALIDATION_FAILED"
   },
   "xssnick.TON-Torrent": {
