@@ -3374,8 +3374,8 @@
     "description": "",
     "manifestHash": "399116DDFF578D0A865D012D665D283E23F8840C5795D1B6588D283E239F056C",
     "openPr": {
-      "version": "15.38.1",
-      "checkedAt": "2026-12-03T16:23:37.4881551Z"
+      "version": "15.40.0",
+      "checkedAt": "2026-12-15T00:40:21.8181927Z"
     }
   },
   "Google.IAPDesktop": {
@@ -8762,8 +8762,8 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "version": "1.56.3",
-      "checkedAt": "2026-12-14T04:22:11.7496874Z"
+      "version": "1.56.4",
+      "checkedAt": "2026-12-15T00:40:23.931135Z"
     }
   },
   "stuncloud.uwscr": {
