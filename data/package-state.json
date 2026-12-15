@@ -1489,14 +1489,14 @@
   },
   "CESNET.UltraGrid": {
     "manifestHash": "80B152221BEA20E68366DB82C064D9F69A80B326908EB76CB054E677D2F18F30",
-    "lastUpdated": "2026-12-14T20:25:13.8783929Z",
-    "validationCount": 1,
+    "lastUpdated": "2026-12-15T12:51:44.9279722Z",
+    "validationCount": 2,
     "version": "1.10.9",
     "installerHashes": [
       "1E10621821859B20D0EDF926ADFF4C59423656A6888ABB7763B11904B121E4EA"
     ],
     "description": "",
-    "state": "VALIDATION_FAILED"
+    "state": "VALIDATION_PASSED"
   },
   "CharlesMilette.TranslucentTB": {
     "openPr": {
@@ -5612,16 +5612,16 @@
     "manifestHash": "21D40EF905A1D8144F0743A431FE86C1086D2D1E8DD0824D23C4B041A018785C"
   },
   "mikf.gallery-dl.Nightly": {
-    "installerHashes": [
-      "7F41D159C2775F9DD96B9DD82FBDAFCC1E761EFA03E74431C51B81EB3AC0C228",
-      "262176C843E137647B6ACDD79B8218E2079C517E117BF2A42629812190AF2ACF"
-    ],
+    "version": "2026.12.15",
+    "manifestHash": "12D8FB06E947A866909F8457BBF38E5A7FD49169A635D0DD6334E8FA5835089C",
     "validationCount": 1,
-    "manifestHash": "E669C1E9C7180D5A23B33881DDDCD6E842562035B2933E08A2D3C4AE4AA1D50D",
-    "lastUpdated": "2026-12-11T16:55:57.3883305Z",
-    "version": "2026.12.11",
     "state": "VALIDATION_PASSED",
-    "description": ""
+    "description": "",
+    "lastUpdated": "2026-12-15T12:51:44.7963591Z",
+    "installerHashes": [
+      "56BC9D89A5B73991760560A3F862300E5837BEAB6A44BB1E20479F272072B4A3",
+      "0A55C65E97D75CCC9E6793E592109DAEFE7B37DEAF8FE09356C057ADEDCA4A49"
+    ]
   },
   "MilkShift.GoofCord": {
     "state": "VALIDATION_PASSED",
@@ -9918,15 +9918,15 @@
     "description": ""
   },
   "WasmEdge.WasmEdge": {
-    "version": "0.18.1",
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "DA051FFBA12F1B3CC1E6DB7539E6FE960AA4BB0D85D229EAC2C65E88733C62DB"
-    ],
+    "version": "0.18.2",
+    "manifestHash": "E5B3D5D29056BF50C95EEE9E456F8039EFD1EC3237CBFEA71E3FBD2EC4D05D20",
     "validationCount": 1,
-    "manifestHash": "AE102553C1EECD8B12AC14133902C6F3938663DC5DB68539DA8E59B9D202DEE8",
-    "lastUpdated": "2026-10-23T13:49:06.5708105Z",
-    "description": ""
+    "state": "VALIDATION_PASSED",
+    "description": "",
+    "lastUpdated": "2026-12-15T12:51:44.8633804Z",
+    "installerHashes": [
+      "B89BA2DC2482C1F37EAE93F2969F92C0286F4D5B2B390BF4870A505FD93553F4"
+    ]
   },
   "Wawtor.Aperio": {
     "version": "0.2.2",
