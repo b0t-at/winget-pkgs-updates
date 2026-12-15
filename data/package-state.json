@@ -423,11 +423,7 @@
       "96807543D0E7661CAA92B053E4713B74FD97FE02958B1061A49D568BD3209EA2",
       "E5373E90DB54B3981D0771E6C4598504279091924ACA03A91467E33128F49FFF"
     ],
-    "description": "",
-    "openPr": {
-      "checkedAt": "2026-12-11T04:20:47.2928389Z",
-      "version": "3.1.4"
-    }
+    "description": ""
   },
   "Anki.Anki": {
     "description": "",
@@ -1306,7 +1302,7 @@
     "version": "7.19.5",
     "openPr": {
       "version": "7.19.5",
-      "checkedAt": "2026-12-14T04:23:11.8055063Z"
+      "checkedAt": "2026-12-15T08:23:16.0660514Z"
     }
   },
   "C-POPLO.Unreal-GUI": {
@@ -4691,7 +4687,7 @@
     "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
     "openPr": {
       "version": "4.5.1",
-      "checkedAt": "2026-12-14T04:22:10.3048752Z"
+      "checkedAt": "2026-12-15T08:22:31.4499542Z"
     }
   },
   "kmiya-culti.RLogin": {
@@ -9111,7 +9107,7 @@
     "validationCount": 1,
     "openPr": {
       "version": "5.7.2",
-      "checkedAt": "2026-12-14T04:22:12.6837353Z"
+      "checkedAt": "2026-12-15T08:23:01.3868052Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
