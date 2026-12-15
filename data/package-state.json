@@ -1368,8 +1368,8 @@
     "description": "",
     "manifestHash": "BB20B5DE81DF788C6F141F16708A73DB179D1D197A686FA9040EA2E535486AF9",
     "openPr": {
-      "version": "1.2.8",
-      "checkedAt": "2026-12-14T16:19:30.6353115Z"
+      "checkedAt": "2026-12-15T16:20:19.7684806Z",
+      "version": "1.2.8"
     }
   },
   "CargoLambda.CargoLambda": {
@@ -3424,8 +3424,8 @@
     "description": "",
     "lastUpdated": "2026-12-10T01:02:30.340183Z",
     "openPr": {
-      "version": "37.0",
-      "checkedAt": "2026-12-14T12:25:41.4367479Z"
+      "checkedAt": "2026-12-15T16:19:52.3447449Z",
+      "version": "37.0"
     }
   },
   "goplus.xgo": {
@@ -8816,8 +8816,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "version": "1.30.0",
-      "checkedAt": "2026-12-14T16:19:14.2607438Z"
+      "checkedAt": "2026-12-15T16:20:02.5884626Z",
+      "version": "1.30.0"
     }
   },
   "SuperRadCompany.Microsandbox": {
@@ -9764,8 +9764,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "version": "1.5.2",
-      "checkedAt": "2026-12-15T12:25:02.1477455Z"
+      "checkedAt": "2026-12-15T16:20:07.9109103Z",
+      "version": "1.5.3"
     }
   },
   "venipa.ytmdesktop": {
