@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 506367,
+  "classification": "InstallationFailure",
+  "state": "Escalated",
+  "recordedAt": "2026-12-15T06:59:58.2994425+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "The installer failed upstream installation testing (unattended, shell-execute, driver or dependency); human-verified switches are required before resubmitting.",
+  "packageIdentifier": "TamKungZ.ImageMerge",
+  "packageVersion": "3.0.1",
+  "evidence": [],
+  "installerTraits": "type=Wix;nested=;scope=Machine;elevation=;silent=;silentWithProgress=;interactive=;custom=;upgrade=;log=;installLocation=;repair="
+}

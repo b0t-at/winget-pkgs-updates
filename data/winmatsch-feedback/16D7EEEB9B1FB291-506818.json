@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 506818,
+  "classification": "ScannerBlocked",
+  "state": "Escalated",
+  "recordedAt": "2026-12-15T06:59:57.8379501+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Defender or the ESRP installer scan blocked the binaries; resubmitting the same files fails again. Quarantine the package until the scanner verdict changes or upstream ships new binaries.",
+  "packageIdentifier": "GAM-Team.gam.Portable",
+  "packageVersion": "7.56.04",
+  "evidence": [],
+  "installerTraits": null
+}
