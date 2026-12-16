@@ -1390,7 +1390,11 @@
     ],
     "manifestHash": "D4F49524B01797E7D03B39DD65B1A804F9A85D80C497CC6D13D4262A0647B34C",
     "version": "1.66.3",
-    "lastUpdated": "2026-12-16T01:02:35.5132468Z"
+    "lastUpdated": "2026-12-16T01:02:35.5132468Z",
+    "openPr": {
+      "checkedAt": "2026-12-16T04:15:59.1970887Z",
+      "version": "1.66.3"
+    }
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -4937,7 +4941,11 @@
     ],
     "manifestHash": "7279C1409A39EF109F063F3D8025BE4CB5D52F94D741128B278DA8AFC6316857",
     "version": "1.1.2",
-    "lastUpdated": "2026-12-16T01:02:35.3091894Z"
+    "lastUpdated": "2026-12-16T01:02:35.3091894Z",
+    "openPr": {
+      "checkedAt": "2026-12-16T04:15:00.8939033Z",
+      "version": "1.1.2"
+    }
   },
   "LiveKit.LiveKitCLI": {
     "validationCount": 1,
@@ -8757,8 +8765,8 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "version": "1.56.4",
-      "checkedAt": "2026-12-15T00:40:23.931135Z"
+      "checkedAt": "2026-12-16T04:15:46.294319Z",
+      "version": "1.56.4"
     }
   },
   "stuncloud.uwscr": {
