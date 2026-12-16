@@ -423,7 +423,11 @@
     "lastUpdated": "2026-12-15T20:51:02.8090496Z",
     "validationCount": 1,
     "description": "",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "checkedAt": "2026-12-16T00:34:32.3984999Z",
+      "version": "3.1.5"
+    }
   },
   "Anki.Anki": {
     "description": "",
@@ -698,8 +702,8 @@
       "90139843007D028966DC761177BBE689FB29459D50E8E4EC903F99BB2CC02FC1"
     ],
     "openPr": {
-      "checkedAt": "2026-12-09T16:21:57.3678577Z",
-      "version": "1.5.0"
+      "checkedAt": "2026-12-16T00:35:18.8925069Z",
+      "version": "1.5.1"
     }
   },
   "AtaraxyLabs.sem": {
@@ -2855,8 +2859,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.4.1",
-      "checkedAt": "2026-12-14T20:17:08.6515209Z"
+      "checkedAt": "2026-12-16T00:34:01.9274229Z",
+      "version": "3.4.2"
     }
   },
   "Fly-io.flyctl": {
@@ -5682,11 +5686,7 @@
     "description": "",
     "manifestHash": "C9CB83CFBA573E90A18C214369717C73DAC9DBAC7E0444D18422AE4D8B3D444F",
     "version": "12.3.1",
-    "state": "VALIDATION_PASSED",
-    "openPr": {
-      "checkedAt": "2026-10-30T00:42:36.7698749Z",
-      "version": "12.3.1"
-    }
+    "state": "VALIDATION_PASSED"
   },
   "MLMGames.Imagot": {
     "lastUpdated": "2026-08-18T17:25:13.9371653Z",
