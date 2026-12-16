@@ -2875,8 +2875,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-15T20:17:39.3513102Z",
-      "version": "0.5.35"
+      "version": "0.5.36",
+      "checkedAt": "2026-12-16T20:15:24.527468Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -3418,8 +3418,8 @@
     "description": "",
     "lastUpdated": "2026-12-10T01:02:30.340183Z",
     "openPr": {
-      "checkedAt": "2026-12-15T16:19:52.3447449Z",
-      "version": "37.0"
+      "version": "37.0",
+      "checkedAt": "2026-12-16T20:15:27.119332Z"
     }
   },
   "goplus.xgo": {
@@ -4953,11 +4953,7 @@
       "8AFF1E9D8D7D2C6B70FFEAFD5CFC07B26FDD533E31384480B29C0421BE9166CE",
       "8ABEC9D19F684A5BC099D408E41A391B9E691553C8E9A182B0A1F21BEA7F6D79"
     ],
-    "manifestHash": "7364990C84B97990CA3211873CBF206E526C93EAC89A2A52E9FD425B824DDB2D",
-    "openPr": {
-      "version": "3.0.1",
-      "checkedAt": "2026-12-12T08:20:32.4281627Z"
-    }
+    "manifestHash": "7364990C84B97990CA3211873CBF206E526C93EAC89A2A52E9FD425B824DDB2D"
   },
   "LocalStack.localstack-cli": {
     "description": "",
@@ -4977,11 +4973,7 @@
     "version": "0.38.0",
     "manifestHash": "6B8DD1B417C78C2B988C0818718140EE5956E80A3C06548D3F83444423D6BF5C",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-11-20T20:06:19.1154Z",
-    "openPr": {
-      "version": "0.38.0",
-      "checkedAt": "2026-11-20T20:31:10.6129214Z"
-    }
+    "lastUpdated": "2026-11-20T20:06:19.1154Z"
   },
   "Longbridge.LongbridgeTerminal": {
     "installerHashes": [
@@ -8808,8 +8800,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "checkedAt": "2026-12-15T16:20:02.5884626Z",
-      "version": "1.30.0"
+      "version": "1.30.0",
+      "checkedAt": "2026-12-16T20:16:16.2613849Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
@@ -9756,8 +9748,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "checkedAt": "2026-12-15T16:20:07.9109103Z",
-      "version": "1.5.3"
+      "version": "1.5.3",
+      "checkedAt": "2026-12-16T20:16:23.6930648Z"
     }
   },
   "venipa.ytmdesktop": {
