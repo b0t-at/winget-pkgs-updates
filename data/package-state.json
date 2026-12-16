@@ -861,15 +861,15 @@
     "validationCount": 1
   },
   "bcssov.IronyModManager": {
-    "state": "VALIDATION_PASSED",
-    "validationCount": 1,
-    "description": "",
-    "version": "1.28.116",
-    "lastUpdated": "2026-12-07T16:41:29.5844321Z",
     "installerHashes": [
-      "BBF214C8669AC30F15102E5392E6AEC1AA36BA5723D26F71CD4DEA1A69B62169"
+      "00A0A4867C6223ABF73FCD479DF175EBDE9950278AB4FBA139335B4B5B09C516"
     ],
-    "manifestHash": "6C1DB6C7741472754EC3DB8D3C99DE2555B0721507D778EBBE81BE3CF08FFEDA"
+    "state": "VALIDATION_PASSED",
+    "version": "1.28.117",
+    "description": "",
+    "manifestHash": "07BDAEADBE21A3585A72E7F26ED223086FD82CF6C389345F3B257FC029F031EB",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-16T16:42:38.6776321Z"
   },
   "bdash-app.bdash": {
     "version": "1.36.0",
@@ -1233,15 +1233,15 @@
     "validationCount": 2
   },
   "BrowserStackInc.Requestly": {
-    "manifestHash": "4E59C071C13666D4988DF20F66C9A2D523311D9F5680F4A3AABDDD82FDADDD8B",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-09-19T01:38:39.5013448Z",
-    "description": "",
-    "version": "26.6.29",
-    "validationCount": 2,
     "installerHashes": [
-      "065EE22B54B6C0363AEBA3ED758C0EB66AB0B25539D320352DE4115EE2889063"
-    ]
+      "05764C2F118E050F075D6E2D5B49DC7738E787B04ACD8813B6A26A38B49878D4"
+    ],
+    "state": "VALIDATION_PASSED",
+    "version": "26.12.16",
+    "description": "",
+    "manifestHash": "672C29B31814D06C64A6A86E16A4A67D2FE700ADFE0BBD9F214166C201B69E3C",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-16T16:42:38.6278235Z"
   },
   "BrunoVolpato.ivygrep": {
     "installerHashes": [
@@ -3707,15 +3707,15 @@
     ]
   },
   "hellobertrand.zxc": {
-    "description": "",
     "installerHashes": [
-      "D2B65D56FF5130CC4A6E61F504475B884982B63C2B4C1BE543476FC6D7D89190"
+      "69DFA61A07D036ABBDA22C2CECEC0403299B3BFD23C92480F3C7681F36D066F2"
     ],
-    "manifestHash": "1F7D21A51E48766A942A3B88DE0EB21ACE2D84F21EE7A0C71DE80B7F379E39B7",
-    "lastUpdated": "2026-11-28T16:41:10.6298066Z",
-    "version": "1.0.3",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "version": "1.1.0",
+    "description": "",
+    "manifestHash": "163D1E68743F7676405201504C6650966F0EB493F87B9723EA5AE7236F02EFEF",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-16T16:42:38.5091125Z"
   },
   "HeroicGamesLauncher.GOGDL": {
     "state": "VALIDATION_PASSED",
@@ -3887,15 +3887,15 @@
   },
   "HongMinhee.Hongdown": {
     "installerHashes": [
-      "92B55325BF42CF5F9C2E000AC72F8D058454957237F3BC7130C739482C22DAAC",
-      "F953B2DFEDA8B7F5B2DA0F2A6C1BC1961109CFEF15F0FD69247D044C7E2735B5"
+      "F4FB101C8E42FA095367D811D41A0B3950E3F37C5CF6842B5D41D05DA89CB9DA",
+      "0598DD866C08C45123A8D25C1C9826C12A8E1232A4608C0761EAA46BB159DFEA"
     ],
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-08-21T01:21:03.5109618Z",
-    "version": "0.5.3",
+    "version": "0.5.4",
+    "description": "",
+    "manifestHash": "76DEAEAD28454819F1E73AAEB8118FFF3E0D8BB3DF25288EB1C84EB7B7465201",
     "validationCount": 1,
-    "manifestHash": "112E31AA71BE624C2B15839D20E77BD1FB489D4F709395EF46171675FA6A522A",
-    "description": ""
+    "lastUpdated": "2026-12-16T16:42:38.5622106Z"
   },
   "hoppscotch.agent": {
     "validationCount": 3,
@@ -4984,15 +4984,15 @@
     }
   },
   "Longbridge.LongbridgeTerminal": {
-    "manifestHash": "04262183458399EA5649921852D7D8D7BAE4705B677CEAF85A3398F836C906CA",
-    "version": "0.34.0",
-    "description": "",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-05T12:49:10.8661796Z",
-    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "48E3E61C1763E88AB7164D59A7C99C4B058907D8441302DD62D028840BAC91FC"
-    ]
+      "39768BA1F6CB53F2243CD92DE92FA473018C406953644EC05870F401839DD878"
+    ],
+    "state": "VALIDATION_PASSED",
+    "version": "0.34.1",
+    "description": "",
+    "manifestHash": "0443DA7BFE9BB71B33AA58017937F743BF3CD2E253EBB2774401765FBD127407",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-16T16:42:38.6503429Z"
   },
   "LookupFoundation.RevitLookup.2021": {
     "manifestHash": "128610B2BC6F960BB40A16C24D3F7CF0F8C87E1B9B978E39601108907C2FEBC3",
@@ -7776,14 +7776,14 @@
   },
   "Rojo.Rojo": {
     "installerHashes": [
-      "D4DFA3493A1613A43FC87312D6DAC660D7C8BF38E6A99AA5DCD0D26154BA0B82"
+      "E0030779D582AB3F1C93EEDBE2255CE018225E85C306405E750ECCB37366DA5A"
     ],
     "state": "VALIDATION_PASSED",
-    "manifestHash": "BAB8E57826D348C3555ABBB0F14F9D2C1ECF4412FF4582866B5B24C03EE88FFC",
-    "validationCount": 1,
+    "version": "7.8.0",
     "description": "",
-    "lastUpdated": "2026-10-02T09:03:16.2740655Z",
-    "version": "7.7.1"
+    "manifestHash": "68D770C67120CC99D300E607BB5EC4751A99A492A69C8C811FB66A82B6AA1894",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-16T16:42:38.5914851Z"
   },
   "Romanitho.Winget-AutoUpdate": {
     "version": "2.12.0",
