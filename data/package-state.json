@@ -1362,7 +1362,7 @@
     "description": "",
     "manifestHash": "BB20B5DE81DF788C6F141F16708A73DB179D1D197A686FA9040EA2E535486AF9",
     "openPr": {
-      "checkedAt": "2026-12-15T16:20:19.7684806Z",
+      "checkedAt": "2026-12-17T08:18:54.9905635Z",
       "version": "1.2.8"
     }
   },
@@ -4578,8 +4578,8 @@
     "validationCount": 1,
     "version": "18.1.1",
     "openPr": {
-      "checkedAt": "2026-12-09T20:17:21.0054807Z",
-      "version": "18.1.12"
+      "checkedAt": "2026-12-17T08:17:34.0025481Z",
+      "version": "18.2.0"
     }
   },
   "KellyBrazil.jc": {
@@ -10225,11 +10225,7 @@
     "validationCount": 1,
     "lastUpdated": "2026-12-16T12:36:59.5647327Z",
     "version": "25.3",
-    "description": "",
-    "openPr": {
-      "checkedAt": "2026-12-16T16:14:42.8302781Z",
-      "version": "25.3"
-    }
+    "description": ""
   },
   "xssnick.TON-Torrent": {
     "state": "VALIDATION_PASSED",
