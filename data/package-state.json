@@ -1891,7 +1891,11 @@
     "installerHashes": [
       "90E90E51BDFDAA55922071B0DF2CA40B9CEF9F8B72D3E803C711B0B1368465E5",
       "72B8C53078C15F8D13C525AEE30BA08390F26FF6D94FCB8E96FD7D651C0B9A25"
-    ]
+    ],
+    "openPr": {
+      "version": "0.18.1",
+      "checkedAt": "2026-12-17T04:16:14.0530333Z"
+    }
   },
   "Curiosity.Curiosity": {
     "configHealth": {
@@ -3404,11 +3408,7 @@
     "version": "2.7.1",
     "manifestHash": "E3EAEF32CE17454BD7D4647149D661546FCD049FC9A40AFF0D3A04D608B580CB",
     "validationCount": 2,
-    "lastUpdated": "2026-11-21T20:47:30.1815473Z",
-    "openPr": {
-      "version": "2.7.1",
-      "checkedAt": "2026-11-26T08:20:41.5943754Z"
-    }
+    "lastUpdated": "2026-11-21T20:47:30.1815473Z"
   },
   "Google.Protobuf": {
     "version": "37.0",
@@ -4943,8 +4943,8 @@
     "version": "1.1.2",
     "lastUpdated": "2026-12-16T01:02:35.3091894Z",
     "openPr": {
-      "checkedAt": "2026-12-16T04:15:00.8939033Z",
-      "version": "1.1.2"
+      "version": "1.1.2",
+      "checkedAt": "2026-12-17T04:16:19.0384859Z"
     }
   },
   "LiveKit.LiveKitCLI": {
@@ -6426,8 +6426,8 @@
       "933794EE1D670137F5116C9DE7FC7DB092FA97C6B823ABA848DDB8A7EA030828"
     ],
     "openPr": {
-      "checkedAt": "2026-12-11T16:19:30.2469917Z",
-      "version": "0.40.22"
+      "version": "0.40.23",
+      "checkedAt": "2026-12-17T04:16:20.5961324Z"
     }
   },
   "Ombrelin.PandocGui": {
