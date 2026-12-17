@@ -2879,8 +2879,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.36",
-      "checkedAt": "2026-12-16T20:15:24.527468Z"
+      "version": "0.5.37",
+      "checkedAt": "2026-12-17T20:13:36.1790189Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -4752,7 +4752,11 @@
     "validationCount": 1,
     "description": "",
     "lastUpdated": "2026-12-17T16:38:33.0905981Z",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "version": "1.15.1",
+      "checkedAt": "2026-12-17T20:14:29.6725261Z"
+    }
   },
   "KuestenLogik.Bowire": {
     "description": "",
