@@ -1555,6 +1555,17 @@
       "checkedAt": "2026-11-23T16:18:26.030481Z"
     }
   },
+  "chylex.DiscordHistoryTracker": {
+    "description": "",
+    "installerHashes": [
+      "3A45AFB011CFECCCCA929C2E16CC8CF614D11B99D73BFEDB28DAAC2DD9CE16D6"
+    ],
+    "lastUpdated": "2026-12-17T20:39:51.0713013Z",
+    "version": "47.5",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "98FEF1C68E748476AB62FFA9EA84DC54686E07BAEFC226438EDBDEEFCFC4687A",
+    "validationCount": 1
+  },
   "Cilium.CiliumCLI": {
     "installerHashes": [
       "B72FE6BBEF143D2AB5C308A3384C0E97A5E82242B209626721EE0A1E72DDDD5D",
@@ -2030,16 +2041,16 @@
     "manifestHash": "6A308AC22DC39EA67A918044C7524D7B224425455AFF26406723A87DA8CCCFF1"
   },
   "DeliveryStation.ds": {
-    "validationCount": 1,
-    "version": "1.6.2",
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "04CA2961C8C72671E5E693D85792D517EB01798898669A0F8341D84999D53ADA",
     "description": "",
     "installerHashes": [
-      "98787BE7F3117A63540ECD61BDA3C80E610B4E8CDF278ABC8A2CE2EBF68DD3DE",
-      "02CD518A735F5615D7CCE5B1998AA83358DFD329C9486ED73CA9DDAEB2E01A07"
+      "12C54DA2CC9ECE0897062D8A837C0534D0B1C9D0DDED784994CC3D231269B573",
+      "965A836FCC9F140D247EEB64EE793BF1FF84F95764345EE34966B9B921059F89"
     ],
-    "lastUpdated": "2026-08-17T21:15:38.3875985Z"
+    "lastUpdated": "2026-12-17T20:39:51.0917235Z",
+    "version": "1.6.3",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "079F8B98287D2CF80EEED8F43561A5BBF03E60E1D2EF44531DC8962062DE4662",
+    "validationCount": 1
   },
   "DeskRipple.DeskRipple": {
     "state": "VALIDATION_PASSED",
@@ -8214,15 +8225,15 @@
     "lastUpdated": "2026-08-21T17:17:40.1237509Z"
   },
   "ShoneAnstey.Inkstone": {
-    "lastUpdated": "2026-12-17T08:48:22.6861675Z",
-    "validationCount": 1,
-    "version": "0.12.0",
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "46F2DD6A15D727C7E5A120AE6C9B15B3B884CB71311C46408F8768C10AB988BD"
-    ],
     "description": "",
-    "manifestHash": "43AD49D325A167480DCEC4F3712B556CD3A8F2F5E7EAA7C546B90D703FB236FF"
+    "installerHashes": [
+      "46EF9ABD51613FEFB1C5D74DB45773D53606FCA436121BC3EE3E22923912717B"
+    ],
+    "lastUpdated": "2026-12-17T20:39:51.0451074Z",
+    "version": "0.12.1",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "3648051636A28E31E16CBAAF5E933BCEA82A8BED03BC90CFACCD4B033F53F908",
+    "validationCount": 1
   },
   "Shssoichiro.Oxipng": {
     "manifestHash": "1473AF414FD4BF624606149A39947148B5FD48BB9408E477EBBBC55680A29F43",
@@ -8768,6 +8779,17 @@
       "checkedAt": "2026-12-16T04:15:46.294319Z",
       "version": "1.56.4"
     }
+  },
+  "StudioRack.StudioRack": {
+    "description": "",
+    "installerHashes": [
+      "D7C46B773433F376CDE48E677EE905E4168E811EADF45F7FA22FE0799CE11C54"
+    ],
+    "lastUpdated": "2026-12-17T20:39:50.970111Z",
+    "version": "3.1.0",
+    "state": "VALIDATION_FAILED",
+    "manifestHash": "7CEE989B255191F999B078F813391519EED8D8E86EC179B3A047186DBB5F73DD",
+    "validationCount": 1
   },
   "stuncloud.uwscr": {
     "description": "",
