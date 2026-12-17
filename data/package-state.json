@@ -319,14 +319,14 @@
     }
   },
   "Alochi.Monitoring": {
-    "state": "VALIDATION_PASSED",
+    "version": "1.0.174",
+    "manifestHash": "C1670AC8EA8E70A14ABB4BEE238B9852C28B225381365D8B3FBC434EC5B976B3",
     "validationCount": 1,
+    "lastUpdated": "2026-12-17T12:48:46.1601812Z",
     "description": "",
-    "version": "1.0.167",
-    "lastUpdated": "2026-10-20T16:50:57.6839998Z",
-    "manifestHash": "6E5892FFC0A9F3C1A43535BA26AAEC201D8C6FC73DA15088925476EEF3493860",
+    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "3FE1E1201C2842B8EE23A92B6C27DD84CD768F00E997310B451921113A8FD297"
+      "A0BF48B08658FB9C2CBD69297C804D9DAF6C577F9FEE492F214E09F61893165E"
     ]
   },
   "AloproAgency.WAutoChat": {
@@ -1150,16 +1150,16 @@
     ]
   },
   "BlackwellSystems.agent-lsp": {
-    "version": "0.28.0",
-    "lastUpdated": "2026-12-12T12:48:53.9873294Z",
+    "version": "0.29.0",
+    "manifestHash": "78B0DF71AB5399D3AA493FF33D22464908BA6870CAF8847DB7CE70A86EC6B7AE",
     "validationCount": 1,
-    "installerHashes": [
-      "BBDB74EE891D5D4CF90B06557F9DD41B7BCF64156E00AFDF252E111B8B6DC21A",
-      "4236BBE3FA042395BB27FFA4659F54DF79D813426FACDF8BBA32A8899CABC710"
-    ],
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-17T12:48:46.2050261Z",
     "description": "",
-    "manifestHash": "98387B956F283738CE6F6AC87C368482AE974A4BDCEE1C4BA7EE6A281A7C4CDE"
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "A3CCE80F4D98BD6CBDB9DCCE24E8F4D35E5AB84134CFC8295D0371BBB8FC28A8",
+      "BA9C35EF559E20AB52970090C41A61B38B439846F952021EF09153EF8720D6BA"
+    ]
   },
   "BlackwellSystems.shelfctl": {
     "manifestHash": "E6A5C090C621B9CC81504F055C837993516333A4A4A711B48325CF67BB128651",
@@ -5946,15 +5946,15 @@
     "manifestHash": "77CFED035E8B90FC50F6448291D28F4AE2A0AFCDE8BE619DF4F658DD5710FC58"
   },
   "muimsd.tilefeed": {
-    "lastUpdated": "2026-11-20T20:06:20.0563927Z",
+    "version": "0.14.0",
+    "manifestHash": "8FE4E77EF7555DDA5845B81FA9A7B3A0EBE10CEFCE52B507647FA29114A44F55",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-17T12:48:46.218814Z",
+    "description": "",
     "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "6654F203ADC5D363D1373271C29B9B36C2BC00296FF0496C7F31989DDCFE4094"
-    ],
-    "version": "0.13.1",
-    "validationCount": 5,
-    "description": "",
-    "manifestHash": "256A30745B29FE4E64B1F38936FC3F45ACD731B4B72D871F92DB0F546C0C5B2A"
+      "F09DFA6B5DC953A39FBA9D34BBD58331CB46D8D84185CCA4A6BB9ADB6CDCFDCC"
+    ]
   },
   "Mukunku.ParquetViewer": {
     "state": "VALIDATION_PASSED",
@@ -7705,15 +7705,15 @@
     "description": ""
   },
   "rizukirr.apic": {
+    "version": "1.3.0",
+    "manifestHash": "2F16EBD5CB6CC9A8EEACBAD7B1CD39DB73242D0BC6C045E19B2D4226E4775EA4",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-17T12:48:46.1215344Z",
     "description": "",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1,
-    "manifestHash": "06EF43874B155BBFCF057656CC43824BD9200121F31AB06850931FD25AA436B5",
-    "lastUpdated": "2026-11-30T12:55:02.917194Z",
     "installerHashes": [
-      "6C75E37FEE8D3910775E70459E35861BCF5B0BF5B3086C442EB7913BC86CB440"
-    ],
-    "version": "1.2.1"
+      "A4FFED3F2DE2C7FB64FDCF7A1A8AFCFC363F373BCE4DC150F5543CF9EA6C3923"
+    ]
   },
   "rizukirr.apic-gui": {
     "validationCount": 1,
@@ -9245,15 +9245,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
-    "installerHashes": [
-      "9B72373A8306BA0284228C4EE4A70A24D7A7B57F0CF0B69E3D2B459832160D90"
-    ],
+    "version": "3.45.3",
+    "manifestHash": "AB12813571C41A3CD17AA88ECFD0A68C8884A308875033E31FA4867CA38B3E9B",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-16T08:34:52.5049226Z",
-    "version": "3.45.1",
+    "lastUpdated": "2026-12-17T12:48:46.2363926Z",
     "description": "",
-    "manifestHash": "B14D7B969D707003DC18D626D9B066D46D928F42AC9610FB412F53A5C23EC975"
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "A79B0CD5610705934E6265CDB98FA9D1ED36B9DF119E9608A27AA077C9273543"
+    ]
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
@@ -10221,15 +10221,15 @@
     "version": "0.25.0"
   },
   "xpipe-io.xpipe.portable": {
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "A09DB3B2842475E95E828F0D72E6BD1BED13BB91C57957FD22E730FC514FF755",
-    "installerHashes": [
-      "4B1EE5BDA85CEB7E6C0187306F99966653DE5B3664ED99266FE11C88FE222702"
-    ],
+    "version": "25.4",
+    "manifestHash": "8E917BEBB241A575C0F7BF308AC2B618C6A32C1DA47BF19CF3A8E55AFF04E355",
     "validationCount": 1,
-    "lastUpdated": "2026-12-16T12:36:59.5647327Z",
-    "version": "25.3",
-    "description": ""
+    "lastUpdated": "2026-12-17T12:48:46.1802974Z",
+    "description": "",
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "EB047EC507EF4A8403D0D24541A13676254F9B34ED57DFD77EED5070A10AF840"
+    ]
   },
   "xssnick.TON-Torrent": {
     "state": "VALIDATION_PASSED",
