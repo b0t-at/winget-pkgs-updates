@@ -968,7 +968,11 @@
     "description": "",
     "manifestHash": "749383BEFBC3C57FB0F42E2DCAB111FF59427EBA18C7A15470606728BADA3D20",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "checkedAt": "2026-12-17T00:31:53.3550004Z",
+      "version": "2.0.3"
+    }
   },
   "bgreenwell.lstr": {
     "version": "0.4.0",
@@ -3375,8 +3379,8 @@
     "description": "",
     "manifestHash": "399116DDFF578D0A865D012D665D283E23F8840C5795D1B6588D283E239F056C",
     "openPr": {
-      "version": "15.40.0",
-      "checkedAt": "2026-12-15T00:40:21.8181927Z"
+      "checkedAt": "2026-12-17T00:30:51.1279305Z",
+      "version": "16.0.0"
     }
   },
   "Google.IAPDesktop": {
@@ -6539,7 +6543,11 @@
     "description": "",
     "manifestHash": "9914C6EFA5BA9F4C9EA71DFE6E7F69847132310C9B6AEDE5E6D2AEBB7EEB55AE",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "checkedAt": "2026-12-17T00:30:53.2629472Z",
+      "version": "0.57.0"
+    }
   },
   "open-policy-agent.opa": {
     "version": "1.23.2",
