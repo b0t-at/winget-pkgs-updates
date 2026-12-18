@@ -1292,15 +1292,15 @@
     "manifestHash": "26FC7A4A6C4446F10CC3E9E9467A30E678900E15CACE5A8FC2394C6E4010541F"
   },
   "ByteNess.AWSVault": {
-    "version": "7.19.6",
-    "installerHashes": [
-      "44E30308BB6E99A5DD600DB79A1E5358306A0B12BBDC663400C957A5EA88EE0F",
-      "6B1D8D1BB4D151593CE8C0D0288BA297E14FEC1D7F1B1662543E3ABE7C5F7E7B"
-    ],
-    "lastUpdated": "2026-12-16T20:31:48.7603845Z",
-    "description": "",
-    "manifestHash": "FF6A604367C94E3723355172C8DEF562A4B9DC3ADC8B662037EAC57AD7BC888E",
+    "version": "7.19.7",
     "validationCount": 1,
+    "installerHashes": [
+      "1A184FB4FBD514837A51FEE0DB081C8938CA8812EA03D854C9243E2B24611C62",
+      "087FDA7721F7EA3BF65CBA1972A2F44D31C52E8905C552E02364F9326E098625"
+    ],
+    "manifestHash": "6E5F4C7C53C291974FF2CE555AC80773BFB9B8616F27B351FE7E269FB36BBEA1",
+    "description": "",
+    "lastUpdated": "2026-12-18T08:49:51.2519761Z",
     "state": "VALIDATION_PASSED"
   },
   "C-POPLO.Unreal-GUI": {
@@ -6830,14 +6830,14 @@
   "ORASProject.ORAS": {
     "version": "1.5.0",
     "description": "",
-    "validationCount": 1,
+    "validationCount": 2,
     "state": "VALIDATION_PASSED",
     "manifestHash": "1D6D24B3CBEA37A9E0C6C5FC2E9863BCE4299C49F28919BA3561CE84459495B3",
     "installerHashes": [
       "251DD31946534B14B771F965EC96EBE6547E8E07D85A232754CE3FF9E966A643",
       "17016BBB6865F43893140A56D12E377862FB4D116A23E8D375E9F7A2AB507A76"
     ],
-    "lastUpdated": "2026-12-18T00:55:15.0489822Z"
+    "lastUpdated": "2026-12-18T08:49:51.2318416Z"
   },
   "orbatschow.kontext": {
     "lastUpdated": "2026-08-18T17:25:14.061431Z",
@@ -8793,11 +8793,11 @@
     "installerHashes": [
       "D7C46B773433F376CDE48E677EE905E4168E811EADF45F7FA22FE0799CE11C54"
     ],
-    "lastUpdated": "2026-12-18T00:55:15.010429Z",
+    "lastUpdated": "2026-12-18T08:49:51.1115869Z",
     "version": "3.1.0",
     "state": "VALIDATION_PASSED",
     "manifestHash": "7CEE989B255191F999B078F813391519EED8D8E86EC179B3A047186DBB5F73DD",
-    "validationCount": 2
+    "validationCount": 3
   },
   "stuncloud.uwscr": {
     "description": "",
@@ -9944,15 +9944,15 @@
     "description": ""
   },
   "WasmEdge.WasmEdge": {
-    "version": "0.18.2",
-    "manifestHash": "E5B3D5D29056BF50C95EEE9E456F8039EFD1EC3237CBFEA71E3FBD2EC4D05D20",
+    "version": "0.19.0",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED",
-    "description": "",
-    "lastUpdated": "2026-12-15T12:51:44.8633804Z",
     "installerHashes": [
-      "B89BA2DC2482C1F37EAE93F2969F92C0286F4D5B2B390BF4870A505FD93553F4"
-    ]
+      "730D2EFEB1370CAC597BB2EE2732F02FE11EF7C1C7F03130312DD82BA67D790C"
+    ],
+    "manifestHash": "6710C70B00D3F28296E23092C1CC51EEDC9A838638FF71CA41E379BA314B60B3",
+    "description": "",
+    "lastUpdated": "2026-12-18T08:49:51.2104652Z",
+    "state": "VALIDATION_PASSED"
   },
   "Wawtor.Aperio": {
     "version": "0.2.2",
