@@ -62,8 +62,8 @@
   },
   "activescott.lessmsi": {
     "openPr": {
-      "version": "2.12.10",
-      "checkedAt": "2026-12-07T00:37:00.5154529Z"
+      "checkedAt": "2026-12-18T19:06:16.9582977Z",
+      "version": "2.12.14"
     }
   },
   "ActivityWatch.ActivityWatch": {
@@ -3439,11 +3439,7 @@
       "52C6D9C7E3172F1B4FDD4FE4701F6F743ACD95A0CB8CBC8D780CF540CE98EC54"
     ],
     "description": "",
-    "lastUpdated": "2026-12-10T01:02:30.340183Z",
-    "openPr": {
-      "checkedAt": "2026-12-18T00:32:03.4282125Z",
-      "version": "37.0"
-    }
+    "lastUpdated": "2026-12-10T01:02:30.340183Z"
   },
   "goplus.xgo": {
     "version": "1.8.0",
@@ -4136,10 +4132,6 @@
     "installerHashes": "369477031CB872112533EF3F7693633ACB9B6CC8F53DFA54F8ED8DF0A02AE2DA",
     "lastUpdated": "2026-09-28T09:02:17.431759Z",
     "manifestHash": "41106222B8C529327ED4BDD6C9428BBE9AC837938F20AEF6C1407ECAA9523722",
-    "openPr": {
-      "checkedAt": "2026-09-28T09:05:55.5692965Z",
-      "version": "8.0.13"
-    },
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
     "version": "8.0.13"
@@ -4324,8 +4316,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-18T00:32:05.4102804Z",
-      "version": "2026.12.11"
+      "checkedAt": "2026-12-18T19:07:20.360352Z",
+      "version": "2026.12.12"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -4705,11 +4697,7 @@
     "version": "4.4.3",
     "state": "VALIDATION_PASSED",
     "description": "",
-    "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D",
-    "openPr": {
-      "checkedAt": "2026-12-17T16:15:02.2537428Z",
-      "version": "4.5.1"
-    }
+    "manifestHash": "AEFA08F7C6A868AB7D42494837CFC17E816E3EABC2F85072D39FB1295D7F574D"
   },
   "kmiya-culti.RLogin": {
     "description": "",
@@ -6443,15 +6431,17 @@
     "manifestHash": "77CB4201D75BB9FA83A9625C2E1AD40B36D10481EB992F4C0F0994D0A8B06868"
   },
   "Ollama.Ollama": {
-    "state": "VALIDATION_FAILED",
     "description": "",
+    "installerHashes": "6DE987AD5E448E57C198CED2E08BDBAE612C622689590C9211CDAE5CE350E3BB",
+    "lastUpdated": "2026-12-18T19:01:55.3381242Z",
     "manifestHash": "4BA564B5178F556F9C006AC70D9959B5FA73A0B3061C959613312395A61BA5FA",
+    "openPr": {
+      "checkedAt": "2026-12-18T19:07:22.491108Z",
+      "version": "0.40.24"
+    },
+    "state": "VALIDATION_FAILED",
     "validationCount": 1,
-    "installerHashes": [
-      "6DE987AD5E448E57C198CED2E08BDBAE612C622689590C9211CDAE5CE350E3BB"
-    ],
-    "version": "0.40.24",
-    "lastUpdated": "2026-12-18T19:01:55.3381242Z"
+    "version": "0.40.24"
   },
   "Ombrelin.PandocGui": {
     "configHealth": {
@@ -9128,7 +9118,7 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-17T16:15:09.3482635Z",
+      "checkedAt": "2026-12-18T19:07:28.9053963Z",
       "version": "5.7.2"
     }
   },
