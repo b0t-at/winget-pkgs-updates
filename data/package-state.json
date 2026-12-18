@@ -3715,15 +3715,15 @@
     "description": ""
   },
   "hdrover.DiscordDrover": {
-    "manifestHash": "5A1ED359EEF5861CC67505FCEA15C0C03557140C4A27208646FBD092F3DF4B14",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-08-21T13:09:59.7186102Z",
-    "validationCount": 1,
-    "version": "0.9",
+    "version": "0.10",
     "description": "",
+    "validationCount": 1,
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "865FE39F7C1B3D34D567A19E8E3E9763C582D6506751FB02806E7EDAF4FE8C67",
     "installerHashes": [
-      "9BD4F5E27CCD0E195EA0FFC5822D3057D8AAD700B44B97067AB91FDB67C861A1"
-    ]
+      "83DF66CA35C6667F4421B43C69A8275DC0CEDFE2F5C79AE67EC851BEF73B2B12"
+    ],
+    "lastUpdated": "2026-12-18T00:55:15.0738531Z"
   },
   "hellobertrand.zxc": {
     "installerHashes": [
@@ -6828,16 +6828,16 @@
     }
   },
   "ORASProject.ORAS": {
-    "validationCount": 3,
+    "version": "1.5.0",
     "description": "",
-    "installerHashes": [
-      "C70D25E3463A161A5AEEDDD9FE5EF882C811DDE8115AB0883C0B87D3F0C50832",
-      "6603FE6F0DC27CB127B069F9CD2A55BD6A00C10E34E2288055E74FB60EE24CB8"
-    ],
-    "version": "1.4.0",
-    "manifestHash": "299EC02FBA88720D5740433F5FC96DB77183403E6B9464AEF9A97BEEB03AB2DB",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-11-20T20:06:20.4685867Z"
+    "manifestHash": "1D6D24B3CBEA37A9E0C6C5FC2E9863BCE4299C49F28919BA3561CE84459495B3",
+    "installerHashes": [
+      "251DD31946534B14B771F965EC96EBE6547E8E07D85A232754CE3FF9E966A643",
+      "17016BBB6865F43893140A56D12E377862FB4D116A23E8D375E9F7A2AB507A76"
+    ],
+    "lastUpdated": "2026-12-18T00:55:15.0489822Z"
   },
   "orbatschow.kontext": {
     "lastUpdated": "2026-08-18T17:25:14.061431Z",
@@ -8793,11 +8793,11 @@
     "installerHashes": [
       "D7C46B773433F376CDE48E677EE905E4168E811EADF45F7FA22FE0799CE11C54"
     ],
-    "lastUpdated": "2026-12-17T20:39:50.970111Z",
+    "lastUpdated": "2026-12-18T00:55:15.010429Z",
     "version": "3.1.0",
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "manifestHash": "7CEE989B255191F999B078F813391519EED8D8E86EC179B3A047186DBB5F73DD",
-    "validationCount": 1
+    "validationCount": 2
   },
   "stuncloud.uwscr": {
     "description": "",
@@ -9275,15 +9275,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
-    "version": "3.45.3",
-    "manifestHash": "AB12813571C41A3CD17AA88ECFD0A68C8884A308875033E31FA4867CA38B3E9B",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-17T12:48:46.2363926Z",
+    "version": "3.45.4",
     "description": "",
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
+    "manifestHash": "D10A37A7BDFB7DA43E950C428E82800CD4114935C672350462223210F80EA5E3",
     "installerHashes": [
-      "A79B0CD5610705934E6265CDB98FA9D1ED36B9DF119E9608A27AA077C9273543"
-    ]
+      "A40B6CE22D8461B876E04B29BBB3728D836E213AA06F1ED89DAB57C29CAE779F"
+    ],
+    "lastUpdated": "2026-12-18T00:55:14.9447434Z"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
