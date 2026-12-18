@@ -7210,7 +7210,11 @@
     "manifestHash": "B3A3A8674BE06CFAAD655FF4338F4D42AF5803599A02D237D1C94C5E7867AAAA",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "12.28.0"
+    "version": "12.28.0",
+    "openPr": {
+      "version": "12.30.1",
+      "checkedAt": "2026-12-18T20:14:22.8364388Z"
+    }
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
