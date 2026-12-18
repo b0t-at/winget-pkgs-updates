@@ -1229,16 +1229,16 @@
     ]
   },
   "brandonyoungdev.tldx": {
-    "lastUpdated": "2026-11-20T20:06:18.3473895Z",
-    "version": "1.6.1",
-    "manifestHash": "64C57491356F58146794173C5A28F543C9E727A1901105FE307E4681E1EDB310",
-    "installerHashes": [
-      "B2CD47878803678F327A263B8A18A9FAF48BF76EC1E141A60AA68A0FD365A489",
-      "0701A3672248E9BCCBEF20252B1579F386A5399549AF409421560D3C0C26234F"
-    ],
-    "description": "",
     "state": "VALIDATION_PASSED",
-    "validationCount": 2
+    "description": "",
+    "version": "1.7.0",
+    "lastUpdated": "2026-12-18T19:28:09.4800016Z",
+    "installerHashes": [
+      "82F3A69528F43D97DD46E4DF0B321ADCC7A2F579E31955A48FE15C20D25D89D4",
+      "7BF7DA25B2D5CF43F02726895F879FADB02240B799222EEEB3034D37358D9585"
+    ],
+    "manifestHash": "116F8A638B4B4C88ABD70A8301269220BD4325DB368F1415ED862D68E4BFCF48",
+    "validationCount": 1
   },
   "BrowserStackInc.Requestly": {
     "installerHashes": [
@@ -4129,12 +4129,12 @@
   },
   "InTheLoop.LoopEmail": {
     "description": "",
-    "installerHashes": "369477031CB872112533EF3F7693633ACB9B6CC8F53DFA54F8ED8DF0A02AE2DA",
-    "lastUpdated": "2026-09-28T09:02:17.431759Z",
-    "manifestHash": "41106222B8C529327ED4BDD6C9428BBE9AC837938F20AEF6C1407ECAA9523722",
+    "installerHashes": "7FBC852A91C9A96421DA67BB01732DF0BD8BAE7E9D5A9DF6C493E75BCD069E3F",
+    "lastUpdated": "2026-12-18T19:28:09.441121Z",
+    "manifestHash": "94ED5AC7C8693588A022ED41521400D12E1716A40294F891957512C36EFAC4F0",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "8.0.13"
+    "version": "10.0.2"
   },
   "Istio.Istio": {
     "description": "",
@@ -8259,15 +8259,15 @@
     }
   },
   "Sigstore.Cosign": {
-    "validationCount": 1,
-    "lastUpdated": "2026-11-27T08:52:14.49511Z",
     "state": "VALIDATION_PASSED",
-    "version": "3.1.6",
     "description": "",
+    "version": "3.1.7",
+    "lastUpdated": "2026-12-18T19:28:09.3869066Z",
     "installerHashes": [
-      "0A5ABB35F16B18266D6F3991CB69F8933C4449C1EAFB475AE57BDE554B273DDF"
+      "BE12BFD0F59136EA1C044EDBCA976A15B448A931239C58E020EDC90DD6721695"
     ],
-    "manifestHash": "01146AC6304B5932DBF46EDAE6E9011690D4EC5FD01F9537F1FB419C784A4C97"
+    "manifestHash": "F3D745C8EC39402F59468C798035470E4B1334012DAE66FFB037EBA9D13BD47A",
+    "validationCount": 1
   },
   "sikalabs.slr": {
     "manifestHash": "A16CBB452EBD92F50ED2BBA542107754AD4EF30F55B8519E2D9D0A64044C7C0E",
@@ -9217,15 +9217,15 @@
     "lastUpdated": "2026-08-05T07:49:49.3068253Z"
   },
   "TheQtCompanyLtd.QtCreator": {
-    "manifestHash": "1C260F48E62EB7D2D571570947FAF00F492A72AAC145056982899285F9D0C513",
-    "installerHashes": [
-      "52357901B2548D9DB0161F37F5A97A12D35AAB9FEFF32675DFFD8A0ED66DBFE2"
-    ],
-    "lastUpdated": "2026-11-30T08:42:00.3783664Z",
     "state": "VALIDATION_PASSED",
-    "version": "21.0.0",
-    "validationCount": 1,
-    "description": ""
+    "description": "",
+    "version": "21.0.1",
+    "lastUpdated": "2026-12-18T19:28:09.4599214Z",
+    "installerHashes": [
+      "23FAC52F2A5D1C5E4F4CCEBCA2735DC0FBE6C2A30D7BC4B79BE416E67FA20987"
+    ],
+    "manifestHash": "5BB9BC1441E02177011833393ACCB3016F6C629FCA52CD60D8678922CB0D2EBD",
+    "validationCount": 1
   },
   "TheQucsTeam.Qucs-S": {
     "validationCount": 1,
