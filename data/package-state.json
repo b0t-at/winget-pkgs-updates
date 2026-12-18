@@ -148,8 +148,8 @@
       "E5D19389B3399818532B2CF3AA3AAEA28888594FC563BD564F5CA06D889634C9"
     ],
     "openPr": {
-      "checkedAt": "2026-12-17T12:16:28.8469815Z",
-      "version": "1.0.2"
+      "version": "1.0.2",
+      "checkedAt": "2026-12-18T12:18:20.6886427Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1807,8 +1807,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-12-17T12:16:32.982978Z",
-      "version": "0.35.0"
+      "version": "0.35.0",
+      "checkedAt": "2026-12-18T12:18:24.8922303Z"
     }
   },
   "CrewHaus.CLI": {
@@ -3425,8 +3425,8 @@
     "description": "",
     "manifestHash": "C8A07148055435DCFBBC59CB3F4C89AA5718858326CC2BF6B7C8830C41035CF4",
     "openPr": {
-      "checkedAt": "2026-12-17T12:16:38.4326534Z",
-      "version": "2.8.0"
+      "version": "2.8.0",
+      "checkedAt": "2026-12-18T12:18:30.800272Z"
     }
   },
   "Google.Protobuf": {
@@ -5494,8 +5494,8 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "checkedAt": "2026-12-17T12:16:38.9970425Z",
-      "version": "1.7.756201"
+      "version": "1.7.756201",
+      "checkedAt": "2026-12-18T12:19:22.1669535Z"
     }
   },
   "Microsoft.DSC": {
@@ -5604,8 +5604,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-17T12:16:39.514731Z",
-      "version": "1.11.0"
+      "version": "1.11.0",
+      "checkedAt": "2026-12-18T12:19:22.5948086Z"
     }
   },
   "Microsoft.Wassette": {
@@ -7220,11 +7220,7 @@
     "manifestHash": "B3A3A8674BE06CFAAD655FF4338F4D42AF5803599A02D237D1C94C5E7867AAAA",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "12.28.0",
-    "openPr": {
-      "checkedAt": "2026-12-11T08:22:29.7017435Z",
-      "version": "12.29.0"
-    }
+    "version": "12.28.0"
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
