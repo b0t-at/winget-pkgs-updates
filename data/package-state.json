@@ -1564,7 +1564,11 @@
     "version": "47.5",
     "state": "VALIDATION_PASSED",
     "manifestHash": "98FEF1C68E748476AB62FFA9EA84DC54686E07BAEFC226438EDBDEEFCFC4687A",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "checkedAt": "2026-12-18T00:31:06.6675453Z",
+      "version": "47.5"
+    }
   },
   "Cilium.CiliumCLI": {
     "installerHashes": [
@@ -2874,8 +2878,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-16T00:34:01.9274229Z",
-      "version": "3.4.2"
+      "checkedAt": "2026-12-18T00:31:12.4200357Z",
+      "version": "3.4.3"
     }
   },
   "Fly-io.flyctl": {
@@ -3390,8 +3394,8 @@
     "description": "",
     "manifestHash": "399116DDFF578D0A865D012D665D283E23F8840C5795D1B6588D283E239F056C",
     "openPr": {
-      "checkedAt": "2026-12-17T00:30:51.1279305Z",
-      "version": "16.0.0"
+      "checkedAt": "2026-12-18T00:32:02.8669453Z",
+      "version": "16.0.1"
     }
   },
   "Google.IAPDesktop": {
@@ -3433,8 +3437,8 @@
     "description": "",
     "lastUpdated": "2026-12-10T01:02:30.340183Z",
     "openPr": {
-      "version": "37.0",
-      "checkedAt": "2026-12-16T20:15:27.119332Z"
+      "checkedAt": "2026-12-18T00:32:03.4282125Z",
+      "version": "37.0"
     }
   },
   "goplus.xgo": {
@@ -4143,7 +4147,11 @@
     "manifestHash": "F0F1E2358D719958620A10B8F74E123167218D49B35B96897F536A382CD7FD4B",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "1.32.1"
+    "version": "1.32.1",
+    "openPr": {
+      "checkedAt": "2026-12-18T00:32:03.9632454Z",
+      "version": "1.32.2"
+    }
   },
   "IvanIsCoding.celq": {
     "version": "0.9.0",
@@ -4312,8 +4320,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-16T16:13:46.2594182Z",
-      "version": "2026.12.10"
+      "checkedAt": "2026-12-18T00:32:05.4102804Z",
+      "version": "2026.12.11"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -8776,8 +8784,8 @@
     "validationCount": 1,
     "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
     "openPr": {
-      "checkedAt": "2026-12-16T04:15:46.294319Z",
-      "version": "1.56.4"
+      "checkedAt": "2026-12-18T00:32:08.5283453Z",
+      "version": "1.57.0"
     }
   },
   "StudioRack.StudioRack": {
@@ -8834,8 +8842,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "version": "1.30.0",
-      "checkedAt": "2026-12-16T20:16:16.2613849Z"
+      "checkedAt": "2026-12-18T00:32:12.2160216Z",
+      "version": "1.30.0"
     }
   },
   "SuperRadCompany.Microsandbox": {
@@ -9782,8 +9790,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "version": "1.5.3",
-      "checkedAt": "2026-12-16T20:16:23.6930648Z"
+      "checkedAt": "2026-12-18T00:32:17.7549237Z",
+      "version": "1.5.3"
     }
   },
   "venipa.ytmdesktop": {
