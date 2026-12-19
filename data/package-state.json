@@ -1232,13 +1232,13 @@
     "state": "VALIDATION_PASSED",
     "description": "",
     "version": "1.7.0",
-    "lastUpdated": "2026-12-18T19:28:09.4800016Z",
+    "lastUpdated": "2026-12-19T20:06:21.3065505Z",
     "installerHashes": [
       "82F3A69528F43D97DD46E4DF0B321ADCC7A2F579E31955A48FE15C20D25D89D4",
       "7BF7DA25B2D5CF43F02726895F879FADB02240B799222EEEB3034D37358D9585"
     ],
     "manifestHash": "116F8A638B4B4C88ABD70A8301269220BD4325DB368F1415ED862D68E4BFCF48",
-    "validationCount": 1
+    "validationCount": 2
   },
   "BrowserStackInc.Requestly": {
     "installerHashes": [
@@ -1386,11 +1386,11 @@
       "E3D8CD23F49ECF33E5E297D48157A7EBB8ADB699044B908E1C8ADD086ABBD3AA"
     ],
     "manifestHash": "EAADCCF0EC0B5F96C034FE7475C6AC07A82DD6D683A9648B46B4CFB784EA3B01",
-    "validationCount": 1,
+    "validationCount": 2,
     "state": "VALIDATION_PASSED",
     "version": "1.67.0",
     "description": "",
-    "lastUpdated": "2026-12-19T17:02:21.1122038Z"
+    "lastUpdated": "2026-12-19T20:06:21.3237337Z"
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -3586,9 +3586,9 @@
     "description": ""
   },
   "hadolint.hadolint": {
-    "validationCount": 2,
+    "validationCount": 3,
     "manifestHash": "C2383400A8D43C7759823E5F3C258CDFD52B29EEB8E8D4769C48A06F1FB32B02",
-    "lastUpdated": "2026-12-19T04:55:41.7733343Z",
+    "lastUpdated": "2026-12-19T20:06:21.3829194Z",
     "version": "2.17.0",
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -4256,17 +4256,17 @@
     "version": "5.2.4"
   },
   "JanProchazka.dbgate": {
-    "lastUpdated": "2026-12-04T08:41:44.7353021Z",
+    "version": "7.4.0",
     "description": "",
-    "manifestHash": "C2118138FD17A55DE92D3AAC0650ECB37C522648C1D3E4272B210BC64BB8B76A",
-    "state": "VALIDATION_PASSED",
-    "version": "7.3.7",
-    "validationCount": 2,
+    "lastUpdated": "2026-12-19T20:06:21.410405Z",
     "installerHashes": [
-      "A1929F16048FCE6D6F7D44A7A4E0FAB90BEC8C1B0E1B6157679A25FDF570C4F0",
-      "68DCF0E4B10AAD2B2337C12A10C44056BA8887CF6A46DA87161B701852D60060",
-      "D21E65B4AB528B33B5C9C684A83465A81350D6D16443E27470F615F8C4B7C851"
-    ]
+      "1A10B895900C346BBA3C06FF2B86E6F4FB0CAA4A34A72A58E00851644CCF4DDB",
+      "0348915A3646B6F75FCB518187DDBD498393BECBDF6DB05AB81A21EFB9915971",
+      "AB4041E615BE1E53C4D60476E026F7461CBD3BD4933E03C2EA5205F37EC67355"
+    ],
+    "validationCount": 1,
+    "manifestHash": "FE16277D11142883DE1ABD4D1CCEC8B7D3F4B1276506B82E18F17EDF19185463",
+    "state": "VALIDATION_PASSED"
   },
   "jark006.jarkViewer": {
     "version": "2.1",
@@ -4669,11 +4669,11 @@
       "C314F89F937C238874DE4A0F282101A5A313F8ED1B8B9BDFACDD8797936244A9"
     ],
     "manifestHash": "30C98960BBCE836546C09BDB03CA82754DE9CD9D8B529690494382D8A3F51121",
-    "validationCount": 1,
+    "validationCount": 2,
     "state": "VALIDATION_PASSED",
     "version": "3.20.4",
     "description": "",
-    "lastUpdated": "2026-12-19T17:02:21.0895289Z"
+    "lastUpdated": "2026-12-19T20:06:21.3373925Z"
   },
   "KirillOsenkov.MSBuildStructuredLogViewer": {
     "configHealth": {
@@ -4867,15 +4867,15 @@
     ]
   },
   "LeNgocKhoa.Laragon": {
-    "validationCount": 1,
+    "validationCount": 2,
     "description": "",
     "manifestHash": "6820237F44E533AF68C203C087B8EFE18EA104B39A98065630EBBA0E9CBB722E",
-    "lastUpdated": "2026-12-19T13:09:22.790421Z",
+    "lastUpdated": "2026-12-19T20:06:21.3548247Z",
     "installerHashes": [
       "952B07BF35BCEF8CC19280491DDB3507067526B28E6DBCC3C3C9019F78F26B0D"
     ],
     "version": "8.11.0",
-    "state": "VALIDATION_FAILED"
+    "state": "VALIDATION_PASSED"
   },
   "leonsnajdr.sast": {
     "validationCount": 1,
@@ -5018,15 +5018,15 @@
     "state": "VALIDATION_PASSED"
   },
   "loreste.mako": {
+    "version": "0.7.6",
     "description": "",
-    "version": "0.7.3",
-    "validationCount": 4,
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-19T20:06:21.3705704Z",
     "installerHashes": [
-      "FFB17C20C6A1911625CC58CF47B829CAAC48B731A4A3E66AD21FE1C3654CA93D"
+      "14D35E1173A6D9CF6D9568ECC10536A594162DD524F2F383EC7859F32A749ED5"
     ],
-    "lastUpdated": "2026-11-20T20:06:19.8877791Z",
-    "manifestHash": "6E348A5E31316DD4B523F47533AC52C5AC1B65328121FD0813253C7F9C3B727D"
+    "validationCount": 1,
+    "manifestHash": "D163C47CA30F5DEEFD13FE5CA3482D61D6D8CBC7015988E13FD73112997D87C1",
+    "state": "VALIDATION_PASSED"
   },
   "LowLevelDesign.ProcessGovernor": {
     "manifestHash": "09E69D0C7C3FCD8235F3E38BE39881FEE7DC968A99C30941A28BED33654E0AA0",
@@ -7788,15 +7788,15 @@
     "lastUpdated": "2026-08-17T21:15:38.3289848Z"
   },
   "Rojo.Rojo": {
-    "installerHashes": [
-      "E0030779D582AB3F1C93EEDBE2255CE018225E85C306405E750ECCB37366DA5A"
-    ],
-    "state": "VALIDATION_PASSED",
-    "version": "7.8.0",
+    "version": "7.8.1",
     "description": "",
-    "manifestHash": "68D770C67120CC99D300E607BB5EC4751A99A492A69C8C811FB66A82B6AA1894",
+    "lastUpdated": "2026-12-19T20:06:21.2572451Z",
+    "installerHashes": [
+      "24E97B03021AFE7A24F32823098BB32B050F79B861D2EEB7247C1E491F146EE4"
+    ],
     "validationCount": 1,
-    "lastUpdated": "2026-12-16T16:42:38.5914851Z"
+    "manifestHash": "EE8297ECFC21E7B27BF97D113F11610BBD3C8B9E5657B196F6EDAB338508F53C",
+    "state": "VALIDATION_FAILED"
   },
   "Romanitho.Winget-AutoUpdate": {
     "version": "2.12.0",
@@ -8296,15 +8296,15 @@
     "lastUpdated": "2026-12-08T08:36:13.8683021Z"
   },
   "SimpleX.SimpleX-Chat": {
+    "version": "7.1.10",
     "description": "",
-    "manifestHash": "87BA84D071CA04A406F860B5D2126589651A9B05A9F694F82BFCE6ABF3D81B5C",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-11T12:48:11.9206456Z",
-    "validationCount": 1,
-    "version": "7.1.7",
+    "lastUpdated": "2026-12-19T20:06:21.3982728Z",
     "installerHashes": [
-      "D5B7517120522AF7D742CCAB051A06CB7F1DD0B3E657F024C339ED6BD984B995"
-    ]
+      "A750260DE75796027B6066EC0B9AD560768797FCA875F056B80DC1DB7982000B"
+    ],
+    "validationCount": 1,
+    "manifestHash": "1CBD8BCEAAEC192BA8DBB0F25EE46DD8CD3F02DC3758840AD4E025E3B9D54640",
+    "state": "VALIDATION_PASSED"
   },
   "simulot.immich-go": {
     "validationCount": 1,
