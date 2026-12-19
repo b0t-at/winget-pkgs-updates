@@ -16,7 +16,7 @@
 
 Submissions create their branch in the fork from the current
 `microsoft/winget-pkgs` master but never write the fork's own default branch.
-The hourly **Sync Fork** workflow (`.github/workflows/sync-fork.yml`) keeps that
+The daily **Sync Fork** workflow (`.github/workflows/sync-fork.yml`) keeps that
 branch level with upstream. If submissions fail with `git/refs ... HTTP 404`,
 the fork is out of date: run **Sync Fork** manually and re-run the submission.
 

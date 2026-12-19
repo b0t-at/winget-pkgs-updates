@@ -7,7 +7,7 @@ name: Sync Fork
 on:
   workflow_dispatch:
   schedule:
-    - cron: "47 * * * *" # hourly, clear of the :03/:07 update runs
+    - cron: "47 23 * * *" # daily, before the 00:03/00:07 update runs
 
 permissions: {}
 
