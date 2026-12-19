@@ -3287,15 +3287,15 @@
     "manifestHash": "7A2ACE8125B942F2D4221D2FCE09A4805CE2E44C9370D2BC17B6A2A19C97763C"
   },
   "GitButler.GitButler": {
-    "validationCount": 1,
-    "lastUpdated": "2026-09-16T13:25:29.0205841Z",
-    "description": "",
+    "manifestHash": "96AABDA9FC583C8838621B15ECCD1361935A7DBF42FAB2731DC40AEF623D9D9B",
     "state": "VALIDATION_PASSED",
+    "description": "",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-19T00:49:26.1874737Z",
     "installerHashes": [
-      "2152C30D907B3BCC2CC7F470ECCB342C0903A5902340F4D7DCB4D8A96A22A68E"
+      "93A5A41254783FEC44B0D1542CB99BE08892722F579496BDB81C9CE5E3BA2A4A"
     ],
-    "version": "0.22.3",
-    "manifestHash": "3E858A45935A5193B1A05411F828B6A9759003E2E29332EBF0D49B0D5FF160A1"
+    "version": "0.23.6"
   },
   "GiulioSorrentino.wheelofnumfortune.avalonia": {
     "configHealth": {
@@ -8753,15 +8753,15 @@
     "lastUpdated": "2026-12-01T20:52:14.0223368Z"
   },
   "StrawberryPerl.StrawberryPerl": {
-    "validationCount": 1,
-    "lastUpdated": "2026-09-16T13:25:29.0773485Z",
-    "description": "",
+    "manifestHash": "119E65D9023913C6B2B56E7550D27A66D795158C7992C0BEC0918DD0C50660F9",
     "state": "VALIDATION_PASSED",
+    "description": "",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-19T00:49:26.1302806Z",
     "installerHashes": [
-      "B0ADBD4F1B3FC0A91B96CDFF647CABCB6D3DD4BF05D9EE6F4F4FB76913AC57CD"
+      "C6B01FBD169127EACB312008AC87550CF1D1E871CF749CE3C13467EE1E8B446B"
     ],
-    "version": "5.42.3.1",
-    "manifestHash": "3DA53032D2103CC13918E7CE041F5A73D24C63ECBFA1A6758B1F27AA465513EE"
+    "version": "5.42.3.2"
   },
   "Stripe.StripeCli": {
     "version": "1.43.5",
