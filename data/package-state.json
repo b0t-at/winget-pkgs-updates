@@ -1355,9 +1355,9 @@
     }
   },
   "caomengxuan666.WinuxCmd": {
-    "validationCount": 2,
+    "validationCount": 3,
     "manifestHash": "DB99A9BE7A1D48A9AD42BF2BBDDA44181112543DCC2D701012F4121ACE717167",
-    "lastUpdated": "2026-12-19T13:09:22.9592701Z",
+    "lastUpdated": "2026-12-19T20:44:23.4087143Z",
     "version": "1.2.9",
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -1583,11 +1583,11 @@
     }
   },
   "cinnyapp.cinny-desktop": {
-    "validationCount": 3,
+    "validationCount": 4,
     "version": "5.0.3",
     "state": "VALIDATION_PASSED",
     "manifestHash": "898E355F75F934C129184BE4028490FEE3BDE82D8F294D2010D471E3B0239D85",
-    "lastUpdated": "2026-12-19T17:02:21.2181848Z",
+    "lastUpdated": "2026-12-19T20:44:23.4297203Z",
     "description": "",
     "installerHashes": [
       "FE765F4CBE65C59DDDEEFF7121CD7AD22F2EF1A8450EF7F9F39A2D4A3D994596"
@@ -1871,15 +1871,15 @@
   },
   "CryptoPro.Chromium-Gost": {
     "installerHashes": [
-      "2599A1E20148D10D0B8AB8B9CA438B87B587B7132F07AC8C023A12F1D8CB0EDF",
-      "1B1DFB9EB871494AA19523951488B87C28005857FB14BEA4BD094B9AE7D20FA1"
+      "77985650398F3A5CDADC2B825528990145221D8E0045D8D914EDFDC619A08750",
+      "A1E82582F87A8190C3F80B9FE0B617018FAC0FB38BB4F4A7A931B0F9593A6EF2"
     ],
-    "validationCount": 1,
-    "manifestHash": "9F35BD172EDCD0B94291FD86A05DCD52C500DF8C544DCAA10C3C91EEC5218F5C",
-    "lastUpdated": "2026-12-11T16:55:57.3660667Z",
-    "version": "156.0.8078.149",
+    "lastUpdated": "2026-12-19T20:44:23.3431413Z",
+    "version": "156.0.8078.159",
     "state": "VALIDATION_PASSED",
-    "description": ""
+    "description": "",
+    "manifestHash": "CC4C8311733D9CFDDDF5EEA7652FD6A2A03F2BC6FA5DB812B09B8CE662150B14",
+    "validationCount": 1
   },
   "cubezombies.MidnightAthenaeum": {
     "installerHashes": [
@@ -2957,12 +2957,12 @@
     "state": "VALIDATION_PASSED",
     "description": "",
     "manifestHash": "D83FF687DCB614743FBF22A7299BB662D7DFA3DC6BF9C2C3424A44350648C2C9",
-    "validationCount": 3,
+    "validationCount": 4,
     "installerHashes": [
       "B870C5D8BE8C2268079C26D3175D944BF8EB21035D74025F356D5FC173034DE2"
     ],
     "version": "3.24.1",
-    "lastUpdated": "2026-12-19T17:02:21.0566988Z"
+    "lastUpdated": "2026-12-19T20:44:23.3636883Z"
   },
   "FrancisBanyikwa.MediaDownloader": {
     "manifestHash": "4F866DE25E2D8771E313DD7670ABAA5FEFCFF4962DB67F69768711A71D3B6AB9",
@@ -3612,10 +3612,10 @@
       "E5F4D9A64FE729AEDF97116D5FA1312D2671DAD549D0AA7BAEC766AB4ADDDF14"
     ],
     "manifestHash": "9720F65E66FDD81CE83161F0F614C02814876B6E470FB04D2DC69CAF0EE603F2",
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "version": "4.5.0",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-19T00:57:02.9718502Z",
+    "validationCount": 2,
+    "lastUpdated": "2026-12-19T20:44:23.3091227Z",
     "description": ""
   },
   "Hanselman.PeekDesktop": {
@@ -4855,8 +4855,8 @@
     ],
     "state": "VALIDATION_PASSED",
     "description": "",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-19T08:43:01.8472622Z",
+    "validationCount": 2,
+    "lastUpdated": "2026-12-19T20:44:23.2653699Z",
     "version": "3.27.0"
   },
   "LaurentPRenedeCotret.pandoc-plot": {
@@ -7352,6 +7352,19 @@
     "manifestHash": "7F0DA5414547A21941914C19B09724CB55E71D683A425C68E534234DB1152E77",
     "validationCount": 1
   },
+  "Prometheus.Prometheus": {
+    "installerHashes": [
+      "D73B7C8CD7CCEBB2EEFDB737A4B9A1516A84EABB1DD881524358B523C90FA6D4",
+      "855E5B8FAEF5B332DA9EE49DD18CB14EAA8E215CDCCF0A7E54C3F24CEC39F3D9",
+      "0715EEDE2021CFA099B5F5DD07A006344012A2E5542E2472454AD1EEF0FE6C34"
+    ],
+    "lastUpdated": "2026-12-19T20:44:23.4460363Z",
+    "version": "3.17.0",
+    "state": "VALIDATION_PASSED",
+    "description": "",
+    "manifestHash": "8766671D91B38A5CC416C8A15278E6544DBAD92DAC3D93614F03DE0018A221A3",
+    "validationCount": 1
+  },
   "Prometheus.WindowsExporter": {
     "description": "",
     "installerHashes": [
@@ -8267,15 +8280,15 @@
     }
   },
   "Sigstore.Cosign": {
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "description": "",
     "version": "3.1.7",
-    "lastUpdated": "2026-12-19T00:57:02.8825691Z",
+    "lastUpdated": "2026-12-19T20:44:23.3901906Z",
     "installerHashes": [
       "BE12BFD0F59136EA1C044EDBCA976A15B448A931239C58E020EDC90DD6721695"
     ],
     "manifestHash": "F3D745C8EC39402F59468C798035470E4B1334012DAE66FFB037EBA9D13BD47A",
-    "validationCount": 2
+    "validationCount": 3
   },
   "sikalabs.slr": {
     "manifestHash": "A16CBB452EBD92F50ED2BBA542107754AD4EF30F55B8519E2D9D0A64044C7C0E",
