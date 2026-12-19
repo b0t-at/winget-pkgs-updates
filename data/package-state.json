@@ -1355,9 +1355,9 @@
     }
   },
   "caomengxuan666.WinuxCmd": {
-    "validationCount": 1,
+    "validationCount": 2,
     "manifestHash": "DB99A9BE7A1D48A9AD42BF2BBDDA44181112543DCC2D701012F4121ACE717167",
-    "lastUpdated": "2026-12-18T20:44:38.0707845Z",
+    "lastUpdated": "2026-12-19T13:09:22.9592701Z",
     "version": "1.2.9",
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -1587,11 +1587,11 @@
     }
   },
   "cinnyapp.cinny-desktop": {
-    "validationCount": 1,
+    "validationCount": 2,
     "version": "5.0.3",
     "state": "VALIDATION_PASSED",
     "manifestHash": "898E355F75F934C129184BE4028490FEE3BDE82D8F294D2010D471E3B0239D85",
-    "lastUpdated": "2026-12-18T04:42:28.6637261Z",
+    "lastUpdated": "2026-12-19T13:09:22.8806434Z",
     "description": "",
     "installerHashes": [
       "FE765F4CBE65C59DDDEEFF7121CD7AD22F2EF1A8450EF7F9F39A2D4A3D994596"
@@ -3077,8 +3077,8 @@
       "9CC21E72A60EBCE7009C20066340E50D887BFB9BA2EF0B637B2272DFE357DD23"
     ],
     "manifestHash": "F36C4C098E484CC60F5C32604749FAB151B49E4F4A27E4F0C35B72BF6E7363D0",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-19T04:55:41.6678555Z",
+    "validationCount": 2,
+    "lastUpdated": "2026-12-19T13:09:22.9335736Z",
     "state": "VALIDATION_PASSED",
     "version": "7.57.01",
     "description": ""
@@ -3432,12 +3432,12 @@
     }
   },
   "Google.Protobuf": {
-    "validationCount": 2,
+    "validationCount": 3,
     "manifestHash": "51CBE4BF24BF2EFB3100F5FF1BCAD70CF083B82F6BAF84427A77557378985C16",
-    "lastUpdated": "2026-12-19T00:57:02.9511262Z",
+    "lastUpdated": "2026-12-19T13:09:22.9809895Z",
     "version": "37.1",
     "description": "",
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "installerHashes": [
       "FDBF5398771E125725E8F3B1222226806AFE4D5329A3DC11347367E177FC6937",
       "45C8BA4BD45CEE831504DA9A1BD410E5C50E3A48BF658553DE5586071E7640C0"
@@ -4871,15 +4871,15 @@
     ]
   },
   "LeNgocKhoa.Laragon": {
-    "version": "8.10.0",
-    "lastUpdated": "2026-12-08T20:46:37.4449446Z",
+    "validationCount": 1,
     "description": "",
+    "manifestHash": "6820237F44E533AF68C203C087B8EFE18EA104B39A98065630EBBA0E9CBB722E",
+    "lastUpdated": "2026-12-19T13:09:22.790421Z",
     "installerHashes": [
-      "8639855D2873004A37CA82A1EB567E344AF40C2CDCFE2A63BAC37B01597A529E"
+      "952B07BF35BCEF8CC19280491DDB3507067526B28E6DBCC3C3C9019F78F26B0D"
     ],
-    "manifestHash": "C16A7930BCA6750AAD468F6E5382FEA5BD7EC2BF5E10F4AE16BED23111C2CEF5",
-    "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "version": "8.11.0",
+    "state": "VALIDATION_FAILED"
   },
   "leonsnajdr.sast": {
     "validationCount": 1,
@@ -8787,11 +8787,11 @@
     "installerHashes": [
       "D7C46B773433F376CDE48E677EE905E4168E811EADF45F7FA22FE0799CE11C54"
     ],
-    "lastUpdated": "2026-12-19T00:57:03.0308566Z",
+    "lastUpdated": "2026-12-19T13:09:22.8525629Z",
     "version": "3.1.0",
     "state": "VALIDATION_PASSED",
     "manifestHash": "7CEE989B255191F999B078F813391519EED8D8E86EC179B3A047186DBB5F73DD",
-    "validationCount": 5
+    "validationCount": 6
   },
   "stuncloud.uwscr": {
     "description": "",
@@ -9269,15 +9269,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
-    "state": "VALIDATION_FAILED",
-    "description": "",
-    "manifestHash": "B02463BD353A4100E1A3E647EECBA16B6EB56629C14B5245067A40259EFED859",
     "validationCount": 1,
+    "description": "",
+    "manifestHash": "637A8F765C81D89BF88E0582AF09060D945D90E39B7902C71178C1E65AD9FC2C",
+    "lastUpdated": "2026-12-19T13:09:23.0081896Z",
     "installerHashes": [
-      "D88DDF1B8704FF416733A95CCBAC51080BFFC221555E5BFEE02CC021C3AA043D"
+      "E687EF918116236074A56426CBEAD3F0D73CAADB0B36464F8D263CB7B531B5FB"
     ],
-    "version": "3.45.5",
-    "lastUpdated": "2026-12-18T19:01:55.4788068Z"
+    "version": "3.45.7",
+    "state": "VALIDATION_PASSED"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
@@ -9939,13 +9939,13 @@
   },
   "WasmEdge.WasmEdge": {
     "version": "0.19.0",
-    "validationCount": 3,
+    "validationCount": 4,
     "installerHashes": [
       "730D2EFEB1370CAC597BB2EE2732F02FE11EF7C1C7F03130312DD82BA67D790C"
     ],
     "manifestHash": "6710C70B00D3F28296E23092C1CC51EEDC9A838638FF71CA41E379BA314B60B3",
     "description": "",
-    "lastUpdated": "2026-12-19T08:43:01.694853Z",
+    "lastUpdated": "2026-12-19T13:09:22.9111068Z",
     "state": "VALIDATION_PASSED"
   },
   "Wawtor.Aperio": {
