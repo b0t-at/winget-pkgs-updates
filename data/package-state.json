@@ -2855,6 +2855,12 @@
     ],
     "manifestHash": "2243046017E56E834C84B46DABCFD6C7CADC1F42D604C555F86DE94D44458CDB"
   },
+  "flawiddsouza.Restfox": {
+    "openPr": {
+      "version": "0.42.0",
+      "checkedAt": "2026-12-19T00:29:47.6485071Z"
+    }
+  },
   "FlorianBruniaux.ccboard": {
     "installerHashes": [
       "ACB625A7A69796C68CDFCB7CBA586FC6EA8FD4E3F858BECF697335B609CC50D6"
@@ -4869,11 +4875,7 @@
     ],
     "manifestHash": "C16A7930BCA6750AAD468F6E5382FEA5BD7EC2BF5E10F4AE16BED23111C2CEF5",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1,
-    "openPr": {
-      "version": "8.10.0",
-      "checkedAt": "2026-12-09T00:34:19.6090808Z"
-    }
+    "validationCount": 1
   },
   "leonsnajdr.sast": {
     "validationCount": 1,
