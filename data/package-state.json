@@ -3290,8 +3290,8 @@
     "manifestHash": "96AABDA9FC583C8838621B15ECCD1361935A7DBF42FAB2731DC40AEF623D9D9B",
     "state": "VALIDATION_PASSED",
     "description": "",
-    "validationCount": 3,
-    "lastUpdated": "2026-12-19T08:33:39.1669067Z",
+    "validationCount": 4,
+    "lastUpdated": "2026-12-19T12:34:25.5027671Z",
     "installerHashes": [
       "93A5A41254783FEC44B0D1542CB99BE08892722F579496BDB81C9CE5E3BA2A4A"
     ],
@@ -8760,8 +8760,8 @@
     "manifestHash": "119E65D9023913C6B2B56E7550D27A66D795158C7992C0BEC0918DD0C50660F9",
     "state": "VALIDATION_PASSED",
     "description": "",
-    "validationCount": 3,
-    "lastUpdated": "2026-12-19T08:33:39.2116669Z",
+    "validationCount": 4,
+    "lastUpdated": "2026-12-19T12:34:25.5548719Z",
     "installerHashes": [
       "C6B01FBD169127EACB312008AC87550CF1D1E871CF749CE3C13467EE1E8B446B"
     ],
