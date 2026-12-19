@@ -182,7 +182,7 @@ function Resolve-WingetPrecheckReleaseVersion {
                     -not [bool](Get-WingetGraphQlFieldValue -InputObject $_ -Name 'isPrerelease') -and
                     "$(Get-WingetGraphQlFieldValue -InputObject $_ -Name 'tagName')" -match $tagPattern
                 } |
-                Sort-Object -Property @{ Expression = { "$(Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt')" } } -Descending)
+                Sort-Object -Property @{ Expression = { ConvertTo-WingetSortableTimestamp (Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt') } } -Descending)
         if ($matching.Count -gt 0) {
             $release = $matching[0]
         }
