@@ -4266,7 +4266,11 @@
     ],
     "validationCount": 1,
     "manifestHash": "FE16277D11142883DE1ABD4D1CCEC8B7D3F4B1276506B82E18F17EDF19185463",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "version": "7.4.0",
+      "checkedAt": "2026-12-19T20:12:22.9324564Z"
+    }
   },
   "jark006.jarkViewer": {
     "version": "2.1",
@@ -4875,7 +4879,11 @@
       "952B07BF35BCEF8CC19280491DDB3507067526B28E6DBCC3C3C9019F78F26B0D"
     ],
     "version": "8.11.0",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "version": "8.11.0",
+      "checkedAt": "2026-12-19T20:12:23.8850349Z"
+    }
   },
   "leonsnajdr.sast": {
     "validationCount": 1,
@@ -7237,11 +7245,7 @@
     "installerHashes": [
       "CA89397D8E3DCB35725887E41E72AECE0E2DD8B5794B3858FBE75D000AA4080B"
     ],
-    "lastUpdated": "2026-11-07T01:46:37.591786Z",
-    "openPr": {
-      "checkedAt": "2026-11-07T04:17:02.4440081Z",
-      "version": "7.2.1"
-    }
+    "lastUpdated": "2026-11-07T01:46:37.591786Z"
   },
   "PolarGoose.CoffeeBean": {
     "openPr": {
@@ -8304,7 +8308,11 @@
     ],
     "validationCount": 1,
     "manifestHash": "1CBD8BCEAAEC192BA8DBB0F25EE46DD8CD3F02DC3758840AD4E025E3B9D54640",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "version": "7.1.10",
+      "checkedAt": "2026-12-19T20:12:26.8543382Z"
+    }
   },
   "simulot.immich-go": {
     "validationCount": 1,
