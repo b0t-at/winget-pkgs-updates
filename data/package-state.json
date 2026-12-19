@@ -1886,15 +1886,15 @@
     "description": ""
   },
   "cubezombies.MidnightAthenaeum": {
-    "version": "0.24.0",
-    "manifestHash": "8949571F396ECD85B6B5D64AF841C9B1A48CBB1E5F12E6DFCA7F3E93C0CCF24E",
-    "lastUpdated": "2026-11-26T20:53:56.9496072Z",
     "installerHashes": [
-      "BBD5B71695FBEDF2361528DA6FF97A8E28A23D9DF8ED74F68A349B5525D31FFB"
+      "FF48259CCB8CD0504FE9F9C2F74A979F3A387B9C53DA944FFBEF7B29FC9EC266"
     ],
-    "validationCount": 2,
-    "description": "",
-    "state": "VALIDATION_PASSED"
+    "manifestHash": "A0F62DB3B401D6F425D7BDB3B335B1E3E58B00925701071451B7FAB69F3D8F32",
+    "state": "VALIDATION_FAILED",
+    "version": "0.24.1",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-19T00:57:03.0143064Z",
+    "description": ""
   },
   "CueLang.Cue": {
     "description": "",
@@ -3432,12 +3432,12 @@
     }
   },
   "Google.Protobuf": {
-    "validationCount": 1,
+    "validationCount": 2,
     "manifestHash": "51CBE4BF24BF2EFB3100F5FF1BCAD70CF083B82F6BAF84427A77557378985C16",
-    "lastUpdated": "2026-12-18T20:44:37.9306251Z",
+    "lastUpdated": "2026-12-19T00:57:02.9511262Z",
     "version": "37.1",
     "description": "",
-    "state": "VALIDATION_PASSED",
+    "state": "VALIDATION_FAILED",
     "installerHashes": [
       "FDBF5398771E125725E8F3B1222226806AFE4D5329A3DC11347367E177FC6937",
       "45C8BA4BD45CEE831504DA9A1BD410E5C50E3A48BF658553DE5586071E7640C0"
@@ -3612,15 +3612,15 @@
     "description": ""
   },
   "Hanselman.BabySmash": {
-    "state": "VALIDATION_PASSED",
-    "description": "",
     "installerHashes": [
-      "451B21A4C30B3AB9B62D0FC17A65ABD71AFD4029FA2C7C416D47ACA2B7FF7DA4"
+      "E5F4D9A64FE729AEDF97116D5FA1312D2671DAD549D0AA7BAEC766AB4ADDDF14"
     ],
+    "manifestHash": "9720F65E66FDD81CE83161F0F614C02814876B6E470FB04D2DC69CAF0EE603F2",
+    "state": "VALIDATION_FAILED",
+    "version": "4.5.0",
     "validationCount": 1,
-    "version": "4.4.0",
-    "manifestHash": "D4E4FCCABD143B344425B1579CC8BE23629A4A272BE784B63FCE82F73CCC3156",
-    "lastUpdated": "2026-12-12T01:06:20.7953584Z"
+    "lastUpdated": "2026-12-19T00:57:02.9718502Z",
+    "description": ""
   },
   "Hanselman.PeekDesktop": {
     "lastUpdated": "2026-08-20T21:12:49.5606509Z",
@@ -6742,15 +6742,15 @@
     "manifestHash": "74D0D4B2494780FE736A25A57D8F65A74038AEBB4916107E80C1B6558F702485"
   },
   "OpenTelemetry.Weaver": {
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-04T20:48:21.1160978Z",
     "installerHashes": [
-      "362E9669CD67A5469B2F310D6733EC8273A4F72A7168B2EE906A9A22256DD1A8"
+      "908E218B9DA965842476C5DD53DE03BDBA312A83FF56B5C579A6C162B94674F2"
     ],
-    "manifestHash": "81143A76EC024E8E0DA75900394C05DC2B81C5EEC4193AB8B56F8BCBD5F1A7C3",
+    "manifestHash": "D34FAC2F55DF9CAA94B6F9FD6B2309704D2EC908917632B09694FB814E5E0AFA",
+    "state": "VALIDATION_FAILED",
+    "version": "0.30.0",
     "validationCount": 1,
-    "description": "",
-    "version": "0.29.0"
+    "lastUpdated": "2026-12-19T00:57:02.9968464Z",
+    "description": ""
   },
   "OpenTofu.Tofu": {
     "manifestHash": "571C3ED5E5775EFCB2225E378FDD973CB373B3D587751A8300B766463D11CB2D",
@@ -8263,15 +8263,15 @@
     }
   },
   "Sigstore.Cosign": {
-    "state": "VALIDATION_PASSED",
+    "state": "VALIDATION_FAILED",
     "description": "",
     "version": "3.1.7",
-    "lastUpdated": "2026-12-18T19:28:09.3869066Z",
+    "lastUpdated": "2026-12-19T00:57:02.8825691Z",
     "installerHashes": [
       "BE12BFD0F59136EA1C044EDBCA976A15B448A931239C58E020EDC90DD6721695"
     ],
     "manifestHash": "F3D745C8EC39402F59468C798035470E4B1334012DAE66FFB037EBA9D13BD47A",
-    "validationCount": 1
+    "validationCount": 2
   },
   "sikalabs.slr": {
     "manifestHash": "A16CBB452EBD92F50ED2BBA542107754AD4EF30F55B8519E2D9D0A64044C7C0E",
@@ -8783,11 +8783,11 @@
     "installerHashes": [
       "D7C46B773433F376CDE48E677EE905E4168E811EADF45F7FA22FE0799CE11C54"
     ],
-    "lastUpdated": "2026-12-18T19:01:55.5422567Z",
+    "lastUpdated": "2026-12-19T00:57:03.0308566Z",
     "version": "3.1.0",
     "state": "VALIDATION_PASSED",
     "manifestHash": "7CEE989B255191F999B078F813391519EED8D8E86EC179B3A047186DBB5F73DD",
-    "validationCount": 4
+    "validationCount": 5
   },
   "stuncloud.uwscr": {
     "description": "",
@@ -9935,14 +9935,14 @@
   },
   "WasmEdge.WasmEdge": {
     "version": "0.19.0",
-    "validationCount": 1,
+    "validationCount": 2,
     "installerHashes": [
       "730D2EFEB1370CAC597BB2EE2732F02FE11EF7C1C7F03130312DD82BA67D790C"
     ],
     "manifestHash": "6710C70B00D3F28296E23092C1CC51EEDC9A838638FF71CA41E379BA314B60B3",
     "description": "",
-    "lastUpdated": "2026-12-18T08:49:51.2104652Z",
-    "state": "VALIDATION_PASSED"
+    "lastUpdated": "2026-12-19T00:57:02.9331319Z",
+    "state": "VALIDATION_FAILED"
   },
   "Wawtor.Aperio": {
     "version": "0.2.2",
