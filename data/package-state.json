@@ -3635,9 +3635,9 @@
     "description": ""
   },
   "Hanthor.BluefinCLI": {
-    "validationCount": 1,
+    "validationCount": 2,
     "manifestHash": "25CD4D5BA2F4DBE99C9BF7EC925665469EA59E68389663E9B1314EB6EE084945",
-    "lastUpdated": "2026-12-18T20:44:38.005657Z",
+    "lastUpdated": "2026-12-19T08:43:01.7577767Z",
     "version": "0.15.16",
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -4848,16 +4848,16 @@
     "description": ""
   },
   "Lando.Lando": {
-    "validationCount": 1,
-    "manifestHash": "100D8EA7FA351D95EBC03D881A11D74DA3CAB382EBB6F61EB99E35A019A00F21",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-09-28T17:00:45.7011669Z",
+    "manifestHash": "9F542166171C5A0A2F8611FC8C0B365FBFCB73F89B29C9EBB721E32962A322DB",
     "installerHashes": [
-      "65F1A30AB45F3D814D84552FE648526F7BC49135BDD205FF62A11A075F074FDB",
-      "48F0435CBAA607BE12A5A20F3BA1EDF71AD2C5E03A9533AA5E1B0262D7B9FC9F"
+      "B27B9FB054F3337FEDDA3DA11323E99F4F99E80DC061D9676FD83351E4DDABA3",
+      "FDBFC7379AF5A2BB77A6749AF6C8003178D37554428D11427CE6337261BE31BE"
     ],
+    "state": "VALIDATION_PASSED",
     "description": "",
-    "version": "3.26.9"
+    "validationCount": 1,
+    "lastUpdated": "2026-12-19T08:43:01.8472622Z",
+    "version": "3.27.0"
   },
   "LaurentPRenedeCotret.pandoc-plot": {
     "description": "",
@@ -5561,9 +5561,9 @@
     "manifestHash": "2A75DF35A9EEF3BE798C60768DDA9CF79B8C653EDA1D824EA33C6C4BE05ED075"
   },
   "Microsoft.OpenAPI.Kiota": {
-    "validationCount": 1,
+    "validationCount": 2,
     "manifestHash": "6F76686C4977D282E050A6178F548EE5929F3869ACCA6C1DD15B6AAFC3732461",
-    "lastUpdated": "2026-12-18T20:44:38.1022701Z",
+    "lastUpdated": "2026-12-19T08:43:01.8271788Z",
     "version": "1.40.0",
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -9939,14 +9939,14 @@
   },
   "WasmEdge.WasmEdge": {
     "version": "0.19.0",
-    "validationCount": 2,
+    "validationCount": 3,
     "installerHashes": [
       "730D2EFEB1370CAC597BB2EE2732F02FE11EF7C1C7F03130312DD82BA67D790C"
     ],
     "manifestHash": "6710C70B00D3F28296E23092C1CC51EEDC9A838638FF71CA41E379BA314B60B3",
     "description": "",
-    "lastUpdated": "2026-12-19T00:57:02.9331319Z",
-    "state": "VALIDATION_FAILED"
+    "lastUpdated": "2026-12-19T08:43:01.694853Z",
+    "state": "VALIDATION_PASSED"
   },
   "Wawtor.Aperio": {
     "version": "0.2.2",
