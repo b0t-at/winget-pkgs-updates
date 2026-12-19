@@ -9122,8 +9122,8 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-18T19:07:28.9053963Z",
-      "version": "5.7.2"
+      "version": "5.7.2",
+      "checkedAt": "2026-12-19T19:14:41.6831128Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
