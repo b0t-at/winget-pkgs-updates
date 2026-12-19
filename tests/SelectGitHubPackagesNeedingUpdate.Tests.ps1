@@ -763,6 +763,18 @@ $pass1bPartial = & $module {
 }
 Assert-Equal 'Include:PrecheckBatchFailed' (Get-ReasonFor $pass1bPartial 'Vendor.Tagged') 'pass-1b per-alias error includes the package as batch-failed'
 
+# tagPattern releases are ordered by publish time, not by its string form:
+# ConvertFrom-Json yields DateTime values whose default string (MM/dd/yyyy)
+# sorts December before January across a year boundary.
+$yearBoundaryVersion = & $module {
+    $repository = @{ releases = @{ nodes = @(
+        @{ tagName = 'v1.9.0'; name = 'v1.9'; isDraft = $false; isPrerelease = $false; publishedAt = [datetime]::new(2026, 12, 20, 0, 0, 0, [DateTimeKind]::Utc) },
+        @{ tagName = 'v1.10.0'; name = 'v1.10'; isDraft = $false; isPrerelease = $false; publishedAt = [datetime]::new(2027, 1, 5, 0, 0, 0, [DateTimeKind]::Utc) },
+        @{ tagName = 'v1.8.0'; name = 'v1.8'; isDraft = $false; isPrerelease = $false; publishedAt = '2026-11-02T00:00:00Z' }
+    ) } }
+    Resolve-WingetPrecheckReleaseVersion -Package @{ id = 'Vendor.Tagged'; repo = 'vendor/tagged'; url = 'https://example.com/{VERSION}.exe'; tagPattern = '^v1\..*' } -Repository $repository
+}
+Assert-Equal '1.10.0' $yearBoundaryVersion 'tagPattern release selection sorts publish dates chronologically across a year boundary'
 
 if ($script:failures -gt 0) {
     Write-Host "$script:failures assertion(s) failed."
