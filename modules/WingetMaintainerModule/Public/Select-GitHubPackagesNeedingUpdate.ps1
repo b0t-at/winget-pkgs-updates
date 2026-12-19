@@ -146,29 +146,6 @@ function Get-WingetPrecheckErroredAlias {
     }
 }
 
-function ConvertTo-WingetPrecheckTimestamp {
-    <#
-    .SYNOPSIS
-        Converts a GraphQL timestamp to a sortable DateTimeOffset.
-
-    .DESCRIPTION
-        ConvertFrom-Json turns ISO-8601 strings into DateTime values; sorting on
-        their string form uses MM/dd/yyyy and breaks across year boundaries.
-        Missing or unparsable values sort last.
-    #>
-    param([Parameter()] $Value)
-
-    if ($Value -is [DateTimeOffset]) { return $Value }
-    if ($Value -is [DateTime]) { return [DateTimeOffset]$Value.ToUniversalTime() }
-
-    $parsed = [DateTimeOffset]::MinValue
-    $styles = [System.Globalization.DateTimeStyles]::AssumeUniversal
-    if ([DateTimeOffset]::TryParse("$Value", [cultureinfo]::InvariantCulture, $styles, [ref] $parsed)) {
-        return $parsed
-    }
-    return [DateTimeOffset]::MinValue
-}
-
 function Resolve-WingetPrecheckReleaseVersion {
     <#
     .SYNOPSIS
@@ -205,7 +182,7 @@ function Resolve-WingetPrecheckReleaseVersion {
                     -not [bool](Get-WingetGraphQlFieldValue -InputObject $_ -Name 'isPrerelease') -and
                     "$(Get-WingetGraphQlFieldValue -InputObject $_ -Name 'tagName')" -match $tagPattern
                 } |
-                Sort-Object -Property @{ Expression = { ConvertTo-WingetPrecheckTimestamp (Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt') } } -Descending)
+                Sort-Object -Property @{ Expression = { ConvertTo-WingetSortableTimestamp (Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt') } } -Descending)
         if ($matching.Count -gt 0) {
             $release = $matching[0]
         }

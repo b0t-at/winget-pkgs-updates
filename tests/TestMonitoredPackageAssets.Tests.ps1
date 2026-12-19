@@ -161,6 +161,21 @@ if ($results[0].Status -ne 'OK' -or $results[0].Tag -ne 'v39.8.0') {
     throw "Expected the v39 stream release to be checked, got: $($results[0] | ConvertTo-Json -Compress)"
 }
 
+Write-Host 'TEST: tagPattern release selection sorts DateTime publish dates across a year boundary'
+# Invoke-RestMethod yields DateTime values; their string form (MM/dd/yyyy)
+# would rank December above January.
+$decemberRelease = New-Release -Tag 'v39.9.1' -AssetUrls @('https://github.com/owner/multi/releases/download/v39.9.1/app-39.9.1.zip')
+$decemberRelease.publishedAt = [datetime]::new(2026, 12, 20, 0, 0, 0, [DateTimeKind]::Utc)
+$januaryRelease = New-Release -Tag 'v39.10.0' -AssetUrls @('https://github.com/owner/multi/releases/download/v39.10.0/app-39.10.0.zip')
+$januaryRelease.publishedAt = [datetime]::new(2027, 1, 5, 0, 0, 0, [DateTimeKind]::Utc)
+$invoker = New-FakeGraphQlInvoker -RepositoriesByAlias @{
+    't0' = [PSCustomObject]@{ releases = [PSCustomObject]@{ nodes = @($decemberRelease, $januaryRelease) } }
+}
+$results = @(Test-MonitoredPackageAssets -Packages $streamPackages -GraphQlInvoker $invoker)
+if ($results[0].Tag -ne 'v39.10.0') {
+    throw "Expected the January release to be newest, got: $($results[0] | ConvertTo-Json -Compress)"
+}
+
 Write-Host 'TEST: tagPattern without a matching stable release reports NoMatchingRelease'
 $invoker = New-FakeGraphQlInvoker -RepositoriesByAlias @{
     't0' = [PSCustomObject]@{

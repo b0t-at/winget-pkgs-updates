@@ -191,7 +191,7 @@ function Test-MonitoredPackageAssets {
                     ($allowPrerelease -or -not [bool](Get-WingetGraphQlFieldValue -InputObject $_ -Name 'isPrerelease')) -and
                     "$(Get-WingetGraphQlFieldValue -InputObject $_ -Name 'tagName')" -match $tagPattern
                 } |
-                Sort-Object -Property @{ Expression = { "$(Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt')" } } -Descending)
+                Sort-Object -Property @{ Expression = { ConvertTo-WingetSortableTimestamp (Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt') } } -Descending)
         $release = if ($matching.Count -gt 0) { $matching[0] } else { $null }
 
         $results.Add((Resolve-WingetMonitoredAssetStatus -Package $package -Repository ([PSCustomObject]@{ present = $true }) -Release $release -NoReleaseStatus 'NoMatchingRelease' -GraphQlInvoker $GraphQlInvoker -AssetPageCache $assetPageCache))
