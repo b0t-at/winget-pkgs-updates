@@ -1382,19 +1382,15 @@
     }
   },
   "CarthageSoftware.Mago": {
+    "installerHashes": [
+      "E3D8CD23F49ECF33E5E297D48157A7EBB8ADB699044B908E1C8ADD086ABBD3AA"
+    ],
+    "manifestHash": "EAADCCF0EC0B5F96C034FE7475C6AC07A82DD6D683A9648B46B4CFB784EA3B01",
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
+    "version": "1.67.0",
     "description": "",
-    "installerHashes": [
-      "1ED2F9FF0EB15A6BF9B35868A9D8A6D45B97C6093E45CAFEBF57066D3AAF0C02"
-    ],
-    "manifestHash": "D4F49524B01797E7D03B39DD65B1A804F9A85D80C497CC6D13D4262A0647B34C",
-    "version": "1.66.3",
-    "lastUpdated": "2026-12-16T01:02:35.5132468Z",
-    "openPr": {
-      "checkedAt": "2026-12-16T04:15:59.1970887Z",
-      "version": "1.66.3"
-    }
+    "lastUpdated": "2026-12-19T17:02:21.1122038Z"
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -1587,11 +1583,11 @@
     }
   },
   "cinnyapp.cinny-desktop": {
-    "validationCount": 2,
+    "validationCount": 3,
     "version": "5.0.3",
     "state": "VALIDATION_PASSED",
     "manifestHash": "898E355F75F934C129184BE4028490FEE3BDE82D8F294D2010D471E3B0239D85",
-    "lastUpdated": "2026-12-19T13:09:22.8806434Z",
+    "lastUpdated": "2026-12-19T17:02:21.2181848Z",
     "description": "",
     "installerHashes": [
       "FE765F4CBE65C59DDDEEFF7121CD7AD22F2EF1A8450EF7F9F39A2D4A3D994596"
@@ -2961,12 +2957,12 @@
     "state": "VALIDATION_PASSED",
     "description": "",
     "manifestHash": "D83FF687DCB614743FBF22A7299BB662D7DFA3DC6BF9C2C3424A44350648C2C9",
-    "validationCount": 2,
+    "validationCount": 3,
     "installerHashes": [
       "B870C5D8BE8C2268079C26D3175D944BF8EB21035D74025F356D5FC173034DE2"
     ],
     "version": "3.24.1",
-    "lastUpdated": "2026-12-18T20:44:37.8717843Z"
+    "lastUpdated": "2026-12-19T17:02:21.0566988Z"
   },
   "FrancisBanyikwa.MediaDownloader": {
     "manifestHash": "4F866DE25E2D8771E313DD7670ABAA5FEFCFF4962DB67F69768711A71D3B6AB9",
@@ -3077,8 +3073,8 @@
       "9CC21E72A60EBCE7009C20066340E50D887BFB9BA2EF0B637B2272DFE357DD23"
     ],
     "manifestHash": "F36C4C098E484CC60F5C32604749FAB151B49E4F4A27E4F0C35B72BF6E7363D0",
-    "validationCount": 2,
-    "lastUpdated": "2026-12-19T13:09:22.9335736Z",
+    "validationCount": 3,
+    "lastUpdated": "2026-12-19T17:02:21.2366114Z",
     "state": "VALIDATION_PASSED",
     "version": "7.57.01",
     "description": ""
@@ -4669,15 +4665,15 @@
     "manifestHash": "7AEA1749B04A7B74880E37E7C7DBCB5E84AEE0404CD563E04D4FA167CAF5B589"
   },
   "KinichiAnjuMakino.unifocl": {
-    "manifestHash": "19894767A472CFEBD2DE31BD42863849182EA48B74DA99D9CDFD00C378805279",
-    "lastUpdated": "2026-11-23T12:38:44.5043502Z",
-    "description": "",
-    "version": "3.19.1",
+    "installerHashes": [
+      "C314F89F937C238874DE4A0F282101A5A313F8ED1B8B9BDFACDD8797936244A9"
+    ],
+    "manifestHash": "30C98960BBCE836546C09BDB03CA82754DE9CD9D8B529690494382D8A3F51121",
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "4FD0A0044D6EAC1E17B203ED5925102BDB7A146EE05FE2200F8A6E8321239D57"
-    ]
+    "version": "3.20.4",
+    "description": "",
+    "lastUpdated": "2026-12-19T17:02:21.0895289Z"
   },
   "KirillOsenkov.MSBuildStructuredLogViewer": {
     "configHealth": {
@@ -7729,15 +7725,15 @@
     ]
   },
   "rizukirr.apic-gui": {
+    "installerHashes": [
+      "5E1EE4F1D1485AAA7580BFDE8A08FE60DEECAA35F5D941E3457F952314234025"
+    ],
+    "manifestHash": "0B202AB666E2CFE218232A0A7252DF445F7CE0274235E836306586C9B5568A60",
     "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "manifestHash": "52E0891108F384C32D67DF47127857A890A898C101A90FEE59D521307D5DD4CC",
+    "version": "1.3.0",
     "description": "",
-    "lastUpdated": "2026-12-03T08:52:14.7142008Z",
-    "version": "1.2.1",
-    "installerHashes": [
-      "90361AC04785A0ED7E55D3AF2CA814AEAA25A181CACC55EE73E32FFED42ED345"
-    ]
+    "lastUpdated": "2026-12-19T17:02:20.988148Z"
   },
   "Rnwood.Smtp4dev": {
     "state": "VALIDATION_PASSED",
@@ -9939,13 +9935,13 @@
   },
   "WasmEdge.WasmEdge": {
     "version": "0.19.0",
-    "validationCount": 4,
+    "validationCount": 5,
     "installerHashes": [
       "730D2EFEB1370CAC597BB2EE2732F02FE11EF7C1C7F03130312DD82BA67D790C"
     ],
     "manifestHash": "6710C70B00D3F28296E23092C1CC51EEDC9A838638FF71CA41E379BA314B60B3",
     "description": "",
-    "lastUpdated": "2026-12-19T13:09:22.9111068Z",
+    "lastUpdated": "2026-12-19T17:02:21.1990504Z",
     "state": "VALIDATION_PASSED"
   },
   "Wawtor.Aperio": {
