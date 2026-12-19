@@ -12,6 +12,14 @@
 | GitHub Release based     | ![GitHub based Packages](https://img.shields.io/badge/GithubPackages-1017-blue) |
 
 
+## Fork sync
+
+Submissions create their branch in the fork from the current
+`microsoft/winget-pkgs` master but never write the fork's own default branch.
+The hourly **Sync Fork** workflow (`.github/workflows/sync-fork.yml`) keeps that
+branch level with upstream. If submissions fail with `git/refs ... HTTP 404`,
+the fork is out of date: run **Sync Fork** manually and re-run the submission.
+
 ## Package-specific WinMatsch overrides
 
 Keep safety questions enabled by default. When a package has reviewed, stable

@@ -503,6 +503,12 @@ function Invoke-ForkBranchSubmission {
     }
     catch {
         $statusCode = Get-WingetPkgsGitHubApiFailureStatusCode -ErrorRecord $_
+        if ($statusCode -eq 404) {
+            # A persistent 404 here means the fork cannot see the upstream base
+            # commit, usually because its default branch is far behind
+            # microsoft/winget-pkgs (see the Sync Fork workflow).
+            throw "ForkBranch could not create refs/heads/$branchName in $ForkRepository (POST repos/$ForkRepository/git/refs returned HTTP 404 after retries). The fork is probably out of date with $upstreamRepository; run the 'Sync Fork' workflow and retry. Original error: $($_.Exception.Message)"
+        }
         if ($statusCode -notin @(409, 422)) {
             throw
         }
