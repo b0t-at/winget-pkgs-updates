@@ -17,8 +17,13 @@
 Submissions create their branch in the fork from the current
 `microsoft/winget-pkgs` master but never write the fork's own default branch.
 The daily **Sync Fork** workflow (`.github/workflows/sync-fork.yml`) keeps that
-branch level with upstream. If submissions fail with `git/refs ... HTTP 404`,
-the fork is out of date: run **Sync Fork** manually and re-run the submission.
+branch level with upstream.
+
+`WINGET_PAT` needs the `workflow` scope besides `public_repo`. Without it,
+GitHub refuses (with HTTP 404) to create a branch or sync the fork whenever
+upstream changed `.github/workflows` since the fork's last sync. If submissions
+fail with `git/refs ... HTTP 404`, check the scope, run **Sync Fork** manually,
+and re-run the submission.
 
 ## Package-specific WinMatsch overrides
 
