@@ -4701,7 +4701,11 @@
     "lastUpdated": "2026-12-19T04:55:41.7108949Z",
     "state": "VALIDATION_PASSED",
     "version": "4.5.2",
-    "description": ""
+    "description": "",
+    "openPr": {
+      "version": "4.5.2",
+      "checkedAt": "2026-12-19T08:15:38.1976092Z"
+    }
   },
   "kmiya-culti.RLogin": {
     "description": "",
