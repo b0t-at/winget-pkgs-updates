@@ -1293,14 +1293,14 @@
   },
   "ByteNess.AWSVault": {
     "version": "7.19.7",
-    "validationCount": 1,
+    "validationCount": 2,
     "installerHashes": [
       "1A184FB4FBD514837A51FEE0DB081C8938CA8812EA03D854C9243E2B24611C62",
       "087FDA7721F7EA3BF65CBA1972A2F44D31C52E8905C552E02364F9326E098625"
     ],
     "manifestHash": "6E5F4C7C53C291974FF2CE555AC80773BFB9B8616F27B351FE7E269FB36BBEA1",
     "description": "",
-    "lastUpdated": "2026-12-18T08:49:51.2519761Z",
+    "lastUpdated": "2026-12-20T04:40:43.0533214Z",
     "state": "VALIDATION_PASSED"
   },
   "C-POPLO.Unreal-GUI": {
@@ -1701,16 +1701,16 @@
     "manifestHash": "1DD5596E2BAAE76777B7DB8493BC32D5D8707EDB375F8593B4DF23FE0C85E584"
   },
   "ConfluentInc.Confluent-CLI": {
-    "description": "",
-    "installerHashes": [
-      "44D9418BD6843127E401A224D1ABDCB2420AFFA2661AE0C7A6D5A0EE6E544C06",
-      "029CD7D4175E3F8FEC8DF7908DFF6E212E971C238419C91FCEADF317BEC17D39"
-    ],
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-20T04:40:43.0791801Z",
     "validationCount": 1,
-    "manifestHash": "1FC3FE212C89D7BF71A45FD173F13D38E35C69745F8399C1EBFA4761EC2D68D7",
-    "lastUpdated": "2026-12-04T01:29:08.0690431Z",
-    "version": "4.84.0"
+    "installerHashes": [
+      "1161D443B1434D31B19E9689900523D98FB396EC7244F484975CBA3755081B14",
+      "32196FA7DCDD34C1BFB7A0E8D2C2E1A7602EA76E9AD59BBE81D3DC127CEC8B0A"
+    ],
+    "description": "",
+    "state": "VALIDATION_PASSED",
+    "version": "4.85.0",
+    "manifestHash": "592CAF35BD0BCA8EF95BFF4F74703C8B6A3D2524D8E706421540A5E7635E0085"
   },
   "Containers.PodmanTUI": {
     "installerHashes": [
@@ -2830,15 +2830,15 @@
     "manifestHash": "AA80321E44B8F1F4B1711D280C81AD80ACE0E9B9D7A663C8E84364F26F25E808"
   },
   "Firstversionist.Polypane": {
-    "validationCount": 2,
-    "version": "32.1.0",
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "4D9E5975AC560699ED94299C9CB61818FE522F230F295A47B053E1226E1086D2",
-    "lastUpdated": "2026-12-19T04:55:41.799132Z",
-    "description": "",
+    "lastUpdated": "2026-12-20T04:40:43.1629857Z",
+    "validationCount": 1,
     "installerHashes": [
-      "6D595561A2F1461E03743F9ACC87C73C33BA0D2EB19B3A333768BE49EF964474"
-    ]
+      "0F74E0759ADC66430374D660384061A0B891AFA6CFADC8236406FE1EAF6B4A1E"
+    ],
+    "description": "",
+    "state": "VALIDATION_PASSED",
+    "version": "32.1.0",
+    "manifestHash": "A96A181BA75020AD5A4EE8F4426FE0E7EEC8A8EBBC0405D19A3E74B16BEB6ED9"
   },
   "Fission.Fission.CLI": {
     "validationCount": 1,
@@ -3428,9 +3428,9 @@
     }
   },
   "Google.Protobuf": {
-    "validationCount": 3,
+    "validationCount": 4,
     "manifestHash": "51CBE4BF24BF2EFB3100F5FF1BCAD70CF083B82F6BAF84427A77557378985C16",
-    "lastUpdated": "2026-12-19T13:09:22.9809895Z",
+    "lastUpdated": "2026-12-20T04:40:43.1320812Z",
     "version": "37.1",
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -6758,10 +6758,10 @@
       "908E218B9DA965842476C5DD53DE03BDBA312A83FF56B5C579A6C162B94674F2"
     ],
     "manifestHash": "D34FAC2F55DF9CAA94B6F9FD6B2309704D2EC908917632B09694FB814E5E0AFA",
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "version": "0.30.0",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-19T00:57:02.9968464Z",
+    "validationCount": 2,
+    "lastUpdated": "2026-12-20T04:40:43.1080008Z",
     "description": ""
   },
   "OpenTofu.Tofu": {
@@ -9290,15 +9290,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
+    "lastUpdated": "2026-12-20T04:40:42.989309Z",
     "validationCount": 1,
-    "description": "",
-    "manifestHash": "637A8F765C81D89BF88E0582AF09060D945D90E39B7902C71178C1E65AD9FC2C",
-    "lastUpdated": "2026-12-19T13:09:23.0081896Z",
     "installerHashes": [
-      "E687EF918116236074A56426CBEAD3F0D73CAADB0B36464F8D263CB7B531B5FB"
+      "5BBC53D547F5009ACB62298F5C4044BD443FFB83314F884BBAC5D696EF4510CE"
     ],
-    "version": "3.45.7",
-    "state": "VALIDATION_PASSED"
+    "description": "",
+    "state": "VALIDATION_PASSED",
+    "version": "3.45.8",
+    "manifestHash": "AE28BFAF404A4CFA5D1D0F37BDA27ACB3AE869B22DA65551542872CF1268425F"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
