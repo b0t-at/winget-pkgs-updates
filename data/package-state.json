@@ -1110,15 +1110,15 @@
     "validationCount": 1
   },
   "Bitcraze.cfcli": {
+    "lastUpdated": "2026-12-20T01:04:04.940948Z",
+    "validationCount": 1,
     "description": "",
     "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "DC0BABCCB7A67337D4659E35BA41C75823DE8A44E92FF2C6ECA724691AC6D50B"
+      "59D0BFC2F8BD92C257BC39C40E466B6B4FCB1B476707BB65C65A51CE4FE4B549"
     ],
-    "validationCount": 1,
-    "lastUpdated": "2026-10-16T13:03:36.002724Z",
-    "version": "0.18.0",
-    "manifestHash": "F734A49AFB0FE0067DB9D02FA47A073BD4798F43713402F7A5D97BC15EB3F0EC"
+    "manifestHash": "1B2B42B238C434FC971CD0500302A8F3A784205E872C09C1D73FAC11CC7F9452",
+    "version": "0.19.0"
   },
   "Bitwarden.CLI": {
     "validationCount": 1,
@@ -1382,15 +1382,15 @@
     }
   },
   "CarthageSoftware.Mago": {
-    "installerHashes": [
-      "E3D8CD23F49ECF33E5E297D48157A7EBB8ADB699044B908E1C8ADD086ABBD3AA"
-    ],
-    "manifestHash": "EAADCCF0EC0B5F96C034FE7475C6AC07A82DD6D683A9648B46B4CFB784EA3B01",
-    "validationCount": 2,
-    "state": "VALIDATION_PASSED",
-    "version": "1.67.0",
+    "lastUpdated": "2026-12-20T01:04:04.8840134Z",
+    "validationCount": 1,
     "description": "",
-    "lastUpdated": "2026-12-19T20:06:21.3237337Z"
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "FA57C0AF99DDE43EA2A9B5D27D748CEF92040C2F2EAAF948F1F7B8A90235862B"
+    ],
+    "manifestHash": "308B91A2B61E00BDB3D588DDCE367AD6888D1B7CE203E2B7E2CB423065F28769",
+    "version": "1.68.0"
   },
   "Carvel.ytt": {
     "lastUpdated": "2026-11-08T08:56:21.3354536Z",
@@ -5133,15 +5133,15 @@
     "lastUpdated": "2026-11-20T20:06:20.2575468Z"
   },
   "LutzRoeder.Netron": {
-    "version": "9.4.0",
+    "lastUpdated": "2026-12-20T01:04:04.9147135Z",
     "validationCount": 1,
-    "lastUpdated": "2026-12-13T16:32:41.3036179Z",
-    "installerHashes": [
-      "3E076422CEC35840E9891A1CC75F182FF552BB7D7397AFE6F59FFAF135897C24"
-    ],
-    "state": "VALIDATION_PASSED",
     "description": "",
-    "manifestHash": "95966FA487D98679B508E966DFC2A3F971ABDCEA0CF514E37C3AFC6494487BD8"
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "F9988FB3F4FA0D8A2710207784E33B541B8EEA5B47B270723EF77584522D6973"
+    ],
+    "manifestHash": "839E45D0AE20A42EF425EAD14BFDB5CE6C6F11B6A6BD9C0C04845F18774B00F2",
+    "version": "9.4.1"
   },
   "Luxview.AgainstMe": {
     "installerHashes": [
@@ -5629,16 +5629,16 @@
     "manifestHash": "21D40EF905A1D8144F0743A431FE86C1086D2D1E8DD0824D23C4B041A018785C"
   },
   "mikf.gallery-dl.Nightly": {
-    "version": "2026.12.15",
-    "manifestHash": "12D8FB06E947A866909F8457BBF38E5A7FD49169A635D0DD6334E8FA5835089C",
+    "lastUpdated": "2026-12-20T01:04:04.9534717Z",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED",
     "description": "",
-    "lastUpdated": "2026-12-15T12:51:44.7963591Z",
+    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "56BC9D89A5B73991760560A3F862300E5837BEAB6A44BB1E20479F272072B4A3",
-      "0A55C65E97D75CCC9E6793E592109DAEFE7B37DEAF8FE09356C057ADEDCA4A49"
-    ]
+      "E24CB419B1B5B3E57E970D96A0792F4B9F70DC78A1104F1EB782A136D34D57E6",
+      "3D10BED2C9CFC96A9656C462BD388FA6E2D48236D123D0E5141DCC00D24A78C1"
+    ],
+    "manifestHash": "C5ABAD2405523117280596D47771323FC54B5A6E98DC2B79C8DCDD24E4A9F86E",
+    "version": "2026.12.20"
   },
   "MilkShift.GoofCord": {
     "state": "VALIDATION_PASSED",
@@ -7746,11 +7746,11 @@
       "5E1EE4F1D1485AAA7580BFDE8A08FE60DEECAA35F5D941E3457F952314234025"
     ],
     "manifestHash": "0B202AB666E2CFE218232A0A7252DF445F7CE0274235E836306586C9B5568A60",
-    "validationCount": 1,
+    "validationCount": 2,
     "state": "VALIDATION_PASSED",
     "version": "1.3.0",
     "description": "",
-    "lastUpdated": "2026-12-19T17:02:20.988148Z"
+    "lastUpdated": "2026-12-20T01:04:04.9871233Z"
   },
   "Rnwood.Smtp4dev": {
     "state": "VALIDATION_PASSED",
@@ -7838,15 +7838,15 @@
     "state": "VALIDATION_PASSED"
   },
   "roryok.poe-writer": {
+    "lastUpdated": "2026-12-20T01:04:05.0080435Z",
     "validationCount": 1,
-    "manifestHash": "F855F7F34DCD89AEA9F24860C0204FA8DF33D640C72A46058DB0BF0C2E486CF5",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-09-28T17:00:45.5084739Z",
-    "installerHashes": [
-      "3F6A53C68390868D6227B7C84DA14B81CB6238DC8F77D768E4A43C66F3EDD197"
-    ],
     "description": "",
-    "version": "2.7.3"
+    "state": "VALIDATION_PASSED",
+    "installerHashes": [
+      "A3EAFB82E71A7874BDE7863473B76549D25CA4AC42D4384319ABFA2B7B242057"
+    ],
+    "manifestHash": "75DA48648CD15AC53E5BA6C37B3C89448460589CF7B57100A5100F2C27679E62",
+    "version": "2.8.0"
   },
   "roshad.RosChronoTrace": {
     "version": "1.9.0",
@@ -8397,15 +8397,15 @@
     "manifestHash": "E287E5EFDF457EB47DC8F18007B1E361CAE20763BDA63DD266E50CCF3C4BAC3A"
   },
   "skyhook-io.Radar": {
-    "description": "",
-    "version": "1.24.0",
-    "lastUpdated": "2026-12-17T00:41:09.4565248Z",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-20T01:04:04.9737689Z",
     "validationCount": 1,
-    "manifestHash": "31A4D848EA86C54EBC57D06279AA2CADCE37098C11582067E4D2CF9D98A21F35",
+    "description": "",
+    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "7666396B91F76F57C00116139EC2B08650BDDD8A1DA44DA21B4BDD93CEA565D3"
-    ]
+      "76D847991594FD65A762AD9163CF317A5462F2811F422117DB5557364AEBB242"
+    ],
+    "manifestHash": "063945CC7BF8FEE5D4D9483206648D616A4B92665DD457A559BD84D4E11CB4BA",
+    "version": "1.24.1"
   },
   "Skylot.jadx": {
     "version": "1.5.7",
