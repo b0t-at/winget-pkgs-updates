@@ -3077,8 +3077,8 @@
       "9CC21E72A60EBCE7009C20066340E50D887BFB9BA2EF0B637B2272DFE357DD23"
     ],
     "manifestHash": "F36C4C098E484CC60F5C32604749FAB151B49E4F4A27E4F0C35B72BF6E7363D0",
-    "validationCount": 3,
-    "lastUpdated": "2026-12-19T17:02:21.2366114Z",
+    "validationCount": 4,
+    "lastUpdated": "2026-12-20T20:43:49.1126831Z",
     "state": "VALIDATION_PASSED",
     "version": "7.57.01",
     "description": ""
@@ -3723,13 +3723,13 @@
   "hdrover.DiscordDrover": {
     "version": "0.10",
     "description": "",
-    "validationCount": 1,
+    "validationCount": 2,
     "state": "VALIDATION_PASSED",
     "manifestHash": "865FE39F7C1B3D34D567A19E8E3E9763C582D6506751FB02806E7EDAF4FE8C67",
     "installerHashes": [
       "83DF66CA35C6667F4421B43C69A8275DC0CEDFE2F5C79AE67EC851BEF73B2B12"
     ],
-    "lastUpdated": "2026-12-18T00:55:15.0738531Z"
+    "lastUpdated": "2026-12-20T20:43:49.1442102Z"
   },
   "hellobertrand.zxc": {
     "installerHashes": [
@@ -7823,13 +7823,13 @@
   "Rojo.Rojo": {
     "version": "7.8.1",
     "description": "",
-    "lastUpdated": "2026-12-19T20:06:21.2572451Z",
+    "lastUpdated": "2026-12-20T20:43:49.0872718Z",
     "installerHashes": [
       "24E97B03021AFE7A24F32823098BB32B050F79B861D2EEB7247C1E491F146EE4"
     ],
-    "validationCount": 1,
+    "validationCount": 2,
     "manifestHash": "EE8297ECFC21E7B27BF97D113F11610BBD3C8B9E5657B196F6EDAB338508F53C",
-    "state": "VALIDATION_FAILED"
+    "state": "VALIDATION_PASSED"
   },
   "Romanitho.Winget-AutoUpdate": {
     "version": "2.12.0",
@@ -8482,15 +8482,15 @@
     "version": "3.30.103"
   },
   "Snyk.Snyk": {
-    "version": "1.1309.1",
-    "validationCount": 1,
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-04T12:43:08.7819208Z",
-    "manifestHash": "172F9ACD3445E669C7BFACBD054F6CAA30BBB73D3F3A58F52039CC69222F0BAB",
+    "manifestHash": "8B483B04D56E037A8CE03E3A3E40EC736F97A920A92B34FD85F3E9D74A2648EA",
+    "description": "",
     "installerHashes": [
-      "A9E5124A5B97484280D9F84891D331EB01F08B94D2AB4868CEDA9A96A3D16627"
+      "FEDABB8DDB4E3005C183D0BA036B5A5704AEBDB5171141F93CA8D377BEBBB128"
     ],
-    "description": ""
+    "validationCount": 1,
+    "lastUpdated": "2026-12-20T20:43:49.1703307Z",
+    "state": "VALIDATION_PASSED",
+    "version": "1.1310.0"
   },
   "soldforaloss.DevHUD": {
     "description": "",
@@ -9972,13 +9972,13 @@
   },
   "WasmEdge.WasmEdge": {
     "version": "0.19.0",
-    "validationCount": 5,
+    "validationCount": 6,
     "installerHashes": [
       "730D2EFEB1370CAC597BB2EE2732F02FE11EF7C1C7F03130312DD82BA67D790C"
     ],
     "manifestHash": "6710C70B00D3F28296E23092C1CC51EEDC9A838638FF71CA41E379BA314B60B3",
     "description": "",
-    "lastUpdated": "2026-12-19T17:02:21.1990504Z",
+    "lastUpdated": "2026-12-20T20:43:49.0192042Z",
     "state": "VALIDATION_PASSED"
   },
   "Wawtor.Aperio": {
