@@ -865,15 +865,15 @@
     "validationCount": 1
   },
   "bcssov.IronyModManager": {
-    "installerHashes": [
-      "00A0A4867C6223ABF73FCD479DF175EBDE9950278AB4FBA139335B4B5B09C516"
-    ],
-    "state": "VALIDATION_PASSED",
-    "version": "1.28.117",
+    "lastUpdated": "2026-12-20T08:39:11.8646304Z",
+    "version": "1.28.118",
     "description": "",
-    "manifestHash": "07BDAEADBE21A3585A72E7F26ED223086FD82CF6C389345F3B257FC029F031EB",
+    "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "lastUpdated": "2026-12-16T16:42:38.6776321Z"
+    "installerHashes": [
+      "5024FDD932527016466CAEDDFE545ECEE18FD90B212F7C2F17E4E8766877CB72"
+    ],
+    "manifestHash": "33EDD626ADF88ED972876489A614852DBCA79408D180B4B198CD05376949958B"
   },
   "bdash-app.bdash": {
     "version": "1.36.0",
@@ -1886,10 +1886,10 @@
       "FF48259CCB8CD0504FE9F9C2F74A979F3A387B9C53DA944FFBEF7B29FC9EC266"
     ],
     "manifestHash": "A0F62DB3B401D6F425D7BDB3B335B1E3E58B00925701071451B7FAB69F3D8F32",
-    "state": "VALIDATION_FAILED",
+    "state": "VALIDATION_PASSED",
     "version": "0.24.1",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-19T00:57:03.0143064Z",
+    "validationCount": 2,
+    "lastUpdated": "2026-12-20T08:39:11.7734499Z",
     "description": ""
   },
   "CueLang.Cue": {
@@ -5573,9 +5573,9 @@
     "manifestHash": "2A75DF35A9EEF3BE798C60768DDA9CF79B8C653EDA1D824EA33C6C4BE05ED075"
   },
   "Microsoft.OpenAPI.Kiota": {
-    "validationCount": 2,
+    "validationCount": 3,
     "manifestHash": "6F76686C4977D282E050A6178F548EE5929F3869ACCA6C1DD15B6AAFC3732461",
-    "lastUpdated": "2026-12-19T08:43:01.8271788Z",
+    "lastUpdated": "2026-12-20T08:39:11.8251648Z",
     "version": "1.40.0",
     "description": "",
     "state": "VALIDATION_PASSED",
@@ -8816,11 +8816,11 @@
     "installerHashes": [
       "D7C46B773433F376CDE48E677EE905E4168E811EADF45F7FA22FE0799CE11C54"
     ],
-    "lastUpdated": "2026-12-19T13:09:22.8525629Z",
+    "lastUpdated": "2026-12-20T08:39:11.8884249Z",
     "version": "3.1.0",
     "state": "VALIDATION_PASSED",
     "manifestHash": "7CEE989B255191F999B078F813391519EED8D8E86EC179B3A047186DBB5F73DD",
-    "validationCount": 6
+    "validationCount": 7
   },
   "stuncloud.uwscr": {
     "description": "",
