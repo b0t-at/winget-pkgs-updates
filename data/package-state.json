@@ -149,7 +149,7 @@
     ],
     "openPr": {
       "version": "1.0.2",
-      "checkedAt": "2026-12-19T16:13:26.6943554Z"
+      "checkedAt": "2026-12-20T16:19:32.6432462Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1804,7 +1804,7 @@
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
       "version": "0.35.0",
-      "checkedAt": "2026-12-19T16:13:31.5880834Z"
+      "checkedAt": "2026-12-20T16:19:36.03656Z"
     }
   },
   "CrewHaus.CLI": {
@@ -2885,7 +2885,7 @@
     "description": "",
     "openPr": {
       "version": "3.4.4",
-      "checkedAt": "2026-12-19T16:13:34.8662767Z"
+      "checkedAt": "2026-12-20T16:19:39.1015455Z"
     }
   },
   "Fly-io.flyctl": {
@@ -5503,7 +5503,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-19T16:14:31.657256Z"
+      "checkedAt": "2026-12-20T16:19:40.8982906Z"
     }
   },
   "Microsoft.DSC": {
@@ -5613,7 +5613,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-19T16:14:32.1083351Z"
+      "checkedAt": "2026-12-20T16:19:41.2668685Z"
     }
   },
   "Microsoft.Wassette": {
