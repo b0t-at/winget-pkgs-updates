@@ -7303,15 +7303,15 @@
     "manifestHash": "F0F9DB32F630B64B06BD5A7090398F49F0F13E15E7DAAEDA87B9B633A80B3F4B"
   },
   "PowCal.PowCal": {
-    "state": "VALIDATION_PASSED",
-    "version": "2.3.0",
-    "validationCount": 1,
-    "description": "",
-    "lastUpdated": "2026-11-22T04:44:34.2601704Z",
-    "manifestHash": "EA0CBDA8E6FE5C48BA62EB1C33388C7990DBF9F9C0A6953DD8885EDF2DCEEC60",
+    "manifestHash": "9646A250334A0464BD0933CD6EDE6EEA7CA26E74171388A3383602BAD54F2051",
+    "lastUpdated": "2026-12-21T04:28:30.3145336Z",
     "installerHashes": [
-      "22C7395D3346241A595F2C78E77E1577F89178DB4632ACD37306C9F55FE3EF05"
-    ]
+      "6D2CD49E81C43BA986F5D900CD00CDB0D229C42A2272062FF2FC5721C3A8E1E4"
+    ],
+    "description": "",
+    "version": "2.4.0",
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1
   },
   "Prey.Prey": {
     "configHealth": {
@@ -7498,15 +7498,15 @@
     }
   },
   "QPDF.QPDF": {
-    "manifestHash": "F48166CB47E817A9F56367262764C33C268A0D99D74E4A25C6147E504B5B2282",
-    "version": "12.4.3",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-06T00:58:03.3814905Z",
-    "description": "",
-    "validationCount": 1,
+    "manifestHash": "E8262B943612CF706133C61F96A3B7DB30C3DBDAAB59C2AD2E9DD6F01ED3F965",
+    "lastUpdated": "2026-12-21T04:28:30.2660367Z",
     "installerHashes": [
-      "DF2709F64E54AED22348B8FFB8191000EB7972B8AA7F1EDC7A7BB83CADEDC831"
-    ]
+      "2FA9858DDF0EEF242E5BF49AAB926A89F306FAF375FE0FF7E69A97B39DBDF11A"
+    ],
+    "description": "",
+    "version": "12.4.4",
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1
   },
   "Radiantly.Invisiwind": {
     "version": "2.1.0",
