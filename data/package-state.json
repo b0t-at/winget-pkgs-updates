@@ -3459,8 +3459,8 @@
       "45C8BA4BD45CEE831504DA9A1BD410E5C50E3A48BF658553DE5586071E7640C0"
     ],
     "openPr": {
-      "checkedAt": "2026-12-20T08:15:30.6879591Z",
-      "version": "37.1"
+      "version": "37.1",
+      "checkedAt": "2026-12-21T08:20:28.013557Z"
     }
   },
   "goplus.xgo": {
@@ -4731,8 +4731,8 @@
     "version": "4.5.2",
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-20T08:15:51.5340693Z",
-      "version": "4.5.2"
+      "version": "4.5.2",
+      "checkedAt": "2026-12-21T08:20:28.5833683Z"
     }
   },
   "kmiya-culti.RLogin": {
@@ -8885,8 +8885,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "checkedAt": "2026-12-20T08:15:57.5918718Z",
-      "version": "1.30.0"
+      "version": "1.30.0",
+      "checkedAt": "2026-12-21T08:21:05.8988123Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
@@ -9833,8 +9833,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "checkedAt": "2026-12-20T08:16:03.4364577Z",
-      "version": "1.5.3"
+      "version": "1.5.3",
+      "checkedAt": "2026-12-21T08:21:11.6857574Z"
     }
   },
   "venipa.ytmdesktop": {
