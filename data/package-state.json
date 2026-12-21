@@ -2097,15 +2097,15 @@
     "version": "2027.1.0"
   },
   "Digimezzo.Dopamine.3": {
-    "manifestHash": "D4F40C13A3D116D9CD06C56F28C6AACB6AC308E738F56996C8E0C82B778EAD9A",
-    "installerHashes": [
-      "87B8DB0AEFC0C57390896EEC0CE3966908BA7D0DAD58D3D117F0F921F2BA8EB8"
-    ],
-    "version": "3.0.12",
+    "version": "3.0.13",
+    "validationCount": 1,
+    "manifestHash": "5F94D0B581667206D6AD688645F2CEC919E0E1285DE2AD2F4886ED3850A8ACDF",
+    "lastUpdated": "2026-12-21T00:54:38.6028839Z",
     "description": "",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-11-20T20:06:20.7113784Z",
-    "validationCount": 1
+    "installerHashes": [
+      "2EEBD143CF284CECD90B41031BF35E09BBAECB434C4D0699DA04974570F1E764"
+    ],
+    "state": "VALIDATION_PASSED"
   },
   "Dimmy.Dimmy": {
     "description": "",
@@ -4681,15 +4681,15 @@
     "manifestHash": "7AEA1749B04A7B74880E37E7C7DBCB5E84AEE0404CD563E04D4FA167CAF5B589"
   },
   "KinichiAnjuMakino.unifocl": {
-    "installerHashes": [
-      "C314F89F937C238874DE4A0F282101A5A313F8ED1B8B9BDFACDD8797936244A9"
-    ],
-    "manifestHash": "30C98960BBCE836546C09BDB03CA82754DE9CD9D8B529690494382D8A3F51121",
-    "validationCount": 2,
-    "state": "VALIDATION_PASSED",
-    "version": "3.20.4",
+    "version": "3.20.5",
+    "validationCount": 1,
+    "manifestHash": "8A8FE031C51E4EE5C5BECD3145B103F5BD86659E2A975C86FC15DC2E2EFABA9D",
+    "lastUpdated": "2026-12-21T00:54:38.623081Z",
     "description": "",
-    "lastUpdated": "2026-12-19T20:06:21.3373925Z"
+    "installerHashes": [
+      "887CE96C85B95DFFFD96D5343BE59132BC2C3669739E14978D8BB03DC8A3B0AA"
+    ],
+    "state": "VALIDATION_PASSED"
   },
   "KirillOsenkov.MSBuildStructuredLogViewer": {
     "configHealth": {
@@ -7634,15 +7634,15 @@
     "state": "VALIDATION_PASSED"
   },
   "Reloaded-Project.Reloaded-II": {
-    "validationCount": 3,
-    "state": "VALIDATION_FAILED",
+    "version": "1.32.0",
+    "validationCount": 1,
+    "manifestHash": "470C026CB5F6FE2D86A9F48BE65F0DD8B0E0D9B998B23C3D16E0B2880A4399D0",
+    "lastUpdated": "2026-12-21T00:54:38.4887537Z",
     "description": "",
-    "manifestHash": "929D7BAAE8C9766CD1062704AFADB268E84568C5004DB9E3D0104E42F7E99FFD",
-    "lastUpdated": "2026-11-22T00:49:34.3959374Z",
     "installerHashes": [
       "FB5EDE9F15686BA4A001082A75A77EDB5F9F181EDE6C31A80FF578257C5B7D4E"
     ],
-    "version": "1.31.0"
+    "state": "VALIDATION_FAILED"
   },
   "restic.restic": {
     "state": "VALIDATION_PASSED",
@@ -9822,15 +9822,15 @@
     }
   },
   "venipa.ytmdesktop": {
-    "manifestHash": "F95BD005D4B42811A6FE98D78E4A563FA8DCD27EF35B7B1232EA1E0C131F2603",
+    "version": "1.11.0",
     "validationCount": 1,
-    "lastUpdated": "2026-11-27T20:43:44.4522083Z",
-    "state": "VALIDATION_PASSED",
-    "version": "1.9.1",
+    "manifestHash": "2A0894DB80B2FD2B87179F927F2ED77808EB37958CC1FC99C0F288A334C6986C",
+    "lastUpdated": "2026-12-21T00:54:38.6539312Z",
+    "description": "",
     "installerHashes": [
-      "A32C2340B156D38219F6C88CE36CFEC0BF4360127434C3E2CB8E4FB9CA3ED334"
+      "3D13CEB59703B36AECEB60CBDB7E2B5DD1BB6E8E9CE3C147488BEC7C4099DB02"
     ],
-    "description": ""
+    "state": "VALIDATION_PASSED"
   },
   "Victor141516.Voolime": {
     "installerHashes": [
