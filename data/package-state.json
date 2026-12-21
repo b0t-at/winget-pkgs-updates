@@ -8886,16 +8886,16 @@
     }
   },
   "SuperRadCompany.Microsandbox": {
-    "description": "",
-    "manifestHash": "6F55E4B6592DDE6223754AAF53A109F3BF81BD345A01E802DD7B397230C8A7BF",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-11T12:48:11.9866241Z",
-    "validationCount": 1,
-    "version": "0.8.5",
+    "lastUpdated": "2026-12-21T16:30:53.852706Z",
+    "description": "",
+    "version": "0.8.7",
+    "manifestHash": "7371B390B8C89CFA9A837BB41E9B415AF301EEB1AD092B7182852E844021416F",
     "installerHashes": [
-      "453730BFBA43457FCC1B635A6C419078FE839D4175E8389BF79E53EA2FFD9922",
-      "1A44C1C69C732B736829FE365FA4D86C1456692A047CEAC32A8D9EE660358EB7"
-    ]
+      "A16F3AD6A822A856A26A56D9F061DB26DBE66FDFA5B9418670AF3D11C4A9D249",
+      "E9C4CDA3309E2250FC2104FB10284546D55E1DF2565DF484CC3371C52137450D"
+    ],
+    "validationCount": 1
   },
   "SUSE.RancherDesktop": {
     "version": "1.25.0",
@@ -8982,15 +8982,15 @@
     ]
   },
   "tagspaces.tagspaces": {
-    "lastUpdated": "2026-11-20T20:06:18.5565815Z",
-    "version": "6.15.1",
-    "manifestHash": "550B755CA1D330E5DEDC57A72A7FCC451F448B12E8F8180E7FC21F6401CF232A",
-    "installerHashes": [
-      "1C4E7AF23D8A7A463EECFF4C2654A7A8A90CC7D19E030AC654B96401C45416A7"
-    ],
-    "description": "",
     "state": "VALIDATION_PASSED",
-    "validationCount": 2
+    "lastUpdated": "2026-12-21T16:30:53.8328012Z",
+    "description": "",
+    "version": "6.15.2",
+    "manifestHash": "8280D15699C667250CDE7E568A7AEADCA8AAFF86BB9B7D6870916DEBE1112733",
+    "installerHashes": [
+      "B0919D28A7B343C93961613ABA4D792AAE9AED141E39CCC2138E05641F5258DA"
+    ],
+    "validationCount": 1
   },
   "taiki-e.parse-changelog": {
     "state": "VALIDATION_PASSED",
@@ -9314,15 +9314,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
-    "lastUpdated": "2026-12-20T04:40:42.989309Z",
-    "validationCount": 1,
-    "installerHashes": [
-      "5BBC53D547F5009ACB62298F5C4044BD443FFB83314F884BBAC5D696EF4510CE"
-    ],
+    "state": "VALIDATION_FAILED",
+    "lastUpdated": "2026-12-21T16:30:53.7683541Z",
     "description": "",
-    "state": "VALIDATION_PASSED",
-    "version": "3.45.8",
-    "manifestHash": "AE28BFAF404A4CFA5D1D0F37BDA27ACB3AE869B22DA65551542872CF1268425F"
+    "version": "3.45.11",
+    "manifestHash": "F58B5D53EEF696AFE20399728010AFE4286912303F50D5FC80421E93965FA802",
+    "installerHashes": [
+      "14DB7683B19228F7C63D9835ED8075FDEEA62E8E0E27BA305DA2B1F85C040DF3"
+    ],
+    "validationCount": 1
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
