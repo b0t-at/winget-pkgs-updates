@@ -1814,7 +1814,7 @@
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
       "version": "0.35.0",
-      "checkedAt": "2026-12-20T16:19:36.03656Z"
+      "checkedAt": "2026-12-21T20:14:23.4483866Z"
     }
   },
   "CrewHaus.CLI": {
@@ -2912,8 +2912,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.37",
-      "checkedAt": "2026-12-17T20:13:36.1790189Z"
+      "version": "0.5.39",
+      "checkedAt": "2026-12-21T20:14:25.7270565Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -5521,7 +5521,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-20T16:19:40.8982906Z"
+      "checkedAt": "2026-12-21T20:14:27.6984445Z"
     }
   },
   "Microsoft.DSC": {
@@ -5631,7 +5631,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-20T16:19:41.2668685Z"
+      "checkedAt": "2026-12-21T20:14:28.1367143Z"
     }
   },
   "Microsoft.Wassette": {
@@ -7107,8 +7107,8 @@
     "description": "",
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-14T00:43:34.2099531Z",
-      "version": "9.7.0"
+      "version": "9.7.1",
+      "checkedAt": "2026-12-21T20:14:28.5987493Z"
     }
   },
   "pdfcpu.pdfcpu": {
@@ -9829,8 +9829,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "version": "1.5.3",
-      "checkedAt": "2026-12-21T08:21:11.6857574Z"
+      "version": "1.6.1",
+      "checkedAt": "2026-12-21T20:14:36.091196Z"
     }
   },
   "venipa.ytmdesktop": {
