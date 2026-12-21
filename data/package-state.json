@@ -2015,15 +2015,15 @@
     "manifestHash": "AC4E6E01DCF70E738A5AFF74839A24626E219073B90B09F8CC41D47D066587D8"
   },
   "Datadog.dd-trace-dotnet": {
-    "manifestHash": "3C525A32325BE76BF62E5AEDD05A9E6D48E84FAFAC1059766E94C5E0E4831AB7",
+    "lastUpdated": "2026-12-21T20:40:41.8398205Z",
+    "description": "",
     "validationCount": 1,
-    "version": "3.59.0",
-    "installerHashes": [
-      "31FFB55A7287C7E08EBE45FF9BB015B20CF86DC11F89C300AD5A99B1B0B35101"
-    ],
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-11-23T16:32:26.0610115Z",
-    "description": ""
+    "version": "3.61.0",
+    "manifestHash": "017762400F92449B19E6E0CDE970AD26E6FCCC3E7CD3921EE785AAC464D0423A",
+    "installerHashes": [
+      "21716D15FCB48B1E789F2C6813FF3E5395F28EB775A0556E04CF2B24AA0FA636"
+    ]
   },
   "DDEVFoundation.DDEV": {
     "state": "VALIDATION_PASSED",
@@ -5690,17 +5690,17 @@
     }
   },
   "Miller.Miller": {
-    "validationCount": 1,
-    "manifestHash": "AAA62B30413D323E45170AC07F27D8D5ADD6A5A5E0C935E5D79A9B9E5574BF59",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-21T20:40:41.7797211Z",
     "description": "",
-    "lastUpdated": "2026-12-06T04:35:49.1238106Z",
+    "validationCount": 1,
+    "state": "VALIDATION_PASSED",
+    "version": "6.25.0",
+    "manifestHash": "4B055D4452DDDC8D03499C60C44C574B5EFC441E1298A4A03D3BDC56936A01C7",
     "installerHashes": [
-      "2FD4AEF6C1C21F6E91633AEDF4A969500B3DA5438A84A08A2A7DDE40CE982138",
-      "C3F4BFC178B0263DC4CDB4D7DA1CF605A16E0EE29B4B0EFBCE4F459101E5D189",
-      "73B141883A936A9B8981E6C0FE5C7713C90BEA343078968CA8D8AF730897BCC2"
-    ],
-    "version": "6.24.0"
+      "670D498A6711776A523BC8D660485225AC70BCEA178B929CE3BA63EAE8B547B8",
+      "89C0136DE8A9AF2DC4724B15126A57A97D2D7CFEAA34A9D08C1F4EB2BF63631C",
+      "D11124728E796B25E11A7420CEAD259990A9BD2A3F7EB386E6E057A3E5C4949C"
+    ]
   },
   "MinBrowser.Min": {
     "state": "VALIDATION_PASSED",
@@ -6295,15 +6295,15 @@
     ]
   },
   "NoirArchitects.Ncored": {
-    "version": "2026.2.17",
-    "lastUpdated": "2026-11-25T04:55:56.4307567Z",
+    "lastUpdated": "2026-12-21T20:40:41.8225266Z",
     "description": "",
-    "validationCount": 2,
+    "validationCount": 1,
+    "state": "VALIDATION_PASSED",
+    "version": "2026.3.1",
+    "manifestHash": "1AB6E36EB0F937971C32ED5229B8509EE61449CB787B98FA50236FCE809F5B4F",
     "installerHashes": [
-      "2AB6C1B01D09FB5A2CE247D1FC871F241058767D18F01B810839E664AF393931"
-    ],
-    "manifestHash": "BE00909433AB3B532A357A7E2A48B03E04182811270CC042B2C26DA38B5C1CEC",
-    "state": "VALIDATION_PASSED"
+      "A89C76E08C9CE7666F4102EDEC876F6F99D13A8045B738AC3E48F5D993BB7F2D"
+    ]
   },
   "nomacs.nomacs": {
     "configHealth": {
@@ -6932,15 +6932,15 @@
     }
   },
   "Oxolan.Oxolan": {
-    "validationCount": 1,
-    "version": "1.4.0",
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "1D906D48C10B281D345F4696821F35A6D3BD4F8450B9B6AD59A7BE1E5521274C",
+    "lastUpdated": "2026-12-21T20:40:41.7987868Z",
     "description": "",
+    "validationCount": 1,
+    "state": "VALIDATION_PASSED",
+    "version": "1.6.0",
+    "manifestHash": "6CA508FA695BDF811AD2296B832C47406C892A9AC034B89EFF4823CD254A8BC9",
     "installerHashes": [
-      "C7D97DC711D928EF64D0257819AECCFEBD11A0BBC9F71321A1F75D61D785B189"
-    ],
-    "lastUpdated": "2026-08-17T21:15:38.1325928Z"
+      "F305719995D5CB0197F3F6BD909FC1826A9D77E6E0130C7EC93B16A99DC62196"
+    ]
   },
   "P-StSoftware.WinSSHTerm": {
     "version": "2.42.2",
@@ -9314,15 +9314,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
-    "state": "VALIDATION_FAILED",
-    "lastUpdated": "2026-12-21T16:30:53.7683541Z",
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-21T20:40:41.7235168Z",
     "description": "",
     "version": "3.45.11",
     "manifestHash": "F58B5D53EEF696AFE20399728010AFE4286912303F50D5FC80421E93965FA802",
     "installerHashes": [
       "14DB7683B19228F7C63D9835ED8075FDEEA62E8E0E27BA305DA2B1F85C040DF3"
     ],
-    "validationCount": 1
+    "validationCount": 2
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
