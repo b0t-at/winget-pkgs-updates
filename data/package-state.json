@@ -2858,7 +2858,7 @@
   "flawiddsouza.Restfox": {
     "openPr": {
       "version": "0.42.0",
-      "checkedAt": "2026-12-20T00:31:28.3640476Z"
+      "checkedAt": "2026-12-21T00:37:39.2833605Z"
     }
   },
   "FlorianBruniaux.ccboard": {
@@ -2884,8 +2884,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.4.4",
-      "checkedAt": "2026-12-20T16:19:39.1015455Z"
+      "version": "3.4.5",
+      "checkedAt": "2026-12-21T00:37:39.7096132Z"
     }
   },
   "Fly-io.flyctl": {
@@ -4329,7 +4329,7 @@
   "jdx.mise": {
     "openPr": {
       "version": "2026.12.14",
-      "checkedAt": "2026-12-20T00:31:55.8205207Z"
+      "checkedAt": "2026-12-21T00:37:41.3974737Z"
     }
   },
   "jeffaristi92.Sweeft": {
