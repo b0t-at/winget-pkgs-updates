@@ -3849,15 +3849,15 @@
     "state": "VALIDATION_PASSED"
   },
   "HiroyukiFuruno.katana-desktop": {
-    "version": "0.22.50",
+    "description": "",
+    "manifestHash": "2F539BF739DC65E5BED1EF4B37870798B44C9AB9F699F695E940F38D787DE96F",
+    "version": "0.22.51",
+    "state": "VALIDATION_PASSED",
     "validationCount": 1,
     "installerHashes": [
-      "09E5C0E881B2319D4F54F472DC014762309C7D0E1C65A68753966E9D9504991A"
+      "6505EA9A08AFD77919FC341A31204EE3A8D7BD0835C0EA12D1C3D691DDC99D8D"
     ],
-    "lastUpdated": "2026-12-08T12:46:10.4309151Z",
-    "description": "",
-    "manifestHash": "56FCDE4EC5CFD7AD1818A85A72B1B826B4B9A20C03AAE549D0B93E1D23B129AF",
-    "state": "VALIDATION_PASSED"
+    "lastUpdated": "2026-12-21T08:47:57.7801607Z"
   },
   "HishamMedhat.PortPeek": {
     "lastUpdated": "2026-08-19T17:46:50.1862956Z",
@@ -6680,15 +6680,15 @@
     "description": ""
   },
   "OpenGeos.GeoLibre": {
-    "validationCount": 1,
     "description": "",
+    "manifestHash": "8B01F82AC81CF89E0A0D017ED5FA4D116C7E7E427E9BAB138C22F3DB585A7F61",
+    "version": "3.15.0",
     "state": "VALIDATION_PASSED",
+    "validationCount": 1,
     "installerHashes": [
-      "4206C69E5E3295C79EFAD03CAEA998743047387A6FA21242568F9C91E7727D2F"
+      "DA5561DAB30C40718E8074C3AF71E5E46EA9CE81D4D496ED5A85E232A677F078"
     ],
-    "version": "3.14.0",
-    "lastUpdated": "2026-12-14T12:41:33.8466757Z",
-    "manifestHash": "8D5B8D2B4794DAD6C8633746B6E774DFE4200CC0A8005E5BABCD590F39BCE6F2"
+    "lastUpdated": "2026-12-21T08:47:57.7300747Z"
   },
   "OpenHV.OpenHV": {
     "description": "",
@@ -7763,15 +7763,15 @@
     "description": ""
   },
   "rizukirr.apic": {
-    "version": "1.3.0",
-    "manifestHash": "2F16EBD5CB6CC9A8EEACBAD7B1CD39DB73242D0BC6C045E19B2D4226E4775EA4",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-17T12:48:46.1215344Z",
     "description": "",
+    "manifestHash": "D83A141A94DE038936CA6DACEFE31E49F126080375B6364A58419638DE00168E",
+    "version": "1.4.0",
     "state": "VALIDATION_PASSED",
+    "validationCount": 1,
     "installerHashes": [
-      "A4FFED3F2DE2C7FB64FDCF7A1A8AFCFC363F373BCE4DC150F5543CF9EA6C3923"
-    ]
+      "01A15A9100945E3C109D1CDD62CD475A11BA33D0D44E2F7EE7F89705F981D29F"
+    ],
+    "lastUpdated": "2026-12-21T08:47:57.8231816Z"
   },
   "rizukirr.apic-gui": {
     "installerHashes": [
@@ -9277,12 +9277,12 @@
     "state": "VALIDATION_PASSED",
     "description": "",
     "version": "21.0.1",
-    "lastUpdated": "2026-12-18T19:28:09.4599214Z",
+    "lastUpdated": "2026-12-21T08:47:57.7974971Z",
     "installerHashes": [
       "23FAC52F2A5D1C5E4F4CCEBCA2735DC0FBE6C2A30D7BC4B79BE416E67FA20987"
     ],
     "manifestHash": "5BB9BC1441E02177011833393ACCB3016F6C629FCA52CD60D8678922CB0D2EBD",
-    "validationCount": 1
+    "validationCount": 2
   },
   "TheQucsTeam.Qucs-S": {
     "validationCount": 1,
