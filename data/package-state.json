@@ -1836,16 +1836,16 @@
     "state": "VALIDATION_PASSED"
   },
   "crosswire.xiphos": {
-    "installerHashes": [
-      "80C36F7E32BAF79B9628E0F05BA857DEA3F714E07552180388F70AC8F3BDAF30",
-      "F3D59D91C034E316F8D9DFA8679538E6889A2D2BDCE5ECF3869538E68764BD69"
-    ],
-    "manifestHash": "782815BD279850EAD7E9E6E2DC13219BD557B46C7315106F9FEE1291F2A47D76",
-    "description": "",
-    "version": "4.5.0",
-    "lastUpdated": "2026-09-01T01:26:55.7459771Z",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "installerHashes": [
+      "6FC3B3870E568D52EAB14294C43ECC52F1E9407B3C3D46A094878C487E27CDFE",
+      "4544D81F5221CF3293B65993C1055B20E2C2D36BCE0E1F0FB9276BB4CCF5E907"
+    ],
+    "version": "4.5.1",
+    "validationCount": 1,
+    "description": "",
+    "manifestHash": "7A81EE79CEBA7894E571BDC5999BD31624A660F6532B8D3C76842F2AE4AF89BE",
+    "lastUpdated": "2026-12-22T00:47:41.9114723Z"
   },
   "CrowdSecurity.CrowdSec": {
     "version": "1.8.3",
@@ -3896,15 +3896,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "lastUpdated": "2026-12-15T04:36:54.2902063Z",
-    "manifestHash": "FDE63900BD22FDCB96EFCEF41EECB291221FCFDB591D94C439EE8E0723172ED9",
-    "installerHashes": [
-      "DBC68A77EF5F83A4F26BD5C9CD347F35E1A0F317847F0ACBC70D04E332CD6179"
-    ],
-    "validationCount": 1,
-    "version": "3.252.1",
     "state": "VALIDATION_PASSED",
-    "description": ""
+    "installerHashes": [
+      "712683EDEBF7C0D59106DA081F12570E298A9043365FCD546552ADD42226B5CB"
+    ],
+    "version": "3.253.0",
+    "validationCount": 1,
+    "description": "",
+    "manifestHash": "2B308379D6C2AD64A274DF67FC84C41B55658C02700E87D14D2D3E4649E70CA3",
+    "lastUpdated": "2026-12-22T00:47:41.9652879Z"
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -9311,14 +9311,14 @@
   },
   "Thurbeen.thurbox": {
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-21T20:40:41.7235168Z",
-    "description": "",
-    "version": "3.45.11",
-    "manifestHash": "F58B5D53EEF696AFE20399728010AFE4286912303F50D5FC80421E93965FA802",
     "installerHashes": [
-      "14DB7683B19228F7C63D9835ED8075FDEEA62E8E0E27BA305DA2B1F85C040DF3"
+      "64593E4FDD5383D06D944331B2E003C9E2FEDB18F565B987B5924367478F7C7C"
     ],
-    "validationCount": 2
+    "version": "3.45.12",
+    "validationCount": 1,
+    "description": "",
+    "manifestHash": "3AF44055024457BA10C538F80C3167588344A89F3536B25451D52C99A0B18F2C",
+    "lastUpdated": "2026-12-22T00:47:41.9915176Z"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
