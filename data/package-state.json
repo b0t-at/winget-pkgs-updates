@@ -1376,7 +1376,7 @@
       "4A240D6BF8C6844309AD2593BCC515E7DBDB5F9AF0A36647D2C23C17175BFE7F"
     ],
     "openPr": {
-      "checkedAt": "2026-12-21T12:19:20.6133474Z",
+      "checkedAt": "2026-12-22T12:19:33.3699497Z",
       "version": "1.2.9"
     }
   },
@@ -3447,7 +3447,11 @@
     "manifestHash": "0C63D16B05ABD4AC7F6590B42B78EBB3C6DCB08B75912FD7C452B509F96327D3",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "2.8.1"
+    "version": "2.8.1",
+    "openPr": {
+      "checkedAt": "2026-12-22T12:18:26.3653938Z",
+      "version": "2.8.1"
+    }
   },
   "Google.Protobuf": {
     "validationCount": 4,
@@ -3461,8 +3465,8 @@
       "45C8BA4BD45CEE831504DA9A1BD410E5C50E3A48BF658553DE5586071E7640C0"
     ],
     "openPr": {
-      "version": "37.1",
-      "checkedAt": "2026-12-21T08:20:28.013557Z"
+      "checkedAt": "2026-12-22T12:18:26.8336423Z",
+      "version": "37.1"
     }
   },
   "goplus.xgo": {
@@ -7113,8 +7117,8 @@
     "description": "",
     "validationCount": 1,
     "openPr": {
-      "version": "9.7.1",
-      "checkedAt": "2026-12-21T20:14:28.5987493Z"
+      "checkedAt": "2026-12-22T12:18:27.3249363Z",
+      "version": "9.7.2"
     }
   },
   "pdfcpu.pdfcpu": {
@@ -8887,8 +8891,8 @@
     ],
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
-      "version": "1.30.0",
-      "checkedAt": "2026-12-21T08:21:05.8988123Z"
+      "checkedAt": "2026-12-22T12:18:29.0287559Z",
+      "version": "1.30.0"
     }
   },
   "SuperRadCompany.Microsandbox": {
