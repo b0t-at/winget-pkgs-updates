@@ -75,11 +75,7 @@
     "description": "",
     "installerHashes": [
       "EB1437B1876FBB72907EEC74ABC4383C22BA64127A1F9CEF422E0C0EC3A77CFA"
-    ],
-    "openPr": {
-      "version": "0.14.4",
-      "checkedAt": "2026-12-18T08:16:55.9000484Z"
-    }
+    ]
   },
   "AdaLang.Alire.Portable": {
     "manifestHash": "9AF0A473771E6C6F30C85974415BE98484C1164911A86ED12FF3A234B2CA7645",
@@ -4340,8 +4336,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "version": "2026.12.14",
-      "checkedAt": "2026-12-21T00:37:41.3974737Z"
+      "checkedAt": "2026-12-22T00:31:21.0744686Z",
+      "version": "2026.12.15"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -9171,7 +9167,7 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-20T20:17:18.4646355Z",
+      "checkedAt": "2026-12-22T00:31:23.8949134Z",
       "version": "5.7.2"
     }
   },
