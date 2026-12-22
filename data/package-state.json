@@ -142,7 +142,11 @@
     "lastUpdated": "2026-12-22T04:41:32.7741992Z",
     "version": "1.0.3",
     "state": "VALIDATION_PASSED",
-    "manifestHash": "5FA30AADCB5083C2ADDFD5C04DD8992CA5A311F5FA9ABB22E5E325FF069C79FF"
+    "manifestHash": "5FA30AADCB5083C2ADDFD5C04DD8992CA5A311F5FA9ABB22E5E325FF069C79FF",
+    "openPr": {
+      "version": "1.0.3",
+      "checkedAt": "2026-12-22T08:17:21.1721798Z"
+    }
   },
   "AdGuard.dnsproxy": {
     "version": "0.87.1",
@@ -1176,6 +1180,12 @@
     "description": "",
     "version": "0.4.12",
     "state": "VALIDATION_PASSED"
+  },
+  "BlankSpruce.Gersemi": {
+    "openPr": {
+      "version": "0.30.0",
+      "checkedAt": "2026-12-22T08:17:59.2166765Z"
+    }
   },
   "Bloret.Launcher": {
     "version": "27.2.2",
@@ -2276,7 +2286,11 @@
       "E98B332E8CBDF9D417E2AD4B86B0AB0A59B190FCD9D74158DE14F27F743F9195"
     ],
     "description": "",
-    "state": "VALIDATION_PASSED"
+    "state": "VALIDATION_PASSED",
+    "openPr": {
+      "version": "1.0.1",
+      "checkedAt": "2026-12-22T08:18:50.4885144Z"
+    }
   },
   "Dweymouth.Supersonic": {
     "description": "",
@@ -3433,11 +3447,7 @@
       "AD51A823EF7550F29CD6D7D31167EE4943E1F97D8ACFDCC6864334381AA4FD1E"
     ],
     "description": "",
-    "manifestHash": "C8A07148055435DCFBBC59CB3F4C89AA5718858326CC2BF6B7C8830C41035CF4",
-    "openPr": {
-      "version": "2.8.0",
-      "checkedAt": "2026-12-18T12:18:30.800272Z"
-    }
+    "manifestHash": "C8A07148055435DCFBBC59CB3F4C89AA5718858326CC2BF6B7C8830C41035CF4"
   },
   "Google.Protobuf": {
     "validationCount": 4,
