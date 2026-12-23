@@ -127,8 +127,8 @@
   },
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
-      "checkedAt": "2026-12-11T04:20:45.4318432Z",
-      "version": "0.2.2"
+      "version": "0.2.3",
+      "checkedAt": "2026-12-23T16:17:10.8301081Z"
     }
   },
   "AdGuard.AdGuardHome": {
@@ -6198,11 +6198,7 @@
     "version": "1.8.0",
     "lastUpdated": "2026-11-20T20:06:18.6445748Z",
     "description": "",
-    "manifestHash": "C84670DEF21D47061A565438AFB6C1B4B06F8E9250F322CC9BFA7C124056E66E",
-    "openPr": {
-      "checkedAt": "2026-11-21T00:36:24.7288144Z",
-      "version": "1.8.0"
-    }
+    "manifestHash": "C84670DEF21D47061A565438AFB6C1B4B06F8E9250F322CC9BFA7C124056E66E"
   },
   "nginx.nginx-prometheus-exporter": {
     "lastUpdated": "2026-12-22T08:36:53.0364952Z",
