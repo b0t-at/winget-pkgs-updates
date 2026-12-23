@@ -1821,8 +1821,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "version": "0.35.0",
-      "checkedAt": "2026-12-21T20:14:23.4483866Z"
+      "checkedAt": "2026-12-23T00:31:01.4389634Z",
+      "version": "0.35.0"
     }
   },
   "CrewHaus.CLI": {
@@ -4631,11 +4631,7 @@
     "manifestHash": "1B7D562145110A2AB4483E50909945476B8ED7491B1F57E8408A373E465946E7",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "18.1.1",
-    "openPr": {
-      "checkedAt": "2026-12-17T08:17:34.0025481Z",
-      "version": "18.2.0"
-    }
+    "version": "18.1.1"
   },
   "KellyBrazil.jc": {
     "validationCount": 1,
@@ -5532,8 +5528,8 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "version": "1.7.756201",
-      "checkedAt": "2026-12-21T20:14:27.6984445Z"
+      "checkedAt": "2026-12-23T00:31:05.8456943Z",
+      "version": "1.7.756201"
     }
   },
   "Microsoft.DSC": {
@@ -5642,8 +5638,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "1.11.0",
-      "checkedAt": "2026-12-21T20:14:28.1367143Z"
+      "checkedAt": "2026-12-23T00:31:06.278318Z",
+      "version": "1.11.0"
     }
   },
   "Microsoft.Wassette": {
@@ -9179,7 +9175,7 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-22T00:31:23.8949134Z",
+      "checkedAt": "2026-12-23T00:31:27.3874058Z",
       "version": "5.7.2"
     }
   },
@@ -9837,8 +9833,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "version": "1.6.1",
-      "checkedAt": "2026-12-21T20:14:36.091196Z"
+      "checkedAt": "2026-12-23T00:31:31.9534661Z",
+      "version": "1.6.1"
     }
   },
   "venipa.ytmdesktop": {
