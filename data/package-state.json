@@ -3853,15 +3853,15 @@
     "state": "VALIDATION_PASSED"
   },
   "HiroyukiFuruno.katana-desktop": {
-    "description": "",
-    "manifestHash": "2F539BF739DC65E5BED1EF4B37870798B44C9AB9F699F695E940F38D787DE96F",
-    "version": "0.22.51",
-    "state": "VALIDATION_PASSED",
-    "validationCount": 1,
+    "lastUpdated": "2026-12-23T16:44:32.6890278Z",
     "installerHashes": [
-      "6505EA9A08AFD77919FC341A31204EE3A8D7BD0835C0EA12D1C3D691DDC99D8D"
+      "2C9B8EBAB080E9A295BD5C8599BA46D95B12E7BF2FE2E583C429E028030DD421"
     ],
-    "lastUpdated": "2026-12-21T08:47:57.7801607Z"
+    "state": "VALIDATION_PASSED",
+    "version": "0.22.52",
+    "validationCount": 1,
+    "description": "",
+    "manifestHash": "9205DEC2F69B91879217E7C12F19D04853D1363F7E1E137D27A182E257D7C95C"
   },
   "HishamMedhat.PortPeek": {
     "lastUpdated": "2026-08-19T17:46:50.1862956Z",
@@ -5035,15 +5035,15 @@
     "lastUpdated": "2026-12-17T04:35:48.4775589Z"
   },
   "Longbridge.LongbridgeTerminal": {
-    "description": "",
-    "validationCount": 1,
+    "lastUpdated": "2026-12-23T16:44:32.6724354Z",
     "installerHashes": [
-      "287E141979053BF2834F465D4704A917EEB79C226F5C551620105A41C16DD762"
+      "E55037DAFB3F52D08B55FAA5F3CABD4D12E0FBBAA500FC5B66107625D8DEABB5"
     ],
-    "lastUpdated": "2026-12-22T04:41:32.7459478Z",
-    "version": "0.35.0",
     "state": "VALIDATION_PASSED",
-    "manifestHash": "C211616FF48D985E9150C26E2D11E045143131F82DF6A633C3C130A883706158"
+    "version": "0.35.1",
+    "validationCount": 1,
+    "description": "",
+    "manifestHash": "EDC70DB0BB6D5BBE772013BDB38A3B5C3DEBF61AE79D87E478C50C0F2211D9E0"
   },
   "LookupFoundation.RevitLookup.2021": {
     "manifestHash": "128610B2BC6F960BB40A16C24D3F7CF0F8C87E1B9B978E39601108907C2FEBC3",
@@ -6926,15 +6926,15 @@
     }
   },
   "Oxolan.Oxolan": {
-    "lastUpdated": "2026-12-21T20:40:41.7987868Z",
-    "description": "",
-    "validationCount": 1,
-    "state": "VALIDATION_PASSED",
-    "version": "1.6.0",
-    "manifestHash": "6CA508FA695BDF811AD2296B832C47406C892A9AC034B89EFF4823CD254A8BC9",
+    "lastUpdated": "2026-12-23T16:44:32.6232086Z",
     "installerHashes": [
-      "F305719995D5CB0197F3F6BD909FC1826A9D77E6E0130C7EC93B16A99DC62196"
-    ]
+      "127CB9EEF412BA22ACCF1CAE6D16D75F286A028BAEAB7BB04A343AD532DEE160"
+    ],
+    "state": "VALIDATION_PASSED",
+    "version": "1.6.3",
+    "validationCount": 1,
+    "description": "",
+    "manifestHash": "F3B4915FE00F9B572034DE4DFB9D895B752962896D233B340CA02CEF5F728200"
   },
   "P-StSoftware.WinSSHTerm": {
     "version": "2.42.2",
