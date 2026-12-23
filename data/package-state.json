@@ -2069,15 +2069,15 @@
     "validationCount": 1
   },
   "DeskRipple.DeskRipple": {
+    "validationCount": 1,
     "state": "VALIDATION_PASSED",
-    "manifestHash": "CE1159A75F9B8EDC650EE62988FE289EC5443B5C964BAD24F89CBD1A5F134618",
-    "validationCount": 6,
+    "lastUpdated": "2026-12-23T00:48:44.0087583Z",
     "description": "",
+    "manifestHash": "DAB0E7AEEF9297D8381807F7C68158EC0C9D0FAEDE41F31B6C278162F3679865",
     "installerHashes": [
-      "0389019A9BF3E73D4621CC22FEC33DFB8448BF5E361CCCADDE86DF417AF70068"
+      "B32BC3866DB6197EDD215A5042F9F355F52F172D1BAF18B84A9ACAF5FB101B20"
     ],
-    "version": "1.1.3",
-    "lastUpdated": "2026-11-27T08:52:14.4483873Z"
+    "version": "1.1.4"
   },
   "DeutLab.HandyVoice": {
     "installerHashes": [
@@ -3152,15 +3152,15 @@
     ]
   },
   "garyttierney.me3": {
-    "installerHashes": [
-      "A9326AEF000F97A020062F376FF5863C3E0E212717603F40BF13BE3B54484C1F"
-    ],
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "91F240273181A805B9883149FF79E72D888276BE61988B034CAE7E54C32CE764",
-    "description": "",
     "validationCount": 1,
-    "version": "0.13.0",
-    "lastUpdated": "2026-08-21T17:17:40.0086759Z"
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-23T00:48:44.1126291Z",
+    "description": "",
+    "manifestHash": "A5C9AD9D6A19AC24A8D07177980CAD9682256985C0D5E78833AB871F49ADC3FD",
+    "installerHashes": [
+      "F7023CCC0108F0C5C8728FB4F2EA00B57D77C8205996184A37DB6B952E23BA64"
+    ],
+    "version": "0.14.0"
   },
   "Gather.Gather": {
     "manifestHash": "853471745550F93737C529ADB9AB90E98FF0E2BEBACCF38B356955814BC2D8AB",
@@ -7651,9 +7651,9 @@
   },
   "Reloaded-Project.Reloaded-II": {
     "version": "1.32.0",
-    "validationCount": 1,
+    "validationCount": 2,
     "manifestHash": "470C026CB5F6FE2D86A9F48BE65F0DD8B0E0D9B998B23C3D16E0B2880A4399D0",
-    "lastUpdated": "2026-12-21T00:54:38.4887537Z",
+    "lastUpdated": "2026-12-23T00:48:43.9712491Z",
     "description": "",
     "installerHashes": [
       "FB5EDE9F15686BA4A001082A75A77EDB5F9F181EDE6C31A80FF578257C5B7D4E"
@@ -9838,15 +9838,15 @@
     }
   },
   "venipa.ytmdesktop": {
-    "version": "1.11.0",
     "validationCount": 1,
-    "manifestHash": "2A0894DB80B2FD2B87179F927F2ED77808EB37958CC1FC99C0F288A334C6986C",
-    "lastUpdated": "2026-12-21T00:54:38.6539312Z",
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-23T00:48:44.0824874Z",
     "description": "",
+    "manifestHash": "5CAD377925B6381422378B34B5025492DFAC77EDAEF850F667C3EAFB5EEF35E1",
     "installerHashes": [
-      "3D13CEB59703B36AECEB60CBDB7E2B5DD1BB6E8E9CE3C147488BEC7C4099DB02"
+      "8AEAC95B10909851C833F721E76ED6AF5FD3B326E7AC6BD5146D3BA94BF75570"
     ],
-    "state": "VALIDATION_PASSED"
+    "version": "1.12.1"
   },
   "Victor141516.Voolime": {
     "installerHashes": [
