@@ -508,11 +508,7 @@
     "validationCount": 1,
     "installerHashes": [
       "F85E4313A6C34F5F58D31E4C4701943378EB69A323EB670261787014DA957D63"
-    ],
-    "openPr": {
-      "version": "0.15.3",
-      "checkedAt": "2026-12-12T12:21:13.804766Z"
-    }
+    ]
   },
   "AppiumDevelopers.AppiumInspector": {
     "state": "VALIDATION_PASSED",
@@ -6753,11 +6749,7 @@
     "version": "0.20.0",
     "lastUpdated": "2026-11-20T20:06:19.1674003Z",
     "description": "",
-    "manifestHash": "93A50749FB12F2879225FA82BA132636BCE17D1380C519544CBAAA519D730F4F",
-    "openPr": {
-      "checkedAt": "2026-11-21T00:36:25.8358648Z",
-      "version": "0.20.0"
-    }
+    "manifestHash": "93A50749FB12F2879225FA82BA132636BCE17D1380C519544CBAAA519D730F4F"
   },
   "OpenScreen.OpenScreen": {
     "description": "",
