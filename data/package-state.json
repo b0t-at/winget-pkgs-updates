@@ -145,7 +145,7 @@
     "manifestHash": "5FA30AADCB5083C2ADDFD5C04DD8992CA5A311F5FA9ABB22E5E325FF069C79FF",
     "openPr": {
       "version": "1.0.3",
-      "checkedAt": "2026-12-22T08:17:21.1721798Z"
+      "checkedAt": "2026-12-23T08:17:52.8682393Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1182,7 +1182,7 @@
   "BlankSpruce.Gersemi": {
     "openPr": {
       "version": "0.30.0",
-      "checkedAt": "2026-12-22T08:17:59.2166765Z"
+      "checkedAt": "2026-12-23T08:18:17.6936718Z"
     }
   },
   "Bloret.Launcher": {
@@ -4627,7 +4627,11 @@
     "manifestHash": "1B7D562145110A2AB4483E50909945476B8ED7491B1F57E8408A373E465946E7",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "18.1.1"
+    "version": "18.1.1",
+    "openPr": {
+      "version": "18.2.1",
+      "checkedAt": "2026-12-23T08:18:00.7121673Z"
+    }
   },
   "KellyBrazil.jc": {
     "validationCount": 1,
