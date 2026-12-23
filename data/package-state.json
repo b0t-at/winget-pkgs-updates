@@ -2105,15 +2105,15 @@
     "version": "2027.1.0"
   },
   "Digimezzo.Dopamine.3": {
-    "version": "3.0.13",
-    "validationCount": 1,
-    "manifestHash": "5F94D0B581667206D6AD688645F2CEC919E0E1285DE2AD2F4886ED3850A8ACDF",
-    "lastUpdated": "2026-12-21T00:54:38.6028839Z",
-    "description": "",
+    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "2EEBD143CF284CECD90B41031BF35E09BBAECB434C4D0699DA04974570F1E764"
+      "D9E2933062D51B28BB2DA9DE48DE139B281B0E36C75F421F039D5B425C33D8FF"
     ],
-    "state": "VALIDATION_PASSED"
+    "version": "3.0.14",
+    "manifestHash": "6A2EA1FCEDE354EF848C53EB955F407DEFF18159EB2F52ABB6990BF36305E783",
+    "lastUpdated": "2026-12-23T12:39:26.5289814Z",
+    "description": "",
+    "validationCount": 1
   },
   "Dimmy.Dimmy": {
     "description": "",
@@ -3908,15 +3908,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "validationCount": 1,
-    "description": "",
+    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "6137FC61A7CD086AC9103557B7C8108FE242FCA5C8237917C04B94DB6CA3893D"
+      "D94DC2CBF514B68C8508D8C447729995C255B87F868EDD21BF6C7E5129B8469B"
     ],
-    "manifestHash": "3ED4D8185694DD930A9C4A103BA1441494A313AA02804665741B568E9CD799EC",
-    "lastUpdated": "2026-12-23T08:50:40.5073924Z",
-    "version": "3.254.1",
-    "state": "VALIDATION_PASSED"
+    "version": "3.255.0",
+    "manifestHash": "FCA669B2A0D9E34427605F854AAB5E2984DDE9281163B12A231A4842DF8D2549",
+    "lastUpdated": "2026-12-23T12:39:26.5078186Z",
+    "description": "",
+    "validationCount": 1
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -7645,9 +7645,9 @@
   },
   "Reloaded-Project.Reloaded-II": {
     "version": "1.32.0",
-    "validationCount": 2,
+    "validationCount": 3,
     "manifestHash": "470C026CB5F6FE2D86A9F48BE65F0DD8B0E0D9B998B23C3D16E0B2880A4399D0",
-    "lastUpdated": "2026-12-23T00:48:43.9712491Z",
+    "lastUpdated": "2026-12-23T12:39:26.4651937Z",
     "description": "",
     "installerHashes": [
       "FB5EDE9F15686BA4A001082A75A77EDB5F9F181EDE6C31A80FF578257C5B7D4E"
