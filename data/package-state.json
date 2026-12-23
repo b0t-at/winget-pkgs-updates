@@ -6741,15 +6741,13 @@
     "lastUpdated": "2026-08-20T09:17:27.6311244Z"
   },
   "openpubkey.opkssh": {
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "96C1EF2BB17AA5254A3A2C2F4A2418682EBBEAEF54C346B8DEAA6DEEC5DD189E"
-    ],
-    "validationCount": 1,
-    "version": "0.20.0",
-    "lastUpdated": "2026-11-20T20:06:19.1674003Z",
     "description": "",
-    "manifestHash": "93A50749FB12F2879225FA82BA132636BCE17D1380C519544CBAAA519D730F4F"
+    "installerHashes": "6CA07E921382E37F26757C656D1CE3E733601BEC03DA671A73EDA5F9F8CFC26D",
+    "lastUpdated": "2026-12-23T04:29:26.4312021Z",
+    "manifestHash": "C6FE484310AD7937490FDE143A2C11B27808A6A63A444947D16B281CE9D73E9D",
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1,
+    "version": "0.21.0"
   },
   "OpenScreen.OpenScreen": {
     "description": "",
@@ -8012,14 +8010,14 @@
   },
   "Saturneric.GpgFrontend": {
     "validationCount": 1,
-    "manifestHash": "64CF9589265EBC8EE724DA83490CD920D683DAE2F95800FE45D7DF800D7E7162",
-    "state": "VALIDATION_PASSED",
-    "description": "",
-    "lastUpdated": "2026-12-06T04:35:49.1519283Z",
+    "manifestHash": "D02F16CC2AF5501A375B6233F55985945B955DD4FBA9BA107FD8E5E68CD0F749",
     "installerHashes": [
-      "127B859981DBB76A4F3C86D984457DDBC726AD9AA5B9C6DEF02C8FB89D09C6FD"
+      "216E44569B7C2EDABF0768F1AE42E5A0667709F079D6D0F10C9E66B8AD00E400"
     ],
-    "version": "2.2.6"
+    "description": "",
+    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-23T04:29:26.3759144Z",
+    "version": "2.3.0"
   },
   "SauceLabs.forwarder": {
     "description": "",
