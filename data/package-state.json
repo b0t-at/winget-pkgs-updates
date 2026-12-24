@@ -128,7 +128,7 @@
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
       "version": "0.2.3",
-      "checkedAt": "2026-12-23T16:17:10.8301081Z"
+      "checkedAt": "2026-12-24T20:14:15.1818681Z"
     }
   },
   "AdGuard.AdGuardHome": {
@@ -704,11 +704,7 @@
     "lastUpdated": "2026-11-20T13:02:07.1619386Z",
     "installerHashes": [
       "90139843007D028966DC761177BBE689FB29459D50E8E4EC903F99BB2CC02FC1"
-    ],
-    "openPr": {
-      "checkedAt": "2026-12-16T00:35:18.8925069Z",
-      "version": "1.5.1"
-    }
+    ]
   },
   "AtaraxyLabs.sem": {
     "manifestHash": "354443146CCBD8A762B32AB5EEB738F3F96E401DD9AE8613949602AEE627E006",
@@ -2922,8 +2918,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.41",
-      "checkedAt": "2026-12-23T20:14:06.2120536Z"
+      "version": "0.5.42",
+      "checkedAt": "2026-12-24T20:13:37.7368647Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
