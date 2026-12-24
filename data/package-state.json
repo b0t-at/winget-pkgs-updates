@@ -1159,15 +1159,15 @@
   },
   "BlackwellSystems.agent-lsp": {
     "validationCount": 1,
+    "manifestHash": "69EFC897DF6977FCD63F38668A2F4C0AA40A1F1E4BA5E9C773F5D1CFE2DCD5A7",
+    "description": "",
+    "lastUpdated": "2026-12-24T16:49:33.2741259Z",
     "installerHashes": [
-      "400CF888D8AE0D5AF82B57860C9A21FBF52B6922B6653147450BB3FF1D7BABE9",
-      "455379DCFF7C9CD3B8B9BC8833D074A39D06AE1B599FC8AFBE3D1EF340A3C536"
+      "19C8F45F5DC32C8A1CB035453F93D6BF15A55C32501A96673430D85077A9F584",
+      "9F5E8FB5A767EB48998C5F97D941176DDBD835702CC9B15016FADC0A5DE325B3"
     ],
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "2625D9DA435185198BDC1A133864FF8C3FE505F53FF9F60C6E9DF3CDC3EDA8A6",
-    "version": "0.30.0",
-    "lastUpdated": "2026-12-20T12:33:19.2475482Z",
-    "description": ""
+    "version": "0.30.1",
+    "state": "VALIDATION_PASSED"
   },
   "BlackwellSystems.shelfctl": {
     "manifestHash": "E6A5C090C621B9CC81504F055C837993516333A4A4A711B48325CF67BB128651",
@@ -2122,14 +2122,14 @@
     "validationCount": 1
   },
   "Dimmy.Dimmy": {
-    "description": "",
     "validationCount": 1,
-    "version": "0.7.15",
+    "manifestHash": "B4A1D5289ACD95CD89E2EC47F16F5050617D98BDE0010E98FBA9110D458C7003",
+    "description": "",
+    "lastUpdated": "2026-12-24T16:49:33.2042703Z",
     "installerHashes": [
-      "9DCF25611A989FF46E0289EB034D210E3F1E337DE547B50E2B2CA464F458DAE7"
+      "200FA528D7BFEB9B49BAB555AA8A2AC95F884CC66AD1D26F3286F840E9D0BE89"
     ],
-    "manifestHash": "0B616E6F3E23067FD8F44AAADB02D206EB04D61958F0E1837A5FCECFF92D9DE6",
-    "lastUpdated": "2026-12-03T04:41:41.5136582Z",
+    "version": "0.7.16",
     "state": "VALIDATION_PASSED"
   },
   "DimonSmart.NugetMcpServer": {
@@ -5060,14 +5060,14 @@
     "state": "VALIDATION_PASSED"
   },
   "loreste.mako": {
-    "version": "0.7.6",
-    "description": "",
-    "lastUpdated": "2026-12-19T20:06:21.3705704Z",
-    "installerHashes": [
-      "14D35E1173A6D9CF6D9568ECC10536A594162DD524F2F383EC7859F32A749ED5"
-    ],
     "validationCount": 1,
-    "manifestHash": "D163C47CA30F5DEEFD13FE5CA3482D61D6D8CBC7015988E13FD73112997D87C1",
+    "manifestHash": "A916355431443E34C8BF304020882CA8CA4E828F5AF6CEA8789D376FE5C4E037",
+    "description": "",
+    "lastUpdated": "2026-12-24T16:49:33.1497269Z",
+    "installerHashes": [
+      "A589C4B6718C572C5B272E34FA914C65D9D6AFDB29259F96B75D553AC2757683"
+    ],
+    "version": "0.8.0",
     "state": "VALIDATION_PASSED"
   },
   "LowLevelDesign.ProcessGovernor": {
@@ -7789,15 +7789,15 @@
     "lastUpdated": "2026-11-07T01:46:37.567965Z"
   },
   "Rnwood.Smtp4dev.Desktop": {
-    "description": "",
-    "version": "3.17.0",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED",
+    "manifestHash": "DC75109CA21DB318521B5BE9A22C3E01569306EC702DD2218CB295D813E80C3B",
+    "description": "",
+    "lastUpdated": "2026-12-24T16:49:33.2472777Z",
     "installerHashes": [
-      "8D85825432A587363D1C53E9C715355AFC976F89D29DBF6C7B840C868A28E11F"
+      "CC7DF1DA85982311E6CDB8BABCF9BC5592A496ED2B86F49982B29B07573A6C5D"
     ],
-    "manifestHash": "3DC02D5B52C0BAFB48FE16EE1E02322499576D5804DE7B254B181CDB7C5F8D32",
-    "lastUpdated": "2026-12-23T20:45:53.8363224Z"
+    "version": "3.20.0",
+    "state": "VALIDATION_PASSED"
   },
   "RocketResearchInc.Compair": {
     "version": "0.6.4",
