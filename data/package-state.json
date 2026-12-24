@@ -2566,15 +2566,15 @@
     "lastUpdated": "2026-11-20T20:06:20.9139544Z"
   },
   "errata-ai.Vale": {
-    "version": "3.32.0",
-    "installerHashes": [
-      "7D2015AC2E57B0B603B9D2FF36F4B8C6DBCA082196902885CB4B926A29A93CB7"
-    ],
-    "lastUpdated": "2026-12-16T20:31:48.733517Z",
+    "version": "3.33.1",
+    "lastUpdated": "2026-12-24T00:53:44.9779194Z",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "3C34120EA71706B83D10E5F6D4098A8312F60F2E95C302D4D2C76B0DAC48D21E",
     "description": "",
-    "manifestHash": "38DDE115B7254E6F985BD40E28DBA77D1F7D4A16270C1C0C78142ECDA080A2BD",
     "validationCount": 1,
-    "state": "VALIDATION_PASSED"
+    "installerHashes": [
+      "BA70A64E565E384A9DD7A6C9089A0FB1DD0081C5BF312B1DCF9DFAACD63B5C50"
+    ]
   },
   "Essenciary.Githical": {
     "version": "0.1.5",
@@ -2854,15 +2854,15 @@
     "manifestHash": "AA80321E44B8F1F4B1711D280C81AD80ACE0E9B9D7A663C8E84364F26F25E808"
   },
   "Firstversionist.Polypane": {
-    "lastUpdated": "2026-12-20T04:40:43.1629857Z",
+    "version": "32.1.1",
+    "lastUpdated": "2026-12-24T00:53:45.038257Z",
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "29D2DB0936D1320FBEE133767848F268FC34D5CC6B5DE676FAAEAEB4613E0229",
+    "description": "",
     "validationCount": 1,
     "installerHashes": [
-      "0F74E0759ADC66430374D660384061A0B891AFA6CFADC8236406FE1EAF6B4A1E"
-    ],
-    "description": "",
-    "state": "VALIDATION_PASSED",
-    "version": "32.1.0",
-    "manifestHash": "A96A181BA75020AD5A4EE8F4426FE0E7EEC8A8EBBC0405D19A3E74B16BEB6ED9"
+      "8230D13AE3FFA415CBD0472BB00A787A75CFA33A34FE751C6333E63E7B749D1C"
+    ]
   },
   "Fission.Fission.CLI": {
     "validationCount": 1,
@@ -9824,15 +9824,15 @@
     }
   },
   "venipa.ytmdesktop": {
-    "validationCount": 1,
+    "version": "1.12.2",
+    "lastUpdated": "2026-12-24T00:53:45.0589751Z",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-23T00:48:44.0824874Z",
+    "manifestHash": "13AC768F3CD3F114520640C5311E838FFC0365C725314D0F164B1605CAD9238D",
     "description": "",
-    "manifestHash": "5CAD377925B6381422378B34B5025492DFAC77EDAEF850F667C3EAFB5EEF35E1",
+    "validationCount": 1,
     "installerHashes": [
-      "8AEAC95B10909851C833F721E76ED6AF5FD3B326E7AC6BD5146D3BA94BF75570"
-    ],
-    "version": "1.12.1"
+      "2D171E50881192319E05B784C4A260D614843488EF9A4CCD230310FAB5E2F0E9"
+    ]
   },
   "Victor141516.Voolime": {
     "installerHashes": [
