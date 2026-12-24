@@ -9306,14 +9306,14 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
+    "manifestHash": "00DB452B13A3F229797657BC41153DE4BAE3F6AA5C9DEC5F03D17B00A62D187D",
     "description": "",
-    "version": "3.45.13",
-    "lastUpdated": "2026-12-22T20:36:52.2001628Z",
-    "validationCount": 2,
-    "manifestHash": "53D10CB133A029AC95D456CB6CCB94A4D9C595D6E7A480D95102D13A92A445C9",
+    "validationCount": 1,
     "installerHashes": [
-      "18E2B981373000E3B9031905B7095857CE8F31526A173064ACC3DBBDE665D646"
+      "B0BA06A42092CDCDD255655CDAA1CB03E29488F87D509D4AC22D099412EDA475"
     ],
+    "lastUpdated": "2026-12-24T20:28:42.6336491Z",
+    "version": "3.45.15",
     "state": "VALIDATION_PASSED"
   },
   "timminator.VideOCR.CPU": {
