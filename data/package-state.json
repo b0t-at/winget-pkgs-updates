@@ -197,11 +197,7 @@
     ],
     "manifestHash": "5ADC4DCEA6068F2C4EED2BEC60B1A8C32C1AC188E632521E980F9705A58FCF58",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1,
-    "openPr": {
-      "version": "3.1.1",
-      "checkedAt": "2026-12-09T00:35:15.4025213Z"
-    }
+    "validationCount": 1
   },
   "agentteamland.atl": {
     "manifestHash": "217D464B3AF5A976B3692E72C12E09689A5A54B67DD5964B66C9032DF1B6D2C9",
@@ -3817,7 +3813,11 @@
     "validationCount": 1,
     "version": "0.18.1",
     "lastUpdated": "2026-12-24T04:31:10.7413657Z",
-    "manifestHash": "DC0D52375B60D36E548C8C112C8250BB6F9D433CE3EE078CE86083B585115FE2"
+    "manifestHash": "DC0D52375B60D36E548C8C112C8250BB6F9D433CE3EE078CE86083B585115FE2",
+    "openPr": {
+      "checkedAt": "2026-12-24T08:17:27.6641851Z",
+      "version": "0.18.1"
+    }
   },
   "Hiddify.Next": {
     "manifestHash": "A4BC06E17DC45BF87A765AC86996BCC39E8146B2882AAB2144B33BCF3DE26CA4",
@@ -3983,8 +3983,8 @@
   },
   "houmain.keymapper": {
     "openPr": {
-      "version": "5.8.2",
-      "checkedAt": "2026-12-09T08:22:32.0298989Z"
+      "checkedAt": "2026-12-24T08:17:27.9986507Z",
+      "version": "5.8.3"
     }
   },
   "hrkfdn.ncspot": {
