@@ -1817,8 +1817,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "checkedAt": "2026-12-23T00:31:01.4389634Z",
-      "version": "0.35.0"
+      "version": "0.35.0",
+      "checkedAt": "2026-12-24T00:31:20.5531464Z"
     }
   },
   "CrewHaus.CLI": {
@@ -3807,11 +3807,7 @@
     "validationCount": 1,
     "manifestHash": "7C5306AC2E240519073AF2C308BF5D5C396C0CF4815CE01D478A94B69FAAF728",
     "lastUpdated": "2026-10-23T13:49:06.4312107Z",
-    "description": "",
-    "openPr": {
-      "version": "0.18.0",
-      "checkedAt": "2026-11-15T23:34:42.2607769Z"
-    }
+    "description": ""
   },
   "Hiddify.Next": {
     "manifestHash": "A4BC06E17DC45BF87A765AC86996BCC39E8146B2882AAB2144B33BCF3DE26CA4",
@@ -5528,8 +5524,8 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "checkedAt": "2026-12-23T00:31:05.8456943Z",
-      "version": "1.7.756201"
+      "version": "1.7.756201",
+      "checkedAt": "2026-12-24T00:31:27.3716893Z"
     }
   },
   "Microsoft.DSC": {
@@ -5638,8 +5634,8 @@
     ],
     "description": "",
     "openPr": {
-      "checkedAt": "2026-12-23T00:31:06.278318Z",
-      "version": "1.11.0"
+      "version": "1.11.0",
+      "checkedAt": "2026-12-24T00:31:27.8731043Z"
     }
   },
   "Microsoft.Wassette": {
@@ -9165,8 +9161,8 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "checkedAt": "2026-12-23T00:31:27.3874058Z",
-      "version": "5.7.2"
+      "version": "5.7.2",
+      "checkedAt": "2026-12-24T00:31:32.9563845Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
@@ -9823,8 +9819,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "checkedAt": "2026-12-23T00:31:31.9534661Z",
-      "version": "1.6.1"
+      "version": "1.6.1",
+      "checkedAt": "2026-12-24T00:31:39.1112615Z"
     }
   },
   "venipa.ytmdesktop": {
