@@ -1,14 +1,14 @@
 {
   "repository": "microsoft/winget-pkgs",
-  "pullRequestNumber": 485483,
+  "pullRequestNumber": 515279,
   "classification": "TransientInternalError",
   "state": "RetryScheduled",
-  "recordedAt": "2026-11-23T06:59:26.1482543+00:00",
-  "retryAfter": "2026-11-23T07:59:26.1468721+00:00",
+  "recordedAt": "2026-12-24T06:50:07.283899+00:00",
+  "retryAfter": "2026-12-24T07:50:07.2837943+00:00",
   "learnedOverrideSignal": null,
   "reason": "Infrastructure failure does not justify manifest mutation.",
-  "packageIdentifier": "Hanthor.BluefinCLI",
-  "packageVersion": "0.15.1",
+  "packageIdentifier": "Digimezzo.Dopamine.3",
+  "packageVersion": "3.0.14",
   "evidence": [],
   "installerTraits": null
 }
