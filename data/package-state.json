@@ -2293,7 +2293,7 @@
     "state": "VALIDATION_PASSED",
     "openPr": {
       "version": "1.0.1",
-      "checkedAt": "2026-12-22T08:18:50.4885144Z"
+      "checkedAt": "2026-12-24T16:16:39.6953267Z"
     }
   },
   "Dweymouth.Supersonic": {
@@ -2734,11 +2734,7 @@
     "validationCount": 1,
     "installerHashes": [
       "D07828E7B51C539D36944A0719C67F3E417C7F1CB10928D62099BAD0622934CE"
-    ],
-    "openPr": {
-      "version": "8.3.0",
-      "checkedAt": "2026-12-08T20:15:12.1862118Z"
-    }
+    ]
   },
   "Fabio286.antares": {
     "installerHashes": [
