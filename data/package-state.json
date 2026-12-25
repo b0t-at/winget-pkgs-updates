@@ -2775,15 +2775,15 @@
     }
   },
   "Fangyuan025.Chaty": {
-    "manifestHash": "F7522F6848E8C1C7192F9CDA6CF7914A92DC47208960F2936EA252628A57C3E8",
-    "lastUpdated": "2026-12-15T01:05:17.1145249Z",
-    "validationCount": 2,
-    "version": "2.4.7",
+    "manifestHash": "3D57EC0D86C4C18B565EC05AB838ED73A59D4D40E664EC9B06D7144094F7438C",
+    "version": "2.4.8",
+    "validationCount": 1,
     "installerHashes": [
-      "9A1F2B2F7CFE2A5D946EE2BE5EB08B37B7A82B826579F32DCE7BCD55686B539F"
+      "80A1EB430E1BB0E780D0692CD4D66AFDFBC4A15E6E2B421E127F7C5A79918430"
     ],
+    "state": "VALIDATION_PASSED",
     "description": "",
-    "state": "VALIDATION_PASSED"
+    "lastUpdated": "2026-12-25T20:37:22.7527178Z"
   },
   "Feho.LogNav": {
     "installerHashes": [
@@ -5153,15 +5153,15 @@
     "lastUpdated": "2026-11-20T20:06:20.2575468Z"
   },
   "LutzRoeder.Netron": {
-    "lastUpdated": "2026-12-20T01:04:04.9147135Z",
+    "manifestHash": "D37915855156CA533307399DCCF8A65FEFEFD0D560834F96C3B8A9C68A626B49",
+    "version": "9.4.2",
     "validationCount": 1,
-    "description": "",
-    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "F9988FB3F4FA0D8A2710207784E33B541B8EEA5B47B270723EF77584522D6973"
+      "E692275BCFA10471A1A8FE29E18B0BA66E7FC640FB12146781A5BC9F80715645"
     ],
-    "manifestHash": "839E45D0AE20A42EF425EAD14BFDB5CE6C6F11B6A6BD9C0C04845F18774B00F2",
-    "version": "9.4.1"
+    "state": "VALIDATION_PASSED",
+    "description": "",
+    "lastUpdated": "2026-12-25T20:37:22.8114285Z"
   },
   "Luxview.AgainstMe": {
     "installerHashes": [
