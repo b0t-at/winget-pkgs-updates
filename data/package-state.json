@@ -145,7 +145,7 @@
     "manifestHash": "5FA30AADCB5083C2ADDFD5C04DD8992CA5A311F5FA9ABB22E5E325FF069C79FF",
     "openPr": {
       "version": "1.0.3",
-      "checkedAt": "2026-12-24T12:18:55.9331907Z"
+      "checkedAt": "2026-12-25T16:14:38.8442301Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -1174,7 +1174,7 @@
   "BlankSpruce.Gersemi": {
     "openPr": {
       "version": "0.30.0",
-      "checkedAt": "2026-12-24T12:20:06.4727352Z"
+      "checkedAt": "2026-12-25T16:15:44.0931571Z"
     }
   },
   "Bloret.Launcher": {
@@ -1364,11 +1364,7 @@
     "installerHashes": [
       "ADB1D1EDA024EF6BC2FF5E580EB8EA560B386DE7ACD6067862DFF358816CF945",
       "4A240D6BF8C6844309AD2593BCC515E7DBDB5F9AF0A36647D2C23C17175BFE7F"
-    ],
-    "openPr": {
-      "version": "1.2.9",
-      "checkedAt": "2026-12-24T12:20:06.9026754Z"
-    }
+    ]
   },
   "CargoLambda.CargoLambda": {
     "manifestHash": "B8DD0B022742F2371ED57474DE9FEE6CB654CD7DD96A113241259E85D6F5ABF3",
@@ -3456,7 +3452,7 @@
     ],
     "openPr": {
       "version": "37.1",
-      "checkedAt": "2026-12-24T12:19:03.0481245Z"
+      "checkedAt": "2026-12-25T16:14:43.3418672Z"
     }
   },
   "goplus.xgo": {
@@ -4622,7 +4618,7 @@
     "version": "18.1.1",
     "openPr": {
       "version": "18.2.1",
-      "checkedAt": "2026-12-24T12:19:03.5437382Z"
+      "checkedAt": "2026-12-25T16:14:43.7278105Z"
     }
   },
   "KellyBrazil.jc": {
@@ -8864,7 +8860,7 @@
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
       "version": "1.30.0",
-      "checkedAt": "2026-12-24T12:19:06.119933Z"
+      "checkedAt": "2026-12-25T16:14:45.589405Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
