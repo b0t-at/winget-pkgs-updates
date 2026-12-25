@@ -4346,8 +4346,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "version": "2026.12.16",
-      "checkedAt": "2026-12-23T20:14:07.990348Z"
+      "version": "2026.12.17",
+      "checkedAt": "2026-12-25T00:31:04.20612Z"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -6475,10 +6475,6 @@
     "installerHashes": "6DE987AD5E448E57C198CED2E08BDBAE612C622689590C9211CDAE5CE350E3BB",
     "lastUpdated": "2026-12-18T19:01:55.3381242Z",
     "manifestHash": "4BA564B5178F556F9C006AC70D9959B5FA73A0B3061C959613312395A61BA5FA",
-    "openPr": {
-      "checkedAt": "2026-12-18T19:07:22.491108Z",
-      "version": "0.40.24"
-    },
     "state": "VALIDATION_FAILED",
     "validationCount": 1,
     "version": "0.40.24"
@@ -9822,7 +9818,7 @@
     "version": "1.4.2",
     "openPr": {
       "version": "1.6.1",
-      "checkedAt": "2026-12-24T00:31:39.1112615Z"
+      "checkedAt": "2026-12-25T00:31:58.8702401Z"
     }
   },
   "venipa.ytmdesktop": {
