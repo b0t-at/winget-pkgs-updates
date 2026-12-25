@@ -2278,8 +2278,8 @@
     "description": "",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "version": "1.0.1",
-      "checkedAt": "2026-12-24T16:16:39.6953267Z"
+      "checkedAt": "2026-12-25T20:13:58.2830588Z",
+      "version": "1.0.1"
     }
   },
   "Dweymouth.Supersonic": {
