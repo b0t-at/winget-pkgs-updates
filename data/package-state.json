@@ -8403,15 +8403,15 @@
     "manifestHash": "E287E5EFDF457EB47DC8F18007B1E361CAE20763BDA63DD266E50CCF3C4BAC3A"
   },
   "skyhook-io.Radar": {
-    "lastUpdated": "2026-12-20T01:04:04.9737689Z",
-    "validationCount": 1,
-    "description": "",
-    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "76D847991594FD65A762AD9163CF317A5462F2811F422117DB5557364AEBB242"
+      "788410EE79D5B8FDD63F75CE80A094D1D89CFE5388BD0EBFD661AD02D1D15218"
     ],
-    "manifestHash": "063945CC7BF8FEE5D4D9483206648D616A4B92665DD457A559BD84D4E11CB4BA",
-    "version": "1.24.1"
+    "lastUpdated": "2026-12-25T16:31:16.9640916Z",
+    "state": "VALIDATION_PASSED",
+    "description": "",
+    "manifestHash": "A94BC8E118376F6027E5D80719F8A5E78AC05F0B499B694119F006D13534B4DE",
+    "validationCount": 1,
+    "version": "1.25.0"
   },
   "Skylot.jadx": {
     "version": "1.5.7",
@@ -9812,15 +9812,15 @@
     }
   },
   "venipa.ytmdesktop": {
-    "version": "1.12.2",
-    "lastUpdated": "2026-12-24T00:53:45.0589751Z",
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "13AC768F3CD3F114520640C5311E838FFC0365C725314D0F164B1605CAD9238D",
-    "description": "",
-    "validationCount": 1,
     "installerHashes": [
-      "2D171E50881192319E05B784C4A260D614843488EF9A4CCD230310FAB5E2F0E9"
-    ]
+      "ECD2DCDEFD35FAA1DC0737CDEB948BE6536F5D403F5C3A565BBD0F20FC92D43B"
+    ],
+    "lastUpdated": "2026-12-25T16:31:16.91686Z",
+    "state": "VALIDATION_PASSED",
+    "description": "",
+    "manifestHash": "981B292370787F4DEEFAC325C93DA613AA4F1F6BFA880136B5FA883FC3ECD7E8",
+    "validationCount": 1,
+    "version": "1.12.3"
   },
   "Victor141516.Voolime": {
     "installerHashes": [
