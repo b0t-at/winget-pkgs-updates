@@ -495,12 +495,6 @@
     "lastUpdated": "2026-11-20T20:06:18.7839685Z",
     "description": ""
   },
-  "AntiMicroX.antimicroxPortable": {
-    "openPr": {
-      "version": "3.6.2",
-      "checkedAt": "2026-12-24T04:16:40.0832709Z"
-    }
-  },
   "AppFlowy.AppFlowy": {
     "manifestHash": "7B93B651ACBC3617747DE64915A0920685779FAB60E1CF98C2911B613F389B3D",
     "description": "",
@@ -2028,7 +2022,7 @@
     "state": "VALIDATION_FAILED",
     "openPr": {
       "version": "3.61.1",
-      "checkedAt": "2026-12-24T04:17:32.1487035Z"
+      "checkedAt": "2026-12-25T08:17:57.6011986Z"
     }
   },
   "DDEVFoundation.DDEV": {
