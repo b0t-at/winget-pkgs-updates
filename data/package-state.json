@@ -1816,7 +1816,7 @@
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
       "version": "0.35.0",
-      "checkedAt": "2026-12-24T00:31:20.5531464Z"
+      "checkedAt": "2026-12-25T04:16:19.7870056Z"
     }
   },
   "CrewHaus.CLI": {
@@ -5527,7 +5527,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-24T00:31:27.3716893Z"
+      "checkedAt": "2026-12-25T04:16:23.4607953Z"
     }
   },
   "Microsoft.DSC": {
@@ -5637,7 +5637,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-24T00:31:27.8731043Z"
+      "checkedAt": "2026-12-25T04:16:23.8251937Z"
     }
   },
   "Microsoft.Wassette": {
@@ -9160,7 +9160,7 @@
     "validationCount": 1,
     "openPr": {
       "version": "5.7.2",
-      "checkedAt": "2026-12-24T00:31:32.9563845Z"
+      "checkedAt": "2026-12-25T04:16:26.6596898Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
