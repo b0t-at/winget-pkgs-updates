@@ -696,15 +696,15 @@
     }
   },
   "AsterPrivacy.AsterMail": {
-    "state": "VALIDATION_FAILED",
-    "version": "1.4.85",
-    "validationCount": 1,
-    "manifestHash": "713DB36EEDA5C3093E4E911626E6254EC0A0FDF31DADB4106DA78213258F56A1",
     "description": "",
-    "lastUpdated": "2026-11-20T13:02:07.1619386Z",
     "installerHashes": [
-      "90139843007D028966DC761177BBE689FB29459D50E8E4EC903F99BB2CC02FC1"
-    ]
+      "7529A0C8C2A2BB494481FF338A9CAFC705D9B92701E3140B5EC8CEE569003E4D"
+    ],
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "0CDFE407D517BFCD5F9BD9C71535A29C7C245453DA0776D936C1F18AFE631019",
+    "lastUpdated": "2026-12-25T04:44:16.8383723Z",
+    "version": "1.5.4",
+    "validationCount": 1
   },
   "AtaraxyLabs.sem": {
     "manifestHash": "354443146CCBD8A762B32AB5EEB738F3F96E401DD9AE8613949602AEE627E006",
@@ -2480,15 +2480,15 @@
     ]
   },
   "ENIAC-Tech.FlexDesigner": {
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "BC5CB1C779B358843DFDCE28DF68D183FBAD73D2FC338ECDDC343744DC702C11",
-    "lastUpdated": "2026-11-03T21:01:18.0999765Z",
     "description": "",
-    "validationCount": 2,
-    "version": "2.2.5",
     "installerHashes": [
-      "69F9A1660C5F9A4C0CEC42EADD7A46F57A594DE173EAF7B3B19967C49FA267FF"
-    ]
+      "476AC8F540F751B912FA933D138DA5303F6211FAC32D8E6278194F99A5A8D9F1"
+    ],
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "733AA943D2EFD580DB95BFBF4FC0C48D9BCB5F6E2CF6F52BF7BFE682415DFE68",
+    "lastUpdated": "2026-12-25T04:44:16.8180785Z",
+    "version": "2.2.6",
+    "validationCount": 1
   },
   "ente-io.photos-desktop": {
     "lastUpdated": "2026-07-08T05:44:24.163119Z",
@@ -4690,13 +4690,13 @@
   "KeyMasterPro.KeyMasterPro": {
     "description": "",
     "installerHashes": [
-      "BBD9437C368087538F6D7CFE88DACC98D666822E2601B53854EFA94D4A933AD1"
+      "7477425AC84BB0BB96D83E961E85E8EF337B4F7BE3D50D7E7721E342F6B605ED"
     ],
-    "lastUpdated": "2026-08-28T04:01:09.8034796Z",
     "state": "VALIDATION_PASSED",
-    "version": "0.5.1",
-    "validationCount": 2,
-    "manifestHash": "7AEA1749B04A7B74880E37E7C7DBCB5E84AEE0404CD563E04D4FA167CAF5B589"
+    "manifestHash": "4AA6DF3FC366706E2395EB1CE473AB080FDEA22FD1013237DC32BB68B3B215F7",
+    "lastUpdated": "2026-12-25T04:44:16.7138567Z",
+    "version": "0.5.2",
+    "validationCount": 1
   },
   "KinichiAnjuMakino.unifocl": {
     "version": "3.20.5",
