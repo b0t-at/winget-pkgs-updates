@@ -3801,7 +3801,7 @@
     "lastUpdated": "2026-12-24T04:31:10.7413657Z",
     "manifestHash": "DC0D52375B60D36E548C8C112C8250BB6F9D433CE3EE078CE86083B585115FE2",
     "openPr": {
-      "checkedAt": "2026-12-24T08:17:27.6641851Z",
+      "checkedAt": "2026-12-25T12:18:16.8157718Z",
       "version": "0.18.1"
     }
   },
@@ -4340,8 +4340,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "version": "2026.12.17",
-      "checkedAt": "2026-12-25T00:31:04.20612Z"
+      "checkedAt": "2026-12-25T12:18:17.2271518Z",
+      "version": "2026.12.18"
     }
   },
   "jeffaristi92.Sweeft": {
