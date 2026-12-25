@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 512964,
+  "classification": "Unknown",
+  "state": "Escalated",
+  "recordedAt": "2026-12-25T06:49:09.0954943+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Unknown feedback reached the stale escalation window.",
+  "packageIdentifier": "Glarysoft.GlaryUtilities",
+  "packageVersion": "6.52.0.56",
+  "evidence": [],
+  "installerTraits": null
+}
