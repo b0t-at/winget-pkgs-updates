@@ -2716,15 +2716,15 @@
     ]
   },
   "f4exb.sdrangel": {
-    "manifestHash": "69C3BA3E571614A1496870400EB82266D7A380174A73744DE09A63E9357D60D3",
-    "version": "8.3.0",
-    "lastUpdated": "2026-12-08T16:43:10.0876046Z",
-    "description": "",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1,
+    "version": "8.4.0",
+    "description": "",
+    "lastUpdated": "2026-12-25T08:58:24.7206968Z",
+    "manifestHash": "C9331C820B6D327A6BE650C69141E7541AC5C59C6ED141D435F0064319EC2385",
     "installerHashes": [
-      "D07828E7B51C539D36944A0719C67F3E417C7F1CB10928D62099BAD0622934CE"
-    ]
+      "C33BEF7AF70E0202BC9C2210606F0977C1900FB63A07458AE1B0A48CDE3B0DCA"
+    ],
+    "validationCount": 1
   },
   "Fabio286.antares": {
     "installerHashes": [
@@ -3084,16 +3084,16 @@
     }
   },
   "GAM-Team.gam.Portable": {
-    "validationCount": 1,
+    "state": "VALIDATION_PASSED",
+    "version": "7.57.04",
     "description": "",
+    "lastUpdated": "2026-12-25T08:58:24.7402388Z",
+    "manifestHash": "330B958D7BF778CDC658A6100B10192EC92F815624E317ACBEC823855D8A0B34",
     "installerHashes": [
-      "33563AFD2A167238C3F8D6FC98A122AD66EF11C52570EA19D12DE4BB1A6C3A20",
-      "E2296030DB6CB76228976FD5B40BE1620ABEB65CD54E8BA7DE1CCCF8E459D734"
+      "94C83BB037D739D97F60485E26420D30D610EFFE0A055B5B5BB8F61FB337E37D",
+      "FD3883211100C65DD42439143265EC110BA0A12BE8A285B0E0D9F6621099867E"
     ],
-    "manifestHash": "2F3026768147BE2B477FE690DC4325F3E12FA1DD3B4C148B9D701716CB3B86EE",
-    "lastUpdated": "2026-12-23T08:50:40.5682469Z",
-    "version": "7.57.03",
-    "state": "VALIDATION_PASSED"
+    "validationCount": 1
   },
   "GAM-Team.GotYourBack": {
     "description": "",
@@ -8216,15 +8216,15 @@
     }
   },
   "shakaran.whatly": {
-    "description": "",
-    "manifestHash": "F9D79E84593F1FB2DC49BF6E45AF5A2F7482F18A2E6E2B37CCDD158248B6549E",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-07T00:55:39.384474Z",
-    "version": "7.8.0",
     "state": "VALIDATION_PASSED",
+    "version": "7.9.2",
+    "description": "",
+    "lastUpdated": "2026-12-25T08:58:24.6605153Z",
+    "manifestHash": "B195EA9ABB6BBD7CC96A5584F6F64739F0E2DF9D5BCD18954166EA09C84FDB4B",
     "installerHashes": [
-      "602BFE81017B08432324FA0D5583276E26E727D45866444EC8E2B6DF3E57209B"
-    ]
+      "EAC60D3B2411F73D7EC089DA14CB7690750505BABCD3BF2E8C08123B8B8C3FF5"
+    ],
+    "validationCount": 1
   },
   "ShatteredChaos.FightPlanner": {
     "version": "3.3.34",
