@@ -3655,16 +3655,16 @@
     "description": ""
   },
   "Hanthor.BluefinCLI": {
-    "description": "",
-    "version": "0.16.0",
-    "validationCount": 1,
+    "version": "0.16.1",
     "state": "VALIDATION_PASSED",
+    "description": "",
     "installerHashes": [
-      "B09CB8458226297FC0AB405F5D3A939B093DAC384D9D7171D812AB86F2A18E94",
-      "2E0FF731455460A7BFA6F755054B4F4595ACC7831FE4850511FD60397CD8FE87"
+      "568282255C661CD4F3846F64F0D4E75B88E5E71FB2955BC2E2D997E86B20E857",
+      "59BB0219E02E3E1EC28AE6F85700A42FC170BBF58F14F403E4339B1564B99366"
     ],
-    "manifestHash": "AEEF5D2CE7201B638940BC5E903C8596CCB6539CF0B392EC0FEC228336E62F28",
-    "lastUpdated": "2026-12-23T20:45:53.8555084Z"
+    "validationCount": 1,
+    "manifestHash": "DAD452C7E26834D83C720354D54146E25692DF27EF0939F326E53EC0DA925119",
+    "lastUpdated": "2026-12-26T20:27:36.7224021Z"
   },
   "Happ.Happ": {
     "lastUpdated": "2026-12-07T12:44:09.9561724Z",
@@ -6343,15 +6343,15 @@
     "state": "VALIDATION_PASSED"
   },
   "nu774.qaac": {
-    "lastUpdated": "2026-12-26T12:30:26.146593Z",
-    "manifestHash": "F52188D89C30596FCC6662577ED25757BD1767E3D1713DC8D8BED06E8DE63D5F",
-    "validationCount": 1,
-    "installerHashes": [
-      "915FF0B2B4319E0B7C2599B84B3E928898CC0EABCB442D2842127A9AA59632CD"
-    ],
+    "version": "3.09",
+    "state": "VALIDATION_PASSED",
     "description": "",
-    "version": "3.08",
-    "state": "VALIDATION_PASSED"
+    "installerHashes": [
+      "54F6CE51D41E212FB6C70D94D507D2029082F6423A3F8F9B7B4873DCA7D871F1"
+    ],
+    "validationCount": 1,
+    "manifestHash": "C62A0A1E228366637326AF2CDF943AF80B5C65A7BD816441FB5371BE075A7A49",
+    "lastUpdated": "2026-12-26T20:27:36.6617641Z"
   },
   "nvisionative.nvQuickSite": {
     "version": "2.5.2",
