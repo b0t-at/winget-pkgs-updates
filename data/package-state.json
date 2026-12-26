@@ -3900,15 +3900,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "manifestHash": "B22731EFCCFD10CC1D9DDD820EF5764599EE3D5C6471B4AA8F2BF60A727A75A6",
-    "state": "VALIDATION_PASSED",
+    "lastUpdated": "2026-12-26T12:30:26.180698Z",
+    "manifestHash": "AB852F8C2A8039D3BA35290956290BA8FEB32FD51D0898353A242220EC782E68",
+    "validationCount": 1,
     "installerHashes": [
-      "77CD8BA7F8DC5768A36ACE4F1227DAF4623374F81C0E6C09AD28AEA5B0E169D2"
+      "F5236B28916EB01B339EACDECDF4FC5776CBA275C5BB0ACB4614ACD69E77CF34"
     ],
     "description": "",
-    "version": "3.260.0",
-    "validationCount": 1,
-    "lastUpdated": "2026-12-25T12:43:19.9703686Z"
+    "version": "3.261.0",
+    "state": "VALIDATION_PASSED"
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -6343,15 +6343,15 @@
     "state": "VALIDATION_PASSED"
   },
   "nu774.qaac": {
-    "description": "",
-    "lastUpdated": "2026-09-10T21:15:26.2611155Z",
-    "manifestHash": "C7634F3CE4A1046C814184EC95AED52A830220887B5258DE45E7C0D930FEE0A3",
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "1FB3AB4AA81725E2607AC1B31AFA0E13D2617EE6EB5900F5070C092F5271CBB3"
-    ],
+    "lastUpdated": "2026-12-26T12:30:26.146593Z",
+    "manifestHash": "F52188D89C30596FCC6662577ED25757BD1767E3D1713DC8D8BED06E8DE63D5F",
     "validationCount": 1,
-    "version": "3.07"
+    "installerHashes": [
+      "915FF0B2B4319E0B7C2599B84B3E928898CC0EABCB442D2842127A9AA59632CD"
+    ],
+    "description": "",
+    "version": "3.08",
+    "state": "VALIDATION_PASSED"
   },
   "nvisionative.nvQuickSite": {
     "version": "2.5.2",
