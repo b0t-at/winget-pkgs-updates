@@ -1390,14 +1390,14 @@
     }
   },
   "CarthageSoftware.Mago": {
-    "validationCount": 1,
+    "version": "1.71.0",
     "state": "VALIDATION_PASSED",
-    "manifestHash": "067A9E590E0FC2B9ACCC70790FC866F4C2B0E9FA786404DBED21B1F0E9C84A45",
-    "lastUpdated": "2026-12-24T12:45:34.4977652Z",
-    "version": "1.69.1",
     "installerHashes": [
-      "22D9AD3450696C260FC49B3923851D07872C1746CE5F8E3D72B9E3861A3F8121"
+      "08A564F9BE8BF0481DC8DCEBA168C25E60FD244D2ABF82B50890AAC7980B8B48"
     ],
+    "validationCount": 1,
+    "manifestHash": "91DB7AFCCF1D9AB5F7CF80E36129050BF318866A1EB765D86C4A0C839119F88C",
+    "lastUpdated": "2026-12-26T16:33:24.5847141Z",
     "description": ""
   },
   "Carvel.ytt": {
@@ -3900,15 +3900,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "lastUpdated": "2026-12-26T12:30:26.180698Z",
-    "manifestHash": "AB852F8C2A8039D3BA35290956290BA8FEB32FD51D0898353A242220EC782E68",
-    "validationCount": 1,
+    "version": "3.263.2",
+    "state": "VALIDATION_PASSED",
     "installerHashes": [
-      "F5236B28916EB01B339EACDECDF4FC5776CBA275C5BB0ACB4614ACD69E77CF34"
+      "C7447B13839F2864F9A8B67A84E2D2388F3A35993144278924B2F712BDAE4080"
     ],
-    "description": "",
-    "version": "3.261.0",
-    "state": "VALIDATION_PASSED"
+    "validationCount": 1,
+    "manifestHash": "0882885EFACDB893F9B8B03D57C3ADCDFC5FBE812531D0B8444BE97FB190AE6E",
+    "lastUpdated": "2026-12-26T16:33:24.5971793Z",
+    "description": ""
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -9296,14 +9296,14 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
-    "manifestHash": "F6B3AED30A4EFF3EB3DC6664C10DB50CFF549C4065A659854C06C69E1E2E7920",
-    "lastUpdated": "2026-12-25T01:06:59.2675339Z",
-    "validationCount": 1,
-    "state": "VALIDATION_PASSED",
+    "version": "3.45.18",
+    "state": "VALIDATION_FAILED",
     "installerHashes": [
-      "7A446D75BAFD1B194AAA742CDDF04CEF9E48E1661558FFDBD0422431A7E9C079"
+      "0CA44B32050B1AE8B1AC8E4CD323CBAAF445D9B109EEDD0FD6E979C68ADDCECB"
     ],
-    "version": "3.45.17",
+    "validationCount": 1,
+    "manifestHash": "BD60E6A9BEB9D0D99EA66B7EBC60A08B2ADC92710288D6B51984A4193EA15B4A",
+    "lastUpdated": "2026-12-26T16:33:24.5427719Z",
     "description": ""
   },
   "timminator.VideOCR.CPU": {
