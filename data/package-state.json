@@ -1364,7 +1364,11 @@
       "9671BD8C1E6965C57D1F6142A5C77982E9381A6E6DACD3B2754206D2FFF8CBA5"
     ],
     "manifestHash": "8182EF8256A19FD340BB315D70B4F264A4E92FFD87DB46E39A6C88C139F330BB",
-    "lastUpdated": "2026-12-26T04:43:35.0996746Z"
+    "lastUpdated": "2026-12-26T04:43:35.0996746Z",
+    "openPr": {
+      "checkedAt": "2026-12-26T08:16:18.6229855Z",
+      "version": "1.2.10"
+    }
   },
   "CargoLambda.CargoLambda": {
     "manifestHash": "B8DD0B022742F2371ED57474DE9FEE6CB654CD7DD96A113241259E85D6F5ABF3",
@@ -1805,8 +1809,8 @@
     "description": "",
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
-      "version": "0.35.0",
-      "checkedAt": "2026-12-25T04:16:19.7870056Z"
+      "checkedAt": "2026-12-26T08:15:41.1794246Z",
+      "version": "0.35.0"
     }
   },
   "CrewHaus.CLI": {
@@ -4944,7 +4948,11 @@
       "9A88AA0E125453BECC95BA55F538C3CE011EC0D25EF42252CD94C6B5680ADD3C"
     ],
     "manifestHash": "76C706C2B1F73E63CDB932725FC2F228903B29A7BFD224D9C01420E24AEE6C4D",
-    "lastUpdated": "2026-12-26T04:43:35.0519224Z"
+    "lastUpdated": "2026-12-26T04:43:35.0519224Z",
+    "openPr": {
+      "checkedAt": "2026-12-26T08:15:45.2493837Z",
+      "version": "2.2.1.7"
+    }
   },
   "LibreHardwareMonitor.LibreHardwareMonitor": {
     "configHealth": {
@@ -5508,8 +5516,8 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "version": "1.7.756201",
-      "checkedAt": "2026-12-25T04:16:23.4607953Z"
+      "checkedAt": "2026-12-26T08:15:45.6358152Z",
+      "version": "1.7.756201"
     }
   },
   "Microsoft.DSC": {
@@ -5618,8 +5626,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "1.11.0",
-      "checkedAt": "2026-12-25T04:16:23.8251937Z"
+      "checkedAt": "2026-12-26T08:15:46.0691608Z",
+      "version": "1.11.0"
     }
   },
   "Microsoft.Wassette": {
@@ -7222,7 +7230,11 @@
     "manifestHash": "668C3B4C9C2FC1725EE261053CC571740CC90D42E910482E1DCCCF945674A01D",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "12.31.0"
+    "version": "12.31.0",
+    "openPr": {
+      "checkedAt": "2026-12-26T08:15:47.0855561Z",
+      "version": "12.31.0"
+    }
   },
   "PocketBase.PocketBase": {
     "version": "0.40.6",
@@ -9137,8 +9149,8 @@
     ],
     "validationCount": 1,
     "openPr": {
-      "version": "5.7.2",
-      "checkedAt": "2026-12-25T04:16:26.6596898Z"
+      "checkedAt": "2026-12-26T08:16:07.6836508Z",
+      "version": "5.7.2"
     }
   },
   "termio.soft-jp.com.TermioWin": {
