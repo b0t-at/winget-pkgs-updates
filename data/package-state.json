@@ -62,8 +62,8 @@
   },
   "activescott.lessmsi": {
     "openPr": {
-      "checkedAt": "2026-12-18T19:06:16.9582977Z",
-      "version": "2.12.14"
+      "version": "2.12.15",
+      "checkedAt": "2026-12-26T12:16:49.8145427Z"
     }
   },
   "ActivityWatch.ActivityWatch": {
@@ -174,7 +174,11 @@
       "23E59F1A76BC3A1C66C39050FA7C530896EEA7DE02CCC26D7B0572E19A448E46"
     ],
     "validationCount": 1,
-    "description": ""
+    "description": "",
+    "openPr": {
+      "version": "1.10.1",
+      "checkedAt": "2026-12-26T12:17:12.0141209Z"
+    }
   },
   "agent-rt.arc-runner": {
     "manifestHash": "2CC193F9A4A4801C176AA7EEFD46F19FCAD4AE99DC906CD7F1071640805F78A2",
@@ -2022,7 +2026,7 @@
     "state": "VALIDATION_FAILED",
     "openPr": {
       "version": "3.61.1",
-      "checkedAt": "2026-12-25T08:17:57.6011986Z"
+      "checkedAt": "2026-12-26T12:18:05.2083361Z"
     }
   },
   "DDEVFoundation.DDEV": {
@@ -4336,8 +4340,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-25T12:18:17.2271518Z",
-      "version": "2026.12.18"
+      "version": "2026.12.19",
+      "checkedAt": "2026-12-26T12:16:56.206057Z"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -7564,8 +7568,8 @@
     "lastUpdated": "2026-08-06T13:08:37.6487059Z",
     "version": "0.5.15",
     "openPr": {
-      "checkedAt": "2026-11-21T00:36:28.4172201Z",
-      "version": "0.5.32"
+      "version": "0.6.0",
+      "checkedAt": "2026-12-26T12:16:57.3399323Z"
     }
   },
   "raskell-io.hx": {
