@@ -3419,7 +3419,7 @@
             url: "https://github.com/zengjiangy/ZZZ/releases/download/v{VERSION}/ZZZ-v{VERSION}-win-x64.exe https://github.com/zengjiangy/ZZZ/releases/download/v{VERSION}/ZZZ-v{VERSION}-win-x86.exe https://github.com/zengjiangy/ZZZ/releases/download/v{VERSION}/ZZZ-v{VERSION}-win-arm64.exe"
           - id: "zevnda.SteamGameIdler"
             repo: "zevnda/steam-game-idler"
-            url: "https://github.com/zevnda/steam-game-idler/releases/download/{VERSION}/Steam.Game.Idler_{VERSION}_x64-setup.exe"
+            url: "https://github.com/zevnda/steam-game-idler/releases/download/{VERSION}/Steam.Game.Idler_{VERSION}_Windows_x64-setup.exe"
           - id: "Zidoro.Pomatez"
             repo: "zidoro/pomatez"
             url: "https://github.com/zidoro/pomatez/releases/download/v{VERSION}/Pomatez-v{VERSION}-win-ia32-setup.exe https://github.com/zidoro/pomatez/releases/download/v{VERSION}/Pomatez-v{VERSION}-win-x64-setup.exe https://github.com/zidoro/pomatez/releases/download/v{VERSION}/Pomatez-v{VERSION}-win-arm64-setup.exe"
