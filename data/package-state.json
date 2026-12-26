@@ -128,7 +128,7 @@
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
       "version": "0.2.3",
-      "checkedAt": "2026-12-24T20:14:15.1818681Z"
+      "checkedAt": "2026-12-26T00:31:52.0049082Z"
     }
   },
   "AdGuard.AdGuardHome": {
@@ -4948,11 +4948,7 @@
     "lastUpdated": "2026-10-18T08:38:12.0722069Z",
     "description": "",
     "state": "VALIDATION_FAILED",
-    "version": "2.2.1.6",
-    "openPr": {
-      "version": "2.2.1.6",
-      "checkedAt": "2026-10-22T08:31:33.6873368Z"
-    }
+    "version": "2.2.1.6"
   },
   "LibreHardwareMonitor.LibreHardwareMonitor": {
     "configHealth": {
