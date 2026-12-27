@@ -678,16 +678,16 @@
     "lastUpdated": "2026-08-20T09:17:27.3961848Z"
   },
   "AssetRipper.AssetRipper": {
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "1EE06AD1B54EB0351261100B9C7D346A723940A97825B63342A4F847F7767369",
-    "description": "",
+    "lastUpdated": "2026-12-27T16:48:59.5198173Z",
+    "manifestHash": "A0E4CEE39FBA62F6DB1C76934675BBFD910A26DF8B4472327A024B559523E17C",
     "validationCount": 1,
-    "version": "2.0.0",
     "installerHashes": [
-      "9A7EF0E7C5C3EA5B90B4E6D855E2D98D5F7EC8C3F9E26FCCBC194C6A7B01BAF7",
-      "C2C3A335948AA0ECAF26BAF22AC77E36993D1A1695B5DB291CB63F66872627F1"
+      "A564709CF6F18AB649958C9D3673FF43BC90CD38D69380D8900598D98FC5040D",
+      "5EA7E2D835BB1BE3B10832F7BA3954BF1D167D66BBB86EDE8FC302CDA16C04BD"
     ],
-    "lastUpdated": "2026-08-28T22:46:20.519755Z"
+    "version": "2.1.0",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "AsterPrivacy.AsterMail": {
     "description": "",
@@ -1386,14 +1386,14 @@
     }
   },
   "CarthageSoftware.Mago": {
-    "version": "1.71.0",
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "08A564F9BE8BF0481DC8DCEBA168C25E60FD244D2ABF82B50890AAC7980B8B48"
-    ],
+    "lastUpdated": "2026-12-27T16:48:59.6154772Z",
+    "manifestHash": "F0507CDA512C9999E7B3648AE79C3079618C266B179E7B020E233F8271E10B90",
     "validationCount": 1,
-    "manifestHash": "91DB7AFCCF1D9AB5F7CF80E36129050BF318866A1EB765D86C4A0C839119F88C",
-    "lastUpdated": "2026-12-26T16:33:24.5847141Z",
+    "installerHashes": [
+      "B02CD6737F9D4EAD3573236C656381249C0613629DBCC08E0A26E0D5D4B27A21"
+    ],
+    "version": "1.72.0",
+    "state": "VALIDATION_PASSED",
     "description": ""
   },
   "Carvel.ytt": {
@@ -6920,15 +6920,15 @@
     }
   },
   "Oxolan.Oxolan": {
-    "lastUpdated": "2026-12-23T16:44:32.6232086Z",
-    "installerHashes": [
-      "127CB9EEF412BA22ACCF1CAE6D16D75F286A028BAEAB7BB04A343AD532DEE160"
-    ],
-    "state": "VALIDATION_PASSED",
-    "version": "1.6.3",
+    "lastUpdated": "2026-12-27T16:48:59.5746686Z",
+    "manifestHash": "81D1AD1E9A7A6C78C7B22F751F6EA56A791DF528C853C78D3BB14119DCE42414",
     "validationCount": 1,
-    "description": "",
-    "manifestHash": "F3B4915FE00F9B572034DE4DFB9D895B752962896D233B340CA02CEF5F728200"
+    "installerHashes": [
+      "02751BE1F1F6A2A97059A5F4DFF30169CA560417A5AA6C1AA17B4F81C5E7FDFE"
+    ],
+    "version": "1.6.4",
+    "state": "VALIDATION_PASSED",
+    "description": ""
   },
   "P-StSoftware.WinSSHTerm": {
     "version": "2.42.2",
@@ -9302,15 +9302,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
+    "lastUpdated": "2026-12-27T16:48:59.6375245Z",
+    "manifestHash": "9B9633570181F03738F7658F85A115D5B5E66B14BDC9430BB3DF562B0C675214",
     "validationCount": 1,
-    "manifestHash": "72525B2887DAB0D4FB8643AE4A74086ADCB01F1938A81555FADD31A72DB99522",
     "installerHashes": [
-      "B970AF731328B4DA083C61C50346E518521465728CA62E34C3409013663A3EF0"
+      "59900A6C3C59215B704436C966F0614F863380934AADB5D1797C79F5D68424A7"
     ],
-    "description": "",
+    "version": "3.45.22",
     "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-12-27T01:05:59.3573411Z",
-    "version": "3.45.20"
+    "description": ""
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
