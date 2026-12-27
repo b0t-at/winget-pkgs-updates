@@ -687,11 +687,7 @@
       "9A7EF0E7C5C3EA5B90B4E6D855E2D98D5F7EC8C3F9E26FCCBC194C6A7B01BAF7",
       "C2C3A335948AA0ECAF26BAF22AC77E36993D1A1695B5DB291CB63F66872627F1"
     ],
-    "lastUpdated": "2026-08-28T22:46:20.519755Z",
-    "openPr": {
-      "version": "2.0.0",
-      "checkedAt": "2026-08-29T00:50:20.7705172Z"
-    }
+    "lastUpdated": "2026-08-28T22:46:20.519755Z"
   },
   "AsterPrivacy.AsterMail": {
     "description": "",
@@ -2025,8 +2021,8 @@
     ],
     "state": "VALIDATION_FAILED",
     "openPr": {
-      "version": "3.61.1",
-      "checkedAt": "2026-12-26T12:18:05.2083361Z"
+      "checkedAt": "2026-12-27T12:18:36.0753033Z",
+      "version": "3.61.1"
     }
   },
   "DDEVFoundation.DDEV": {
@@ -4344,8 +4340,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "version": "2026.12.19",
-      "checkedAt": "2026-12-26T12:16:56.206057Z"
+      "checkedAt": "2026-12-27T12:17:31.1640942Z",
+      "version": "2026.12.19"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -7572,8 +7568,8 @@
     "lastUpdated": "2026-08-06T13:08:37.6487059Z",
     "version": "0.5.15",
     "openPr": {
-      "version": "0.6.0",
-      "checkedAt": "2026-12-26T12:16:57.3399323Z"
+      "checkedAt": "2026-12-27T12:17:32.1371888Z",
+      "version": "0.6.0"
     }
   },
   "raskell-io.hx": {
