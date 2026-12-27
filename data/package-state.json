@@ -2812,6 +2812,12 @@
     "manifestHash": "B577513D9E83C0EAB5286A90B054AF4F0B94AA7EC83BE4AA056AB0C18B9520A1",
     "validationCount": 1
   },
+  "Feodor2.Mypal": {
+    "openPr": {
+      "version": "78.1.2",
+      "checkedAt": "2026-12-27T16:15:07.5676316Z"
+    }
+  },
   "Fidpa.Hablara": {
     "lastUpdated": "2026-10-09T05:25:50.4730895Z",
     "validationCount": 3,
@@ -4340,8 +4346,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "checkedAt": "2026-12-27T12:17:31.1640942Z",
-      "version": "2026.12.19"
+      "version": "2026.12.20",
+      "checkedAt": "2026-12-27T16:13:31.473501Z"
     }
   },
   "jeffaristi92.Sweeft": {
