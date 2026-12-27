@@ -3904,15 +3904,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "description": "",
     "installerHashes": [
-      "D6ADABB580025535F751648EF2673D4E034F046F86B71FCDA772127FCD4A29C7"
+      "ADEFE333653B4318D5D8F09DD962824C2C8BB12F653418BB1E45EC2FF18B8658"
     ],
+    "lastUpdated": "2026-12-27T08:38:11.6765721Z",
+    "version": "3.269.1",
     "state": "VALIDATION_PASSED",
-    "manifestHash": "8DB1CCDD6081CC3020286CA3B0BE522EA931446347884E1A903F4C7513904E30",
     "validationCount": 1,
-    "version": "3.268.0",
-    "lastUpdated": "2026-12-27T04:40:01.1378759Z"
+    "description": "",
+    "manifestHash": "A8E8DF3DD73B804ED78C4555372B004C17D2FAD78C373A4C2EAB58CA98F89C70"
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -5999,15 +5999,15 @@
     "manifestHash": "77CFED035E8B90FC50F6448291D28F4AE2A0AFCDE8BE619DF4F658DD5710FC58"
   },
   "muimsd.tilefeed": {
+    "installerHashes": [
+      "929863F101CE4DE76B3B92EB2A37A98FAC6AF8FA3309584FBB58DEAE4DFFC9A5"
+    ],
+    "lastUpdated": "2026-12-27T08:38:11.6403426Z",
+    "version": "0.18.0",
+    "state": "VALIDATION_PASSED",
     "validationCount": 1,
     "description": "",
-    "installerHashes": [
-      "93B118D6D80E4BF7D8FC1B982EE5C10179E85C6F7F6CC4E7470FC63C1725D1A4"
-    ],
-    "manifestHash": "6F8B3FEB375D1AF498053D7EE4656A6CACBA7BADB9B38744678ABF5E744567CA",
-    "lastUpdated": "2026-12-23T08:50:40.550061Z",
-    "version": "0.15.0",
-    "state": "VALIDATION_PASSED"
+    "manifestHash": "675DDAB5E86AB07A977EA7586BD8B315117EDB31A32BD00B3DB1FD4A0383C1B3"
   },
   "Mukunku.ParquetViewer": {
     "state": "VALIDATION_PASSED",
@@ -6956,16 +6956,16 @@
     ]
   },
   "panjie.mods": {
-    "validationCount": 0,
-    "lastUpdated": "2026-11-11T13:47:29.0022356Z",
-    "version": "5.1.0",
-    "description": "",
     "installerHashes": [
-      "C51BC64CF4F7EDE2726F622411C905202201048BDBD6956A1C00B3A9FEF915BD",
-      "44E0F23017061401FC22365CA8456FB410564F50EFA064DA9D0C566FBE620121"
+      "2EACB864BFA5F4BE9429047D0885BE5C9058E0929CB7A2365B8F3EFB2D6D4877",
+      "01DBE38942DD10675CB3BF6C571ED4332D404595D2A2345058087897E278D282"
     ],
-    "state": "VALIDATION_FAILED",
-    "manifestHash": "2D8D1E23169BE211152052E0AAAD4ED7D8A8BF501B8B9731EDF2BFE91ED578A8"
+    "lastUpdated": "2026-12-27T08:38:11.7115268Z",
+    "version": "5.5.0",
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1,
+    "description": "",
+    "manifestHash": "F17E2BF5EF21FCB0E1F96B605625B4C191E4BFC665B088F8089D2292CD1F0227"
   },
   "Parresia.Speedy": {
     "installerHashes": [
