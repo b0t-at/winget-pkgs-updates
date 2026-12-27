@@ -696,13 +696,13 @@
   "AsterPrivacy.AsterMail": {
     "description": "",
     "installerHashes": [
-      "7529A0C8C2A2BB494481FF338A9CAFC705D9B92701E3140B5EC8CEE569003E4D"
+      "3AB405A8C5C734F2A076043BCDCF4987D3842E2A4CC7B57A182DF33D3A5E779D"
     ],
     "state": "VALIDATION_PASSED",
-    "manifestHash": "0CDFE407D517BFCD5F9BD9C71535A29C7C245453DA0776D936C1F18AFE631019",
-    "lastUpdated": "2026-12-25T04:44:16.8383723Z",
-    "version": "1.5.4",
-    "validationCount": 1
+    "manifestHash": "05CCC20E92C80207A437D6C997520A8AC3DC10DD364CD561359D596B4815B781",
+    "validationCount": 1,
+    "version": "1.5.9",
+    "lastUpdated": "2026-12-27T04:40:01.1896113Z"
   },
   "AtaraxyLabs.sem": {
     "manifestHash": "354443146CCBD8A762B32AB5EEB738F3F96E401DD9AE8613949602AEE627E006",
@@ -2480,13 +2480,13 @@
   "ENIAC-Tech.FlexDesigner": {
     "description": "",
     "installerHashes": [
-      "476AC8F540F751B912FA933D138DA5303F6211FAC32D8E6278194F99A5A8D9F1"
+      "334A47478BAD0E91C408A85CCCF6D517F168A31486F759E87FCE974EB669D56E"
     ],
     "state": "VALIDATION_PASSED",
-    "manifestHash": "733AA943D2EFD580DB95BFBF4FC0C48D9BCB5F6E2CF6F52BF7BFE682415DFE68",
-    "lastUpdated": "2026-12-25T04:44:16.8180785Z",
-    "version": "2.2.6",
-    "validationCount": 1
+    "manifestHash": "CCFF8C710E877A79BF91397188455E0D11203608D9842C6A09C42191CE02B850",
+    "validationCount": 1,
+    "version": "2.2.7",
+    "lastUpdated": "2026-12-27T04:40:01.2093331Z"
   },
   "ente-io.photos-desktop": {
     "lastUpdated": "2026-07-08T05:44:24.163119Z",
@@ -3900,15 +3900,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "version": "3.263.2",
-    "state": "VALIDATION_PASSED",
+    "description": "",
     "installerHashes": [
-      "C7447B13839F2864F9A8B67A84E2D2388F3A35993144278924B2F712BDAE4080"
+      "D6ADABB580025535F751648EF2673D4E034F046F86B71FCDA772127FCD4A29C7"
     ],
+    "state": "VALIDATION_PASSED",
+    "manifestHash": "8DB1CCDD6081CC3020286CA3B0BE522EA931446347884E1A903F4C7513904E30",
     "validationCount": 1,
-    "manifestHash": "0882885EFACDB893F9B8B03D57C3ADCDFC5FBE812531D0B8444BE97FB190AE6E",
-    "lastUpdated": "2026-12-26T16:33:24.5971793Z",
-    "description": ""
+    "version": "3.268.0",
+    "lastUpdated": "2026-12-27T04:40:01.1378759Z"
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
