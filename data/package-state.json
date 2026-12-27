@@ -482,11 +482,7 @@
     ],
     "validationCount": 1,
     "lastUpdated": "2026-08-22T08:51:40.3505732Z",
-    "state": "VALIDATION_PASSED",
-    "openPr": {
-      "checkedAt": "2026-12-12T04:19:19.4847296Z",
-      "version": "0.3.0"
-    }
+    "state": "VALIDATION_PASSED"
   },
   "AntiMicroX.antimicrox": {
     "state": "VALIDATION_PASSED",
@@ -3158,7 +3154,11 @@
     "installerHashes": [
       "F7023CCC0108F0C5C8728FB4F2EA00B57D77C8205996184A37DB6B952E23BA64"
     ],
-    "version": "0.14.0"
+    "version": "0.14.0",
+    "openPr": {
+      "version": "0.14.0",
+      "checkedAt": "2026-12-27T19:26:00.1982143Z"
+    }
   },
   "Gather.Gather": {
     "manifestHash": "853471745550F93737C529ADB9AB90E98FF0E2BEBACCF38B356955814BC2D8AB",
