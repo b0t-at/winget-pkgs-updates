@@ -1,0 +1,33 @@
+name: Sync Fork
+
+# Keeps the fork's default branch level with microsoft/winget-pkgs.
+# Submissions never write the fork's default branch (see #160), so this is its
+# only writer. When upstream changes .github/workflows and the fork lags behind,
+# ForkBranch ref creation fails with HTTP 404 unless WINGET_PAT has the
+# `workflow` scope (outage 2026-12-17/19). Syncing needs that scope too.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 23 * * *" # daily, before the 00:03/00:07 update runs
+
+permissions: {}
+
+concurrency:
+  group: sync-fork
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync fork with upstream
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Sync default branch
+        env:
+          GH_TOKEN: ${{ secrets.WINGET_PAT }}
+          FORK_REPOSITORY: ${{ vars.WINGET_PKGS_FORK_REPO }}
+        # gh merges upstream first; --force only applies when that conflicts and
+        # then resets the fork's master, which nothing else commits to.
+        run: |
+          : "${FORK_REPOSITORY:?vars.WINGET_PKGS_FORK_REPO is not set}"
+          gh repo sync "$FORK_REPOSITORY" --source microsoft/winget-pkgs --branch master --force

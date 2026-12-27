@@ -12,6 +12,19 @@
 | GitHub Release based     | ![GitHub based Packages](https://img.shields.io/badge/GithubPackages-1017-blue) |
 
 
+## Fork sync
+
+Submissions create their branch in the fork from the current
+`microsoft/winget-pkgs` master but never write the fork's own default branch.
+The daily **Sync Fork** workflow (`.github/workflows/sync-fork.yml`) keeps that
+branch level with upstream.
+
+`WINGET_PAT` needs the `workflow` scope besides `public_repo`. Without it,
+GitHub refuses (with HTTP 404) to create a branch or sync the fork whenever
+upstream changed `.github/workflows` since the fork's last sync. If submissions
+fail with `git/refs ... HTTP 404`, check the scope, run **Sync Fork** manually,
+and re-run the submission.
+
 ## Package-specific WinMatsch overrides
 
 Keep safety questions enabled by default. When a package has reviewed, stable

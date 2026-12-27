@@ -339,7 +339,7 @@ jobs:
             if ($artifact.name -match '^manifest__(.+)__(.+)$') {
               $packageName = $Matches[1]
               $version = $Matches[2]
-              $approvalKey = "$packageName__$version"
+              $approvalKey = "${packageName}__${version}"
               $packages += @{
                 PackageName = $packageName
                 version = $version

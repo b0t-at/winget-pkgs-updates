@@ -273,6 +273,34 @@ Describe 'Submit-WingetPackage ForkBranch' {
         }
     }
 
+    It 'reports an out-of-date fork when ref creation keeps returning 404' {
+        $global:ForkBranchRefNotFoundFailuresRemaining = 99
+        $message = InModuleScope WingetMaintainerModule {
+            try {
+                Invoke-ForkBranchSubmission `
+                    -ManifestPath $global:ForkBranchSubmissionManifestPath `
+                    -PackageId 'Test.Package' `
+                    -Version '1.0.0' `
+                    -PrTitle 'Update version: Test.Package version 1.0.0' `
+                    -Token 'test-token' `
+                    -ForkRepository 'damn-good-b0t/winget-pkgs' `
+                    -RetryDelaySeconds @(0, 0) `
+                    -Sleep { param($seconds) $global:ForkBranchSleeps.Add($seconds) } | Out-Null
+                return $null
+            }
+            catch {
+                return $_.Exception.Message
+            }
+        }
+
+        if ($message -notmatch 'repos/damn-good-b0t/winget-pkgs/git/refs' -or $message -notmatch "Sync Fork") {
+            throw "Persistent ref 404 did not name the endpoint and the fork-sync remedy: $message"
+        }
+        if (@($global:ForkBranchSubmissionRequests | Where-Object { $_.Path -eq 'repos/microsoft/winget-pkgs/pulls' }).Count -ne 0) {
+            throw 'A PR was opened although the branch claim failed.'
+        }
+    }
+
     It 'opens a PR from an existing deterministic branch when its submitted version subtree matches' {
         $global:ForkBranchRefConflictStatus = 422
         $global:ForkBranchExistingBranchTreeSha = 'older-root-tree-sha'

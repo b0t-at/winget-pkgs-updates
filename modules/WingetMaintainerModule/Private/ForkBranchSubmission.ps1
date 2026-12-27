@@ -503,6 +503,12 @@ function Invoke-ForkBranchSubmission {
     }
     catch {
         $statusCode = Get-WingetPkgsGitHubApiFailureStatusCode -ErrorRecord $_
+        if ($statusCode -eq 404) {
+            # A persistent 404 here usually means the new branch would bring
+            # .github/workflows changes the fork's default branch lacks, and
+            # the token has no `workflow` scope (see the Sync Fork workflow).
+            throw "ForkBranch could not create refs/heads/$branchName in $ForkRepository (POST repos/$ForkRepository/git/refs returned HTTP 404 after retries). The fork is probably behind $baseRepository, which changed workflow files; run the 'Sync Fork' workflow and retry, or give the token the 'workflow' scope. Original error: $($_.Exception.Message)"
+        }
         if ($statusCode -notin @(409, 422)) {
             throw
         }
