@@ -2025,7 +2025,7 @@
     ],
     "state": "VALIDATION_FAILED",
     "openPr": {
-      "checkedAt": "2026-12-27T12:18:36.0753033Z",
+      "checkedAt": "2026-12-28T12:19:38.2036893Z",
       "version": "3.61.1"
     }
   },
@@ -2501,8 +2501,8 @@
     ],
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "checkedAt": "2026-11-30T12:21:46.6501677Z",
-      "version": "2.0.0"
+      "checkedAt": "2026-12-28T12:19:20.5576551Z",
+      "version": "2.0.1"
     }
   },
   "Ephraem.InputBar": {
@@ -4370,8 +4370,8 @@
   },
   "jdx.mise": {
     "openPr": {
-      "version": "2026.12.20",
-      "checkedAt": "2026-12-27T16:13:31.473501Z"
+      "checkedAt": "2026-12-28T12:19:22.5358017Z",
+      "version": "2026.12.21"
     }
   },
   "jeffaristi92.Sweeft": {
@@ -7602,7 +7602,7 @@
     "lastUpdated": "2026-08-06T13:08:37.6487059Z",
     "version": "0.5.15",
     "openPr": {
-      "checkedAt": "2026-12-27T12:17:32.1371888Z",
+      "checkedAt": "2026-12-28T12:19:23.465947Z",
       "version": "0.6.0"
     }
   },
