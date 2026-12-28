@@ -790,8 +790,11 @@ if (`$manifestFolder) {
 
 --> Creating completion marker
 '@
-    # Create a FINISHED file to signal completion and report the result
-    "INSTALL_EXIT_CODE=`$installExitCode" | Out-File -FilePath (Join-Path `$LogsFolder 'FINISHED') -Encoding utf8
+    # Create a FINISHED file to signal completion and report the result. The host closes
+    # the sandbox as soon as the file exists, so it must appear with its content.
+    `$pendingMarker = Join-Path `$LogsFolder 'FINISHED.tmp'
+    "INSTALL_EXIT_CODE=`$installExitCode" | Out-File -FilePath `$pendingMarker -Encoding utf8
+    Move-Item -Path `$pendingMarker -Destination (Join-Path `$LogsFolder 'FINISHED')
     Write-Host "Installation and logging complete. You can now close the sandbox."
 }
 
