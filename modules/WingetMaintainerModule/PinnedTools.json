@@ -4,23 +4,23 @@
     "assets": {
       "win-x64": {
         "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-win-x64.exe",
-        "sha256": ""
+        "sha256": "41CB5EDFC35E1DA3A26F68008BF3B3C7C458F9EB272219E46B7881C0FE45012A"
       },
       "linux-x64": {
         "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-linux-x64",
-        "sha256": ""
+        "sha256": "C6ABB71B79C9982D2623110D6A0C34384FD6473F76BE0FEEA6FF63EB8D984F55"
       },
       "linux-arm64": {
         "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-linux-arm64",
-        "sha256": ""
+        "sha256": "D489E12AB3D21F71D613626C6B465AC2D661C94F7B0A6BADF39FF1CA3D8C25DD"
       },
       "osx-x64": {
         "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-osx-x64",
-        "sha256": ""
+        "sha256": "5A8BE3AC2159F76C5879C4B9D386C6F561BDC14C1EEFD9D85149A391B919EF21"
       },
       "osx-arm64": {
         "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-osx-arm64",
-        "sha256": ""
+        "sha256": "8CC2D186234D13177C9CB149C63D8A806BEB8FEBF34AAF1BC9061A34C47AB3AC"
       }
     }
   },
@@ -29,7 +29,7 @@
     "assets": {
       "win-x64": {
         "url": "https://github.com/russellbanks/Komac/releases/download/v2.17.2/komac-2.17.2-x86_64-pc-windows-msvc.exe",
-        "sha256": ""
+        "sha256": "38A5A53B2291E959157A46A9ED2F20C1C66E9E238666780519650FCC8D37AD58"
       }
     }
   },

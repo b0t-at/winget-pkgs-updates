@@ -119,6 +119,8 @@ jobs:
       - name: Verify pinned tool downloads
         if: matrix.os == 'ubuntu-latest'
         shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: ./scripts/Update-PinnedTools.ps1
 
       - name: Run regression tests

@@ -4,11 +4,10 @@
 
 .DESCRIPTION
     Without parameters, downloads every pinned asset and compares it with the
-    committed SHA-256 hash.
+    committed SHA-256 hash and the checksum on the publisher's GitHub release.
 
     With -Tool, pins the given version (default: the latest release) of one tool
-    and writes the hashes of its assets. Hashes are taken from the downloads and
-    must match the checksum the publisher lists on the GitHub release.
+    and writes the hashes of its assets, after the same release checksum check.
 
 .EXAMPLE
     ./scripts/Update-PinnedTools.ps1
@@ -48,18 +47,37 @@ function Get-DownloadHash {
     }
 }
 
+function Get-Release {
+    param([string] $Name, [string] $Path)
+
+    $parameters = @{ Uri = "https://api.github.com/repos/$($repositories[$Name])/releases/$Path" }
+    if ($env:GITHUB_TOKEN) {
+        $parameters.Headers = @{ Authorization = "Bearer $env:GITHUB_TOKEN" }
+    }
+    return Invoke-RestMethod @parameters
+}
+
+function Get-PublishedHash {
+    param($Release, [string] $Url)
+
+    $assetName = Split-Path -Leaf $Url
+    return "$(($Release.assets | Where-Object name -EQ $assetName).digest)" -replace '^sha256:', ''
+}
+
 if (-not $Tool) {
     $mismatches = 0
     foreach ($name in $pins.Keys) {
+        $release = Get-Release -Name $name -Path "tags/v$($pins[$name].version)"
         foreach ($runtime in $pins[$name].assets.Keys) {
             $asset = $pins[$name].assets[$runtime]
             $actual = Get-DownloadHash -Url $asset.url
-            if ($actual -eq $asset.sha256) {
+            $published = Get-PublishedHash -Release $release -Url $asset.url
+            if ($actual -eq $asset.sha256 -and $actual -eq $published) {
                 Write-Host "OK   $name $($pins[$name].version) $runtime"
             }
             else {
                 $mismatches++
-                Write-Host "FAIL $name $($pins[$name].version) ${runtime}: pinned '$($asset.sha256)', downloaded '$actual'"
+                Write-Host "FAIL $name $($pins[$name].version) ${runtime}: pinned '$($asset.sha256)', downloaded '$actual', published '$published'"
             }
         }
     }
@@ -70,11 +88,7 @@ if (-not $Tool) {
 }
 
 $releasePath = if ($Version) { "tags/v$Version" } else { 'latest' }
-$requestParameters = @{ Uri = "https://api.github.com/repos/$($repositories[$Tool])/releases/$releasePath" }
-if ($env:GITHUB_TOKEN) {
-    $requestParameters.Headers = @{ Authorization = "Bearer $env:GITHUB_TOKEN" }
-}
-$release = Invoke-RestMethod @requestParameters
+$release = Get-Release -Name $Tool -Path $releasePath
 $oldVersion = $pins[$Tool].version
 $newVersion = $release.tag_name.TrimStart('v')
 
@@ -83,10 +97,9 @@ foreach ($runtime in $pins[$Tool].assets.Keys) {
     $asset.url = $asset.url.Replace($oldVersion, $newVersion)
     $asset.sha256 = Get-DownloadHash -Url $asset.url
 
-    $assetName = Split-Path -Leaf $asset.url
-    $published = ($release.assets | Where-Object name -EQ $assetName).digest
-    if ($published -ne "sha256:$($asset.sha256)") {
-        throw "$assetName does not match the checksum on the GitHub release ('$published')."
+    $published = Get-PublishedHash -Release $release -Url $asset.url
+    if ($published -ne $asset.sha256) {
+        throw "$($asset.url) does not match the checksum on the GitHub release ('$published')."
     }
 }
 
