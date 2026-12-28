@@ -1367,7 +1367,7 @@
     "lastUpdated": "2026-12-26T04:43:35.0996746Z",
     "openPr": {
       "version": "1.2.10",
-      "checkedAt": "2026-12-27T08:17:28.7714795Z"
+      "checkedAt": "2026-12-28T08:22:09.7473634Z"
     }
   },
   "CargoLambda.CargoLambda": {
@@ -1816,7 +1816,7 @@
     "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
     "openPr": {
       "version": "0.35.0",
-      "checkedAt": "2026-12-27T08:16:23.5304162Z"
+      "checkedAt": "2026-12-28T08:21:06.3458646Z"
     }
   },
   "CrewHaus.CLI": {
@@ -1900,11 +1900,7 @@
     "version": "0.26.0",
     "validationCount": 1,
     "description": "",
-    "manifestHash": "C60A78980027BC6CCEEE903377808EBDE661E75D0F5B94F57D782906986007CA",
-    "openPr": {
-      "version": "0.26.0",
-      "checkedAt": "2026-12-27T20:14:37.9172721Z"
-    }
+    "manifestHash": "C60A78980027BC6CCEEE903377808EBDE661E75D0F5B94F57D782906986007CA"
   },
   "CueLang.Cue": {
     "description": "",
@@ -2918,8 +2914,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.4.8",
-      "checkedAt": "2026-12-27T20:13:27.135376Z"
+      "version": "3.4.9",
+      "checkedAt": "2026-12-28T08:21:08.8576449Z"
     }
   },
   "Fly-io.flyctl": {
@@ -4991,7 +4987,7 @@
     "lastUpdated": "2026-12-26T04:43:35.0519224Z",
     "openPr": {
       "version": "2.2.1.7",
-      "checkedAt": "2026-12-27T08:16:27.8043559Z"
+      "checkedAt": "2026-12-28T08:21:10.3347562Z"
     }
   },
   "LibreHardwareMonitor.LibreHardwareMonitor": {
@@ -5557,7 +5553,7 @@
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
       "version": "1.7.756201",
-      "checkedAt": "2026-12-27T08:16:28.2237791Z"
+      "checkedAt": "2026-12-28T08:21:10.8879733Z"
     }
   },
   "Microsoft.DSC": {
@@ -5667,7 +5663,7 @@
     "description": "",
     "openPr": {
       "version": "1.11.0",
-      "checkedAt": "2026-12-27T08:16:28.6384809Z"
+      "checkedAt": "2026-12-28T08:21:11.4240166Z"
     }
   },
   "Microsoft.Wassette": {
@@ -7277,7 +7273,7 @@
     "version": "12.31.0",
     "openPr": {
       "version": "12.31.0",
-      "checkedAt": "2026-12-27T08:16:29.5694371Z"
+      "checkedAt": "2026-12-28T08:21:12.7329648Z"
     }
   },
   "PocketBase.PocketBase": {
@@ -9218,7 +9214,7 @@
     "validationCount": 1,
     "openPr": {
       "version": "5.7.2",
-      "checkedAt": "2026-12-27T08:16:31.6926305Z"
+      "checkedAt": "2026-12-28T08:21:15.6339952Z"
     }
   },
   "termio.soft-jp.com.TermioWin": {
