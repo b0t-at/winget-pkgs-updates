@@ -7168,7 +7168,11 @@
     "lastUpdated": "2026-12-28T00:57:26.8623019Z",
     "manifestHash": "4A318F143295160C783B65981B48A32D81C1F8D8FCCFB2859F9444BE8156C59A",
     "state": "VALIDATION_PASSED",
-    "description": ""
+    "description": "",
+    "openPr": {
+      "checkedAt": "2026-12-28T04:18:07.6996313Z",
+      "version": "3.1"
+    }
   },
   "pinokiocomputer.pinokio": {
     "installerHashes": [
@@ -9829,8 +9833,8 @@
     "validationCount": 2,
     "version": "1.4.2",
     "openPr": {
-      "version": "1.6.1",
-      "checkedAt": "2026-12-27T04:16:09.0838325Z"
+      "checkedAt": "2026-12-28T04:18:13.6276032Z",
+      "version": "1.6.1"
     }
   },
   "venipa.ytmdesktop": {
