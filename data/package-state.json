@@ -1892,15 +1892,13 @@
     "validationCount": 1
   },
   "cubezombies.MidnightAthenaeum": {
-    "lastUpdated": "2026-12-27T20:00:18.3488705Z",
-    "state": "VALIDATION_PASSED",
-    "installerHashes": [
-      "345BE8D4451541A83974D12422322BFCB43A0C90EB4A2907F4CBB6909ACC5159"
-    ],
-    "version": "0.26.0",
-    "validationCount": 1,
     "description": "",
-    "manifestHash": "C60A78980027BC6CCEEE903377808EBDE661E75D0F5B94F57D782906986007CA"
+    "installerHashes": "DE7276F35B0FC8D8A8A6F3F74171010290272E3844CF50A9860E472D24A86CEF",
+    "lastUpdated": "2026-12-28T08:38:53.4362979Z",
+    "manifestHash": "68307E57A20C9A383EE543004BE4301DDF49B67F4C13C154FAEA8291F5890288",
+    "state": "VALIDATION_PASSED",
+    "validationCount": 1,
+    "version": "0.27.0"
   },
   "CueLang.Cue": {
     "description": "",
@@ -6700,15 +6698,15 @@
     "description": ""
   },
   "OpenGeos.GeoLibre": {
-    "description": "",
-    "manifestHash": "8B01F82AC81CF89E0A0D017ED5FA4D116C7E7E427E9BAB138C22F3DB585A7F61",
-    "version": "3.15.0",
     "state": "VALIDATION_PASSED",
+    "description": "",
+    "version": "3.16.0",
     "validationCount": 1,
     "installerHashes": [
-      "DA5561DAB30C40718E8074C3AF71E5E46EA9CE81D4D496ED5A85E232A677F078"
+      "8DDDA81560B2708FCB2A917280939BC26ED0026434EB37650D8596332B34F78C"
     ],
-    "lastUpdated": "2026-12-21T08:47:57.7300747Z"
+    "lastUpdated": "2026-12-28T08:38:53.3744554Z",
+    "manifestHash": "EF0CC2CD1A7FE750E5701B2D1D89B3DDEFD2FB56E52E58715EF9D8EFB0709952"
   },
   "OpenHV.OpenHV": {
     "description": "",
