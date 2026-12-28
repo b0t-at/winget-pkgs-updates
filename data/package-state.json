@@ -127,8 +127,8 @@
   },
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
-      "version": "0.2.3",
-      "checkedAt": "2026-12-27T00:34:45.1666833Z"
+      "checkedAt": "2026-12-28T00:35:08.977846Z",
+      "version": "0.2.3"
     }
   },
   "AdGuard.AdGuardHome": {
@@ -2286,8 +2286,8 @@
     "description": "",
     "state": "VALIDATION_PASSED",
     "openPr": {
-      "version": "1.0.1",
-      "checkedAt": "2026-12-27T00:34:55.4796397Z"
+      "checkedAt": "2026-12-28T00:35:16.4850151Z",
+      "version": "1.0.1"
     }
   },
   "Dweymouth.Supersonic": {
@@ -3817,7 +3817,11 @@
       "61964A5021B07DEE76DC1AE81DDD17EF713D3C89AC766777A6EAC3838BF4A41B",
       "2D93E27CD97BC1B3A3B664CE2C5266158803F7E6445130586F86C34A9D40FDB1"
     ],
-    "manifestHash": "B323AE2D1C6B9D2FFF556FC261B142AF6E953D22CB971B6C4293760B277E55CC"
+    "manifestHash": "B323AE2D1C6B9D2FFF556FC261B142AF6E953D22CB971B6C4293760B277E55CC",
+    "openPr": {
+      "checkedAt": "2026-12-28T00:34:32.5085341Z",
+      "version": "0.18.2"
+    }
   },
   "Hiddify.Next": {
     "manifestHash": "A4BC06E17DC45BF87A765AC86996BCC39E8146B2882AAB2144B33BCF3DE26CA4",
