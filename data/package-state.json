@@ -3930,15 +3930,15 @@
     "validationCount": 1
   },
   "holland-built.Bloxsmith": {
-    "installerHashes": [
-      "ADEFE333653B4318D5D8F09DD962824C2C8BB12F653418BB1E45EC2FF18B8658"
-    ],
-    "lastUpdated": "2026-12-27T08:38:11.6765721Z",
-    "version": "3.269.1",
-    "state": "VALIDATION_PASSED",
     "validationCount": 1,
+    "installerHashes": [
+      "994D5D8025742A007D464CC53F85923EE3CE2D80E2B667B0BF9FA5E94634592B"
+    ],
+    "lastUpdated": "2026-12-28T13:17:30.2563189Z",
+    "state": "VALIDATION_PASSED",
+    "version": "3.271.0",
     "description": "",
-    "manifestHash": "A8E8DF3DD73B804ED78C4555372B004C17D2FAD78C373A4C2EAB58CA98F89C70"
+    "manifestHash": "43F0216B2240EC076D9BEBFB40DF6C5B0C6E78BB8C55CA081CC8A769E3F7E7D2"
   },
   "HongMinhee.Gukhanmun": {
     "state": "VALIDATION_PASSED",
@@ -7607,15 +7607,15 @@
     }
   },
   "raskell-io.hx": {
-    "manifestHash": "7A6B3258D9AC1BFCD7138A5381C0D5532128D506CB52BD9407786A7B15A4B185",
-    "version": "0.9.2",
-    "state": "VALIDATION_PASSED",
-    "lastUpdated": "2026-09-16T16:50:00.1763589Z",
-    "description": "",
     "validationCount": 1,
     "installerHashes": [
-      "D32F09AC43286516FF699F3D427643A66FCBB2F56F09EA23588C48A1D002D7ED"
-    ]
+      "00CC7B94394174EA41C50B56507D61175FE30DBADF7BBF4C138507B315167052"
+    ],
+    "lastUpdated": "2026-12-28T13:17:30.2259636Z",
+    "state": "VALIDATION_PASSED",
+    "version": "0.12.0",
+    "description": "",
+    "manifestHash": "8F24F9E2060D59FB3176A5581E2A4A452F4924DDC08061E4993B7DADFE4B9CC3"
   },
   "ReactOS.RosBE": {
     "version": "20261015",
@@ -9354,15 +9354,15 @@
     "lastUpdated": "2026-12-17T04:35:48.3924648Z"
   },
   "Thurbeen.thurbox": {
-    "version": "3.46.2",
-    "manifestHash": "95B5EE06BBE98E2C255F35D4CF606FAEB05584498EFFD815BA098F9B2E8A9E52",
+    "validationCount": 1,
     "installerHashes": [
-      "616C58BDD15A5BAB485EBF8B1C92E3304B1BC0814C323786F03CF72A184F9DCE"
+      "C9BB89678AF2BE3232905DF8CAFCE1FA028C808700420DB36EF2D4566558621E"
     ],
-    "lastUpdated": "2026-12-28T04:50:59.2095576Z",
-    "description": "",
+    "lastUpdated": "2026-12-28T13:17:30.1921739Z",
     "state": "VALIDATION_PASSED",
-    "validationCount": 1
+    "version": "3.46.3",
+    "description": "",
+    "manifestHash": "18A7DAA312ADEB32BDCFB02482390AD1CF793BF377DDE460C2337DD6F76C4F13"
   },
   "timminator.VideOCR.CPU": {
     "state": "VALIDATION_PASSED",
