@@ -145,7 +145,7 @@
     "manifestHash": "5FA30AADCB5083C2ADDFD5C04DD8992CA5A311F5FA9ABB22E5E325FF069C79FF",
     "openPr": {
       "version": "1.0.3",
-      "checkedAt": "2026-12-27T20:13:22.7906494Z"
+      "checkedAt": "2026-12-28T20:13:24.5090837Z"
     }
   },
   "AdGuard.dnsproxy": {
@@ -159,7 +159,11 @@
     "manifestHash": "36876BEA66E41C56DCCB14AC85426A1F1437F23E232CDBC556BA150B7ECB61BB",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "0.87.2"
+    "version": "0.87.2",
+    "openPr": {
+      "version": "0.87.2",
+      "checkedAt": "2026-12-28T20:13:24.9116383Z"
+    }
   },
   "AES256Afro.VideoKidnapper": {
     "lastUpdated": "2026-12-26T08:28:00.1205951Z",
@@ -2926,8 +2930,8 @@
     "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
     "description": "",
     "openPr": {
-      "version": "0.5.42",
-      "checkedAt": "2026-12-24T20:13:37.7368647Z"
+      "version": "0.5.43",
+      "checkedAt": "2026-12-28T20:13:28.7706071Z"
     }
   },
   "FlyByWireSimulations.FlyByWireSimulationsInstaller": {
@@ -3478,7 +3482,7 @@
     ],
     "openPr": {
       "version": "37.1",
-      "checkedAt": "2026-12-27T20:13:28.1286516Z"
+      "checkedAt": "2026-12-28T20:13:29.8653144Z"
     }
   },
   "goplus.xgo": {
@@ -4389,7 +4393,11 @@
     "description": "",
     "lastUpdated": "2026-11-06T16:57:30.2879263Z",
     "version": "8.1.3-2",
-    "validationCount": 1
+    "validationCount": 1,
+    "openPr": {
+      "version": "8.1.4-1",
+      "checkedAt": "2026-12-28T20:13:32.4740971Z"
+    }
   },
   "Jellyfin.Server": {
     "state": "VALIDATION_PASSED",
@@ -4642,7 +4650,7 @@
     "version": "18.1.1",
     "openPr": {
       "version": "18.2.1",
-      "checkedAt": "2026-12-27T20:13:29.2530693Z"
+      "checkedAt": "2026-12-28T20:13:32.8430671Z"
     }
   },
   "KellyBrazil.jc": {
@@ -6812,8 +6820,8 @@
     "description": "",
     "state": "VALIDATION_FAILED",
     "openPr": {
-      "checkedAt": "2026-12-22T16:15:48.7674173Z",
-      "version": "1.13.13"
+      "version": "1.13.14",
+      "checkedAt": "2026-12-28T20:13:33.7333734Z"
     }
   },
   "OpenWhispr.OpenWhispr": {
@@ -8912,7 +8920,7 @@
     "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
     "openPr": {
       "version": "1.30.0",
-      "checkedAt": "2026-12-27T20:13:32.3421653Z"
+      "checkedAt": "2026-12-28T20:13:35.0910994Z"
     }
   },
   "SuperRadCompany.Microsandbox": {
