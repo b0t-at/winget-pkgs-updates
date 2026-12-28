@@ -4,8 +4,8 @@ BeforeAll {
     function New-Job([string] $Name, [string] $Conclusion) {
         [PSCustomObject]@{ name = $Name; conclusion = $Conclusion }
     }
-    function New-Run([string] $Conclusion, [int] $HoursAgo, [string] $Event = 'schedule') {
-        [PSCustomObject]@{ conclusion = $Conclusion; event = $Event; created_at = $now.AddHours(-$HoursAgo).UtcDateTime; html_url = "run-$HoursAgo" }
+    function New-Run([string] $Conclusion, [int] $HoursAgo, [string] $Trigger = 'schedule') {
+        [PSCustomObject]@{ conclusion = $Conclusion; event = $Trigger; created_at = $now.AddHours(-$HoursAgo).UtcDateTime; html_url = "run-$HoursAgo" }
     }
     $now = [DateTimeOffset] '2026-12-28T12:00:00Z'
 }
