@@ -23,6 +23,7 @@ jobs:
   close:
     name: close pull requests
     runs-on: ubuntu-latest
+    environment: Production
     steps:
       - name: Process pull requests
         env:

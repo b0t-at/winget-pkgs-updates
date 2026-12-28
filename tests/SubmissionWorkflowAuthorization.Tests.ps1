@@ -50,22 +50,6 @@ if ($probeAction -match '(?im)-Method\s+(Post|Put|Patch|Delete)\b') {
     throw 'The upstream read probe must not perform writes.'
 }
 
-$validateAndSubmitActionPath = Join-Path $repositoryRoot '.github/actions/validate-and-submit/action.yml'
-$validateAndSubmitAction = Get-Content -LiteralPath $validateAndSubmitActionPath -Raw
-$compositeContentValidationMatch = Assert-Match `
-    -Actual $validateAndSubmitAction `
-    -Pattern '(?ms)^    - name: Validate manifest content\r?\n(?<step>.*?)(?=^    - |\z)' `
-    -Message 'The validate-and-submit action does not contain its content-validation step.'
-$compositeContentValidationStep = $compositeContentValidationMatch.Groups['step'].Value
-Assert-Match `
-    -Actual $compositeContentValidationStep `
-    -Pattern '(?m)^        WINGET_PKGS_GITHUB_TOKEN: \$\{\{\s*inputs\.github-token\s*\}\}\s*$' `
-    -Message 'The validate-and-submit action must use its supplied PAT for content validation.' | Out-Null
-Assert-Match `
-    -Actual $compositeContentValidationStep `
-    -Pattern '(?m)^        GITHUB_TOKEN: \$\{\{\s*github\.token\s*\}\}\s*$' `
-    -Message 'The validate-and-submit action must retain the workflow token as the content-validation fallback.' | Out-Null
-
 foreach ($workflowRelativePath in $workflowPaths) {
     $workflowPath = Join-Path $repositoryRoot $workflowRelativePath
     $workflowName = Split-Path -Leaf $workflowPath
@@ -97,12 +81,8 @@ foreach ($workflowRelativePath in $workflowPaths) {
     $contentValidationStep = $contentValidationStepMatch.Groups['step'].Value
     Assert-Match `
         -Actual $contentValidationStep `
-        -Pattern '(?m)^          WINGET_PKGS_GITHUB_TOKEN: \$\{\{\s*secrets\.WINGET_PAT\s*\}\}\s*$' `
-        -Message "$workflowName must prefer WINGET_PAT for published-manifest validation." | Out-Null
-    Assert-Match `
-        -Actual $contentValidationStep `
         -Pattern '(?m)^          GITHUB_TOKEN: \$\{\{\s*github\.token\s*\}\}\s*$' `
-        -Message "$workflowName must retain the workflow token as the content-validation fallback." | Out-Null
+        -Message "$workflowName must read published manifests with the workflow token on the self-hosted runner." | Out-Null
 
     $submitMatch = Assert-Match `
         -Actual $workflow `
@@ -177,15 +157,29 @@ foreach ($workflowRelativePath in $workflowPaths) {
         throw "$workflowName must probe the Actions token separately before generation and submission."
     }
 
-    # The check-updates precheck job in github-releases workflows adds a third
-    # WINGET_PAT read-token assignment on top of generation and submission.
-    $expectedPrimaryReadTokenCount = if ($workflow -match '(?m)^  check-updates:') { 3 } else { 2 }
-    $primaryReadTokenAssignments = [regex]::Matches(
-        $workflow,
-        '(?m)^          WINGET_UPSTREAM_READ_TOKEN: \$\{\{\s*secrets\.WINGET_PAT\s*\}\}\s*$'
-    )
-    if ($primaryReadTokenAssignments.Count -ne $expectedPrimaryReadTokenCount) {
-        throw "$workflowName must pass the classic WINGET_PAT as the primary upstream read token in each generation, submission, and (where present) precheck step; expected $expectedPrimaryReadTokenCount assignments but found $($primaryReadTokenAssignments.Count)."
+    # Generation and the check-updates precheck only read, so they prefer the
+    # scope-less read token. Only the submission step may demand the PAT itself.
+    $expectedReadOnlyCount = if ($workflow -match '(?m)^  check-updates:') { 2 } else { 1 }
+    foreach ($variable in @('GITHUB_TOKEN', 'WINGET_UPSTREAM_READ_TOKEN')) {
+        $readOnlyAssignments = [regex]::Matches(
+            $workflow,
+            "(?m)^          ${variable}: \$\{\{\s*secrets\.WINGET_PUBLIC_READ_TOKEN \|\| secrets\.WINGET_PAT\s*\}\}\s*$"
+        )
+        if ($readOnlyAssignments.Count -ne $expectedReadOnlyCount) {
+            throw "$workflowName must prefer the read-only token for $variable outside submission; expected $expectedReadOnlyCount assignments but found $($readOnlyAssignments.Count)."
+        }
+
+        $patAssignments = [regex]::Matches($workflow, "(?m)^          ${variable}: \$\{\{\s*secrets\.WINGET_PAT\s*\}\}\s*$")
+        if ($patAssignments.Count -ne 1) {
+            throw "$workflowName must pass WINGET_PAT as $variable only to the submission step, found $($patAssignments.Count) assignments."
+        }
+    }
+
+    # Everything the self-hosted runner produces is untrusted: submit the
+    # artifact recorded before validation, never one uploaded by it.
+    $artifactIdDownloads = [regex]::Matches($workflow, '(?m)^          artifact-ids: \$\{\{ matrix\.artifactId \}\}\s*$')
+    if ($artifactIdDownloads.Count -ne 2) {
+        throw "$workflowName must validate and submit the same generated artifact by ID."
     }
 
     $generateReadTokenAssignments = [regex]::Matches(
@@ -204,18 +198,12 @@ foreach ($workflowRelativePath in $workflowPaths) {
         throw "$workflowName must use the submission probe result only as the upstream read fallback token, with the documented optional fallback."
     }
 
-    foreach ($stepName in @('Generate manifest', 'Submit PR')) {
-        $stepMatch = Assert-Match `
+    $submitStep = (Assert-Match `
             -Actual $workflow `
-            -Pattern "(?ms)^      - name: $stepName\r?\n(?<step>.*?)(?=^      - |\z)" `
-            -Message "$workflowName does not contain the $stepName step."
-        $step = $stepMatch.Groups['step'].Value
-        if ($step -notmatch '(?m)^          GITHUB_TOKEN: \$\{\{\s*secrets\.WINGET_PAT\s*\}\}\s*$') {
-            throw "$workflowName must retain WINGET_PAT for $stepName."
-        }
-        if ($step -match '(?m)^          GITHUB_TOKEN: \$\{\{\s*github\.token\s*\}\}\s*$') {
-            throw "$workflowName must not replace the fork submission token with the Actions token in $stepName."
-        }
+            -Pattern '(?ms)^      - name: Submit PR\r?\n(?<step>.*?)(?=^      - |\z)' `
+            -Message "$workflowName does not contain the Submit PR step.").Groups['step'].Value
+    if ($submitStep -notmatch '(?m)^          GITHUB_TOKEN: \$\{\{\s*secrets\.WINGET_PAT\s*\}\}\s*$') {
+        throw "$workflowName must submit with WINGET_PAT."
     }
 }
 

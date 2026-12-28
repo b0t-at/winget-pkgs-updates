@@ -21,6 +21,7 @@ jobs:
   record-winmatsch-feedback:
     name: Record WinMatsch feedback
     runs-on: ubuntu-latest
+    environment: Production
     permissions:
       contents: read
     outputs:
@@ -36,7 +37,7 @@ jobs:
         shell: pwsh
         env:
           GH_TOKEN: ${{ secrets.WINGET_PAT }}
-          WINMATSCH_TOKEN: ${{ secrets.WINGET_PAT }}
+          GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}
           WINMATSCH_FEEDBACK_RETENTION_DAYS: 30
         run: |
           try {
@@ -67,8 +68,7 @@ jobs:
               --branch-prefix winget-autosubmit/ `
               --schedule-pending `
               --yes `
-              --interaction never `
-              --token $env:WINMATSCH_TOKEN
+              --interaction never
             $exitCode = $LASTEXITCODE
             if ($exitCode -ne 0) {
               Write-Warning "WinMatsch feedback recording failed with exit code $exitCode; skipping feedback artifact upload."
@@ -134,6 +134,7 @@ jobs:
   sweep:
     name: Sweep superseded upstream PRs
     runs-on: ubuntu-latest
+    environment: Production
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

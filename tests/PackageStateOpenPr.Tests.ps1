@@ -53,6 +53,14 @@ try {
     Set-PackageStateOpenPr -StateFilePath $stateFile -PackageIdentifier 'Vendor.New' -Clear
     Assert-Equal '' "$(Get-PackageState -StateFilePath $stateFile -PackageIdentifier 'Vendor.New')" 'marker-only entry is removed on clear'
 
+    # Validation failure holds expire, so runner outages cannot block a version forever.
+    1..3 | ForEach-Object {
+        Set-PackageState -StateFilePath $stateFile -PackageIdentifier 'Vendor.Failed' -Version '1.0.0' -ManifestHash 'hash1' -InstallerHashes @('abc') -State 'VALIDATION_FAILED'
+    }
+    $skipArguments = @{ StateFilePath = $stateFile; PackageIdentifier = 'Vendor.Failed'; Version = '1.0.0'; ManifestHash = 'hash1' }
+    Assert-Equal $true (Test-PackageStateSkip @skipArguments) 'three recent failures hold the version'
+    Assert-Equal $false (Test-PackageStateSkip @skipArguments -RetryAfterDays 0) 'an expired hold is validated again'
+
     # 5) Clearing a non-existent marker is a silent no-op.
     $before = Get-Content -Path $stateFile -Raw
     Set-PackageStateOpenPr -StateFilePath $stateFile -PackageIdentifier 'Vendor.Ghost' -Clear

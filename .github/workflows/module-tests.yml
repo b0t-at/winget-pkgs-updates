@@ -3,26 +3,26 @@ name: Module tests
 on:
   pull_request:
     paths:
-      - ".github/workflows/module-tests.yml"
       - "modules/WingetMaintainerModule/**"
       - "tests/**"
+      - "scripts/**"
       # Configuration inputs validated by GitHubReleaseMonitoringConfiguration.Tests.ps1:
       # a config-only PR must not bypass the stream-config and sidecar-consistency guards.
       - "github-releases-monitored.yml"
       - ".github/workflows-data/**"
       - ".github/workflows-templates/**"
-      - ".github/workflows/update-github-packages-*.yml"
+      - ".github/workflows/**"
   push:
     branches:
       - main
     paths:
-      - ".github/workflows/module-tests.yml"
       - "modules/WingetMaintainerModule/**"
       - "tests/**"
+      - "scripts/**"
       - "github-releases-monitored.yml"
       - ".github/workflows-data/**"
       - ".github/workflows-templates/**"
-      - ".github/workflows/update-github-packages-*.yml"
+      - ".github/workflows/**"
 
 permissions:
   contents: read
@@ -36,7 +36,6 @@ jobs:
         shell: pwsh
         env:
           ACTIONS_TOKEN_PROBE: ${{ github.token }}
-          WINGET_PAT_PROBE: ${{ secrets.WINGET_PAT }}
         run: |
           # Read-only diagnostic: reports HTTP status codes per credential for the
           # exact upstream endpoints the submission flow reads. Never fails the
@@ -49,7 +48,6 @@ jobs:
           $credentials = [ordered]@{
             'anonymous'    = $null
             'github.token' = $env:ACTIONS_TOKEN_PROBE
-            'WINGET_PAT'   = $env:WINGET_PAT_PROBE
           }
           $lines = @('| Credential | Endpoint | Status |', '| --- | --- | --- |')
           foreach ($credential in $credentials.GetEnumerator()) {
@@ -117,6 +115,12 @@ jobs:
             Write-Host "::notice::Committed sidecars differ from github-releases-monitored.yml; Orchestrate GH Packages regenerates them after merge.`n$($drift -join "`n")"
           }
 
+      # Prints the actual hash of a download that does not match its pin.
+      - name: Verify pinned tool downloads
+        if: matrix.os == 'ubuntu-latest'
+        shell: pwsh
+        run: ./scripts/Update-PinnedTools.ps1
+
       - name: Run regression tests
         shell: pwsh
         run: |
@@ -144,7 +148,9 @@ jobs:
           $pesterConfig = New-PesterConfiguration
           $pesterConfig.Run.Path = @(
             './tests/Submit-WingetPackage.Tests.ps1',
-            './tests/Install-WinMatsch.Tests.ps1',
+            './tests/PinnedTool.Tests.ps1',
+            './tests/SandboxResult.Tests.ps1',
+            './tests/WorkflowSecrets.Tests.ps1',
             './tests/Test-SubmitFinalValidation.Tests.ps1',
             './tests/ForkBranchSubmission.Tests.ps1',
             './tests/Test-ExistingPRs.Tests.ps1',

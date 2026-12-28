@@ -9,21 +9,14 @@ permissions:
 jobs:
   get-prs:
     name: "Get Open PRs"
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: ubuntu-latest
     env:
-      WINGET_PKGS_FORK_REPO: ${{vars.WINGET_PKGS_FORK_REPO}}
-      GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}
-      GH_TOKEN: ${{ secrets.WINGET_PAT }}
+      GH_TOKEN: ${{ github.token }}
     timeout-minutes: 5
     outputs:
       pr-numbers: ${{ steps.list-prs.outputs.prs }}
       pr-count: ${{ steps.list-prs.outputs.count }}
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
       - name: List Open PRs
         id: list-prs
         shell: pwsh          
@@ -194,6 +187,7 @@ jobs:
           # Don't fail the step yet - we want to upload logs first
           exit 0
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           MATRIX_PR_NUMBER: ${{ matrix.pr-number }}
           STEPS_GET_MANIFEST_OUTPUTS_MANIFESTURL: ${{ steps.get-manifest.outputs.manifesturl }}
       
@@ -224,6 +218,10 @@ jobs:
           Write-Host "LOG SUMMARY" -ForegroundColor Cyan
           Write-Host "========================================" -ForegroundColor Cyan
           
+          # The installer controls these logs; do not run workflow commands from them
+          $resumeToken = [guid]::NewGuid().ToString('N')
+          Write-Host "::stop-commands::$resumeToken"
+
           if (Test-Path $logsDir) {
             $logFiles = Get-ChildItem -Path $logsDir -Recurse -File
             
@@ -249,6 +247,8 @@ jobs:
           } else {
             Write-Host "Logs directory not found: $logsDir" -ForegroundColor Yellow
           }
+
+          Write-Host "::${resumeToken}::"
           
           Write-Host "========================================`n" -ForegroundColor Cyan
       

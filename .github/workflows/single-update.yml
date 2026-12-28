@@ -37,15 +37,15 @@ on:
 #  schedule:
 #    - cron:  '3 12 * * *' # every 4 hours
 
-permissions: 
-  contents: write
-  pull-requests: write
+permissions:
+  contents: read
 
 jobs:
   komac-update:
     name: ${{ inputs.identifier }} -s ${{ inputs.submit }} 
 #    if:  ${{ inputs.submit }} 
     runs-on: windows-2025
+    environment: Production
 
     steps:
       - name: Checkout

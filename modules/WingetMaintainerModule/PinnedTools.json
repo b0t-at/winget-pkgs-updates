@@ -1,0 +1,45 @@
+{
+  "winmatsch": {
+    "version": "0.9.3",
+    "assets": {
+      "win-x64": {
+        "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-win-x64.exe",
+        "sha256": ""
+      },
+      "linux-x64": {
+        "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-linux-x64",
+        "sha256": ""
+      },
+      "linux-arm64": {
+        "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-linux-arm64",
+        "sha256": ""
+      },
+      "osx-x64": {
+        "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-osx-x64",
+        "sha256": ""
+      },
+      "osx-arm64": {
+        "url": "https://winmatsch.oneinfra.de/v0.9.3/winmatsch-v0.9.3-osx-arm64",
+        "sha256": ""
+      }
+    }
+  },
+  "komac": {
+    "version": "2.17.2",
+    "assets": {
+      "win-x64": {
+        "url": "https://github.com/russellbanks/Komac/releases/download/v2.17.2/komac-2.17.2-x86_64-pc-windows-msvc.exe",
+        "sha256": ""
+      }
+    }
+  },
+  "wingetcreate": {
+    "version": "1.28.1.0",
+    "assets": {
+      "win-x64": {
+        "url": "https://github.com/microsoft/winget-create/releases/download/v1.28.1.0/wingetcreate.exe",
+        "sha256": "63D980BA79E97042395BD6EB5992C2DB9E01E9E7A8A22958A95C288F27310413"
+      }
+    }
+  }
+}

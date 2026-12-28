@@ -2,17 +2,28 @@ name: Cleanup Branches
 on:
   workflow_dispatch:
   schedule:
-    - cron:  '3 12 * * *'
+    - cron: '3 12 * * *'
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   komac-cleanup:
-       name: cleanup branches
-       runs-on: ubuntu-latest
-       steps:
-       - name: Run Komac
-         uses: b0t-at/run-komac@e5e74ed265cc67a27ce04c428255c40e549ade59
-         with:
-            args: 'cleanup --token=${{ secrets.WINGET_PAT }}'
-            custom-fork-owner: damn-good-b0t
+    name: cleanup branches
+    runs-on: windows-2025
+    environment: Production
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Run Komac
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}
+          KOMAC_FORK_OWNER: damn-good-b0t
+        run: |
+          Import-Module ./modules/WingetMaintainerModule/WingetMaintainerModule.psd1
+          Install-Komac
+          komac cleanup --all

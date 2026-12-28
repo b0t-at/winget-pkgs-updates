@@ -17,4 +17,5 @@ if ($Version -eq $null) {
 }
 $prMessage = "Update Hash for package $PackageId version $Version"
 Install-WingetCreate
-.\wingetcreate.exe update $PackageId -v $Version ($Submit -eq $true ? "-s" : $null ) --prtitle $prMessage -t $gitToken
+$env:WINGET_CREATE_GITHUB_TOKEN = $gitToken
+wingetcreate update $PackageId -v $Version ($Submit -eq $true ? "-s" : $null ) --prtitle $prMessage

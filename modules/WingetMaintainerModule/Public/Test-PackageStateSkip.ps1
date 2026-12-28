@@ -6,7 +6,8 @@ function Test-PackageStateSkip {
     .DESCRIPTION
         Returns $true if the package has the same version and manifestHash with state VALIDATION_FAILED
         and validationCount >= MaxFailures. Returns $false otherwise (new version, different manifest,
-        previously passed, or fewer failures than threshold).
+        previously passed, or fewer failures than threshold). The hold expires after RetryAfterDays, so
+        that failures caused by the runner rather than the package do not block a version forever.
 
     .PARAMETER StateFilePath
         Path to the package-state.json file.
@@ -22,6 +23,9 @@ function Test-PackageStateSkip {
 
     .PARAMETER MaxFailures
         Maximum number of failures before skipping. Default is 3.
+
+    .PARAMETER RetryAfterDays
+        Days after the last failure when the package is validated again. Default is 7.
 
     .OUTPUTS
         [bool] $true if the package should be skipped, $false otherwise.
@@ -42,7 +46,10 @@ function Test-PackageStateSkip {
         [string] $ManifestHash,
 
         [Parameter(Mandatory = $false)]
-        [int] $MaxFailures = 3
+        [int] $MaxFailures = 3,
+
+        [Parameter(Mandatory = $false)]
+        [int] $RetryAfterDays = 7
     )
 
     $entry = Get-PackageState -StateFilePath $StateFilePath -PackageIdentifier $PackageIdentifier
@@ -63,9 +70,15 @@ function Test-PackageStateSkip {
         return $false
     }
 
-    if ([int]$entry.validationCount -ge $MaxFailures) {
+    if ([int]$entry.validationCount -lt $MaxFailures) {
+        return $false
+    }
+
+    $lastFailure = [datetime]::MinValue
+    $dateStyles = [System.Globalization.DateTimeStyles]::AdjustToUniversal -bor [System.Globalization.DateTimeStyles]::AssumeUniversal
+    if (-not [datetime]::TryParse([string] $entry.lastUpdated, [cultureinfo]::InvariantCulture, $dateStyles, [ref] $lastFailure)) {
         return $true
     }
 
-    return $false
+    return $lastFailure -gt [datetime]::UtcNow.AddDays(-$RetryAfterDays)
 }

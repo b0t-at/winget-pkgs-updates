@@ -354,7 +354,7 @@ function Submit-WingetPackage {
                 }
                 else {
                     Install-WingetCreate
-                    $wingetCreatePath = (Resolve-Path -LiteralPath '.\wingetcreate.exe').Path
+                    $wingetCreatePath = (Get-Command 'wingetcreate').Definition
                 }
 
                 Write-Host "--> Running: wingetcreate submit" -ForegroundColor White

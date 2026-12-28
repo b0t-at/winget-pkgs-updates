@@ -16,6 +16,7 @@ jobs:
   check-monitored-config:
     name: Check monitored package URLs
     runs-on: ubuntu-latest
+    environment: Production
     concurrency:
       group: package-state-write
       cancel-in-progress: false
@@ -31,8 +32,8 @@ jobs:
         id: check
         shell: pwsh
         env:
-          GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}
-          WINGET_UPSTREAM_READ_TOKEN: ${{ secrets.WINGET_PAT }}
+          GITHUB_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT }}
+          WINGET_UPSTREAM_READ_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT }}
           MONITORED_PACKAGES_FILE: .github/workflows-data/update-github-packages-1-z.packages.json
         run: ./scripts/Test-MonitoredPackageAssets.ps1
 
