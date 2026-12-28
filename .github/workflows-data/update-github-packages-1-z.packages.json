@@ -5120,7 +5120,7 @@
   {
     "id": "zevnda.SteamGameIdler",
     "repo": "zevnda/steam-game-idler",
-    "url": "https://github.com/zevnda/steam-game-idler/releases/download/{VERSION}/Steam.Game.Idler_{VERSION}_x64-setup.exe"
+    "url": "https://github.com/zevnda/steam-game-idler/releases/download/{VERSION}/Steam.Game.Idler_{VERSION}_Windows_x64-setup.exe"
   },
   {
     "id": "Zidoro.Pomatez",
