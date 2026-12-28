@@ -87,8 +87,8 @@ function Send-NtfyNotification {
     # Normalize URL (remove trailing slash)
     $NtfyUrl = $NtfyUrl.TrimEnd('/')
 
-    # Build the endpoint URL
-    $endpoint = "$NtfyUrl/$Topic"
+    # JSON messages go to the server root; the topic is part of the body.
+    $endpoint = "$NtfyUrl/"
 
     # Build the request body
     $body = @{

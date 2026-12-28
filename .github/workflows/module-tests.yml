@@ -1,28 +1,14 @@
 name: Module tests
 
+# No path filters: every change is tested. State commits carry [skip ci].
 on:
   pull_request:
-    paths:
-      - "modules/WingetMaintainerModule/**"
-      - "tests/**"
-      - "scripts/**"
-      # Configuration inputs validated by GitHubReleaseMonitoringConfiguration.Tests.ps1:
-      # a config-only PR must not bypass the stream-config and sidecar-consistency guards.
-      - "github-releases-monitored.yml"
-      - ".github/workflows-data/**"
-      - ".github/workflows-templates/**"
-      - ".github/workflows/**"
   push:
     branches:
       - main
-    paths:
-      - "modules/WingetMaintainerModule/**"
-      - "tests/**"
-      - "scripts/**"
-      - "github-releases-monitored.yml"
-      - ".github/workflows-data/**"
-      - ".github/workflows-templates/**"
-      - ".github/workflows/**"
+  schedule:
+    - cron: "27 3 * * *" # daily, finds breakage that no commit caused
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -101,19 +87,28 @@ jobs:
         with:
           python-version: '3.x'
 
-      # The sidecars are regenerated from github-releases-monitored.yml by the
-      # Orchestrate GH Packages workflow after merge, so PRs only need to edit
-      # the yml. Render them here so the tests validate what will be generated.
-      - name: Render generated package workflows
+      # The workflow must match its template. The sidecar may lag behind the yml
+      # in a pull request, because Orchestrate GH Packages regenerates it after
+      # the merge; on the daily run a stale sidecar means that this did not work.
+      - name: Check generated package workflows
         shell: pwsh
         run: |
           pip install --quiet pyyaml
           python scripts/orchestrate_gh-packages.py
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          $drift = git status --porcelain -- .github/workflows/update-github-packages-*.yml .github/workflows-data/update-github-packages-*.packages.json
-          if ($drift) {
-            Write-Host "::notice::Committed sidecars differ from github-releases-monitored.yml; Orchestrate GH Packages regenerates them after merge.`n$($drift -join "`n")"
+
+          git diff --exit-code -- .github/workflows
+          if ($LASTEXITCODE -ne 0 -or (git status --porcelain -- .github/workflows)) {
+            Write-Host '::error::Generated workflows differ from .github/workflows-templates. Edit the template, run scripts/orchestrate_gh-packages.py and commit both.'
+            exit 1
           }
+
+          if (git status --porcelain -- .github/workflows-data) {
+            $level = $env:GITHUB_EVENT_NAME -eq 'schedule' ? 'error' : 'notice'
+            Write-Host "::${level}::The committed package list differs from github-releases-monitored.yml. Orchestrate GH Packages regenerates it after a merge."
+            if ($level -eq 'error') { exit 1 }
+          }
+          exit 0
 
       # Prints the actual hash of a download that does not match its pin.
       - name: Verify pinned tool downloads
@@ -123,41 +118,42 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: ./scripts/Update-PinnedTools.ps1
 
-      - name: Run regression tests
+      - name: Run tests
+        shell: pwsh
+        run: ./tests/Invoke-Tests.ps1
+
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Run PSScriptAnalyzer
         shell: pwsh
         run: |
-          ./tests/Save-PackageState.Tests.ps1
-          ./tests/Save-WinMatschFeedbackState.Tests.ps1
-          ./tests/Remove-StaleWinMatschFeedback.Tests.ps1
-          ./tests/PackageStateOpenPr.Tests.ps1
-          ./tests/PackageStateConfigHealth.Tests.ps1
-          ./tests/SelectGitHubPackagesNeedingUpdate.Tests.ps1
-          ./tests/SelectPackagesNeedingUpdateScript.Tests.ps1
-          ./tests/TestMonitoredPackageAssets.Tests.ps1
-          ./tests/MonitoredPackageRenameRepairs.Tests.ps1
-          ./tests/Get-LatestGHVersionTag.Tests.ps1
-          ./tests/TestGeneratedInstallerArchitecture.Tests.ps1
-          ./tests/Update-WingetPackage.Tests.ps1
-          ./tests/GitHubApiCache.Tests.ps1
-          ./tests/SubmissionWorkflowAuthorization.Tests.ps1
-          ./tests/GitHubReleaseMonitoringConfiguration.Tests.ps1
-          ./tests/Test-SubmittedManifestArtifacts.Tests.ps1
-          ./tests/Test-SubmittedManifestSnapshot.Tests.ps1
-          ./tests/Test-ManifestContent.Tests.ps1
-          ./tests/Test-ManifestPolicyGuards.Tests.ps1
-          ./tests/WingetPrSupersession.Tests.ps1
-          ./tests/WingetUpstreamPrPolicy.Tests.ps1
-          $pesterConfig = New-PesterConfiguration
-          $pesterConfig.Run.Path = @(
-            './tests/Submit-WingetPackage.Tests.ps1',
-            './tests/PinnedTool.Tests.ps1',
-            './tests/SandboxResult.Tests.ps1',
-            './tests/WorkflowSecrets.Tests.ps1',
-            './tests/Test-SubmitFinalValidation.Tests.ps1',
-            './tests/ForkBranchSubmission.Tests.ps1',
-            './tests/Test-ExistingPRs.Tests.ps1',
-            './tests/Test-ManifestRemoteReads.Tests.ps1',
-            './tests/VersionNormalization.Tests.ps1'
-          )
-          $pesterConfig.Run.Exit = $true
-          Invoke-Pester -Configuration $pesterConfig
+          $findings = foreach ($folder in 'modules', 'scripts', 'tests') {
+            $arguments = @{ Path = $folder; Recurse = $true; Settings = '.github/PSScriptAnalyzerSettings.psd1' }
+            # The rule does not see that Pester shares BeforeAll variables with tests.
+            if ($folder -eq 'tests') { $arguments.ExcludeRule = 'PSUseDeclaredVarsMoreThanAssignments' }
+            Invoke-ScriptAnalyzer @arguments
+          }
+          foreach ($finding in $findings) {
+            $file = [IO.Path]::GetRelativePath($PWD, $finding.ScriptPath)
+            Write-Host "::error file=$file,line=$($finding.Line)::$($finding.RuleName): $($finding.Message)"
+          }
+          if ($findings) { exit 1 }
+
+      - name: Run actionlint
+        if: ${{ !cancelled() }}
+        env:
+          ACTIONLINT_VERSION: 1.7.12
+          ACTIONLINT_SHA256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
+        run: |
+          archive="$RUNNER_TEMP/actionlint.tar.gz"
+          curl -sSfL --retry 3 -o "$archive" "https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}/actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz"
+          echo "$ACTIONLINT_SHA256  $archive" | sha256sum --check --quiet
+          tar -xzf "$archive" -C "$RUNNER_TEMP" actionlint
+          "$RUNNER_TEMP/actionlint"

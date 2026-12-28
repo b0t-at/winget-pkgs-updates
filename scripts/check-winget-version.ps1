@@ -316,7 +316,6 @@ try {
     
     # Process installer files
     $packageData = @{}
-    $fileCount = 0
     $totalFiles = $installerFiles.Count
     
     # Set up progress bar parameters
@@ -370,7 +369,6 @@ try {
 
     # Process installer files
     $uniqueData = @{}
-    $uniqueDataCount = 0
     $totaluniqueIds = $uniquePackageIds.Count
     
     # Set up progress bar parameters
@@ -525,7 +523,7 @@ try {
         Write-Progress -Activity "Processing results" -Status ("$counter" + "/" + "$totalcount Complete.") -PercentComplete ([math]::Min(100, [math]::Round(($counter / $totalcount) * 100)))
         Write-Host "PackageId: $($result.PackageId), CurrentVersion: $($result.CurrentVersion), LatestVersion: $($result.LatestVersion), GitHubUrl: $($result.GitHubUrl), InstallerUrl: $($result.InstallerUrl), ManifestPath: $($result.ManifestPath)"
         # if .\scripts\Add-GitHubPackage.ps1 has exit code 404 then add it to $NotFound
-        $scriptresult = .\scripts\Add-GitHubPackage.ps1 -PackageId $result.PackageId
+        .\scripts\Add-GitHubPackage.ps1 -PackageId $result.PackageId
         if ($LASTEXITCODE -eq 404) {
             $NotFound += $result
             #exit 0

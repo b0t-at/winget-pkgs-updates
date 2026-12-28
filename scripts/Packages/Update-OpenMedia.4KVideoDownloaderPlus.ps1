@@ -3,7 +3,6 @@ $PackageName = $versionParts[1]
 
 $ProductName = ($PackageName -replace '4K', '').Trim().ToLower()
 
-$versionPattern = "$($ProductName)_(\d+\.\d+\.\d+\.\d+)_windows_(x86|x64)"
 $URLFilter = "$($ProductName)_windows"
 
 # Download the webpage

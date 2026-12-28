@@ -1,0 +1,6 @@
+paths:
+  .github/workflows/*.yml:
+    ignore:
+      # "$/path" runs an action of this repository at the workflow's commit.
+      # actionlint 1.7.12 does not know this syntax yet.
+      - 'specifying action "\$/\.github/actions/[^"]+" in invalid format'

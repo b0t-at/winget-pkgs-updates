@@ -170,7 +170,7 @@ function Get-PackageManifestFiles {
                 }
             }
             catch {
-                # Write-Warning "    [Get-PackageManifestFiles] Error processing $manifestFile: $($_.Exception.Message), skipping."
+                Write-Verbose "    [Get-PackageManifestFiles] Error processing ${manifestFile}: $($_.Exception.Message), skipping."
             }
         }
         # Write-Host "    [Get-PackageManifestFiles] Found installer manifests for $PackageIdentifier: $($validManifests -join ', ')"

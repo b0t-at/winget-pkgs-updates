@@ -60,8 +60,8 @@ with the previously published manifest.
 the generated sidecar `.github/workflows-data/update-github-packages-*.packages.json`.
 PRs only need to edit the yml: the **Orchestrate GH Packages** workflow
 regenerates the sidecar on every push to `main`, and the **Module tests**
-workflow renders it before running the tests (stale committed sidecars only
-produce a notice). To regenerate locally:
+workflow renders it before running the tests (in a pull request, stale
+committed sidecars only produce a notice). To regenerate locally:
 
 ```powershell
 pip install pyyaml
@@ -123,6 +123,24 @@ does not start with the pinned number.
   `modules/WingetMaintainerModule/PinnedTools.json`. To move to the latest
   release, run `./scripts/Update-PinnedTools.ps1 -Tool winmatsch` and commit the
   result.
+
+## Tests and alerts
+
+- **Tests:** `./tests/Invoke-Tests.ps1` runs every `tests/*.Tests.ps1` file
+  with Pester 5. CI runs it on every pull request, every push to `main` and
+  daily, next to PSScriptAnalyzer, actionlint and zizmor.
+- **`update-github-packages-1-z.yml` is generated.** Edit
+  `.github/workflows-templates/github-releases.yml`, run
+  `python scripts/orchestrate_gh-packages.py` and commit both; CI fails when
+  they differ.
+- **A red update run means that the pipeline is broken:** a shared job failed,
+  every submission failed, or at least three packages were generated or
+  validated and all of them failed. Single failed packages leave the run green
+  and are listed in its **Run health** summary.
+- **Alerts:** **Pipeline alerts** checks the workflows on `main` every hour. It
+  opens one issue when a workflow fails or stops succeeding, and closes it after
+  recovery. Watch the repository to be notified. With the repository variables
+  `NTFY_URL` and `NTFY_TOPIC` set, it also sends an ntfy message.
 
 ## End-to-end installer analysis
 

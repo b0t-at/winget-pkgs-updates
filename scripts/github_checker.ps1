@@ -226,8 +226,8 @@ function Extract-ManifestPathsFromIssues {
         Write-Host "`nProcessing Issue #$($issue.number): $($issue.title)"
         # parse manifest paths from issue body
         $body = $issue.body
-        $matches = [regex]::Matches($body, $manifestRegex)
-        foreach ($match in $matches[0]) {
+        $manifestMatches = [regex]::Matches($body, $manifestRegex)
+        foreach ($match in $manifestMatches[0]) {
             $filePath = [system.uri]::UnescapeDataString($match.Value)
             Write-Host "    Found manifest file: $filePath"
             #[void]$allManifestPaths.Add($filePath)
@@ -290,7 +290,6 @@ if ($MyInvocation.MyCommand.CommandType -eq 'ExternalScript') {
     }
 }
 
-$HashIssuesWithoutInPr = $HashIssues | Where-Object { $_.isInPR -eq $false }
 
 
 ### Replace body of PRs with "resolves: #$issueId"

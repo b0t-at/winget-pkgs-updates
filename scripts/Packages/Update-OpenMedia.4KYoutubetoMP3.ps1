@@ -3,7 +3,6 @@ $PackageName = $versionParts[1]
 
 $ProductName = ($PackageName -replace '4K', '').Trim().ToLower()
 
-$versionPattern = "$($ProductName)_(\d+\.\d+\.\d+\.\d+)"
 $URLFilter = "$($ProductName)_windows"
 
 # Download the webpage
@@ -16,7 +15,6 @@ $FilteredLinks = $WebsiteLinks | Where-Object { $_.Id -match $URLFilter }
 
 Write-Host "Filtered Links: $($FilteredLinks.href)"
 
-$versions = $FilteredLinks.outerHTML | Select-String -Pattern $versionPattern -AllMatches | ForEach-Object { $_.Matches } | ForEach-Object { $_.Groups[1].Value }
 
 
 $latestVersionUrl = $FilteredLinks | ForEach-Object { ($_.href -replace '\?.*', '') }

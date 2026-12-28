@@ -20,10 +20,10 @@ function get-yamlSorted {
     # Regex pattern to capture each YAML item block.
     # It uses multiline mode so that it captures from a line starting with "- id:" up until the next occurrence or end of file.
     $pattern = '(?s)(^\s*- id:.*?)(?=^\s*- id:|\z)'
-    $matches = [regex]::Matches($content, $pattern, [System.Text.RegularExpressions.RegexOptions]::Multiline)
+    $packageMatches = [regex]::Matches($content, $pattern, [System.Text.RegularExpressions.RegexOptions]::Multiline)
 
     # Extract each block and trim it.
-    $blocks = foreach ($match in $matches) {
+    $blocks = foreach ($match in $packageMatches) {
         $match.Groups[1].Value.TrimEnd()
     }
 
