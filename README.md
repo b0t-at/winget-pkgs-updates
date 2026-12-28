@@ -107,6 +107,23 @@ Numeric-stream identifiers (`OpenJS.Electron.41`) must pin their stream with a
 `tagPattern`; generation additionally fails closed when the resolved version
 does not start with the pinned number.
 
+## Security model
+
+- **Sandbox validation** shares two folders with Windows Sandbox: the manifest
+  and WinGet packages (read-only) and the logs (writable). The package fails
+  when `winget install` fails or the sandbox does not finish within 15 minutes.
+  After three failures the same manifest is held for 7 days, then retried.
+- **Self-hosted jobs get no secrets.** They only decide whether a package
+  passed; the submitted manifest is the artifact generated before they ran.
+- **Secrets** belong in the `Production` environment, restricted to `main`.
+  `WINGET_PAT` submits and syncs the fork. The optional
+  `WINGET_PUBLIC_READ_TOKEN` (a classic token without scopes) replaces it in
+  jobs that only read. `tests/WorkflowSecrets.Tests.ps1` enforces both rules.
+- **WinMatsch, Komac and wingetcreate** are pinned by version and SHA-256 in
+  `modules/WingetMaintainerModule/PinnedTools.json`. To move to the latest
+  release, run `./scripts/Update-PinnedTools.ps1 -Tool winmatsch` and commit the
+  result.
+
 ## End-to-end installer analysis
 
 `scripts/analyze/Invoke-InstallerE2E.ps1` answers "what would our pipeline do

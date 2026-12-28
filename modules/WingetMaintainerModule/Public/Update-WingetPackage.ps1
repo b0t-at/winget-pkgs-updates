@@ -348,8 +348,6 @@ function Update-WingetPackage {
                         $winmatschArgs += "--override-pack"
                         $winmatschArgs += $ResolvedWinMatschOverridePack
                     }
-                    $winmatschArgs += "--token"
-                    $winmatschArgs += $gitToken
                     $winmatschArgs += "--output"
                     $winmatschArgs += "$ManifestOutPath"
 
@@ -361,8 +359,8 @@ function Update-WingetPackage {
                         $winmatschArgs += $resultJsonPath
                     }
 
-                    $displayArgs = $winmatschArgs | ForEach-Object { if ($_ -eq $gitToken) { '***' } else { $_ } }
-                    Write-Host "Running: winmatsch $($displayArgs -join ' ')"
+                    # The token is read from GITHUB_TOKEN; arguments are visible to other processes.
+                    Write-Host "Running: winmatsch $($winmatschArgs -join ' ')"
                     & winmatsch @winmatschArgs 2>&1 | Tee-Object -Variable generatorOutput | Out-Host
 
                     $generatorResult = Read-WinMatschResult -Path $resultJsonPath
@@ -385,13 +383,10 @@ function Update-WingetPackage {
                         $komacArgs += "--resolves"
                         $komacArgs += $resolves
                     }
-                    $komacArgs += "-t"
-                    $komacArgs += $gitToken
                     $komacArgs += "--output"
                     $komacArgs += "$ManifestOutPath"
 
-                    $displayArgs = $komacArgs | ForEach-Object { if ($_ -eq $gitToken) { '***' } else { $_ } }
-                    Write-Host "Running: komac $($displayArgs -join ' ')"
+                    Write-Host "Running: komac $($komacArgs -join ' ')"
                     & komac @komacArgs 2>&1 | Tee-Object -Variable generatorOutput | Out-Host
                 }
                 "WinGetCreate" {
@@ -400,7 +395,8 @@ function Update-WingetPackage {
                     }
                     Install-WingetCreate
                     # Always generate locally (no -s flag)
-                    .\wingetcreate.exe update $wingetPackage -v $Latest.Version -u $RequestedInstallerValues --prtitle $prMessage -t $gitToken -o $ManifestOutPath 2>&1 |
+                    $env:WINGET_CREATE_GITHUB_TOKEN = $gitToken
+                    wingetcreate update $wingetPackage -v $Latest.Version -u $RequestedInstallerValues --prtitle $prMessage -o $ManifestOutPath 2>&1 |
                         Tee-Object -Variable generatorOutput | Out-Host
                 }
                 default {
@@ -423,6 +419,9 @@ function Update-WingetPackage {
                         $generatorErrorCode = $Matches['Code']
                     }
                 }
+
+                # A line break would start a new entry in GITHUB_OUTPUT.
+                $generatorError = "$generatorError" -replace '\s*[\r\n]+\s*', ' '
 
                 if ($EffectiveWith -eq 'WinMatsch' -and $generatorErrorCode -eq 'WF_UPSTREAM_VERDICT') {
                     $result.Reason = "BlockedByUpstreamVerdict"

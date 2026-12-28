@@ -20,6 +20,7 @@ jobs:
   sync:
     name: Sync fork with upstream
     runs-on: ubuntu-latest
+    environment: Production
     timeout-minutes: 10
     steps:
       - name: Sync default branch

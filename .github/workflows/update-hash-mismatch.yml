@@ -40,6 +40,7 @@ jobs:
   hash-update:
     name: Hash update ${{ inputs.identifier }} ${{ inputs.version }} -s ${{ inputs.submit }} 
     runs-on: windows-2025
+    environment: Production
 
     steps:
       - name: Checkout

@@ -31,6 +31,7 @@ jobs:
   script:
     name: ${{ inputs.packageId }}
     runs-on: windows-2025
+    environment: Production
     env:
       GH_TOKEN: ${{ github.token }}
       GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}

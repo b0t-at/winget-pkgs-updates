@@ -5,6 +5,8 @@
 #  2 = Unable to kill a running process
 #  3 = WinGet is not installed
 #  4 = Manifest validation error
+#  5 = Test data folder could not be cleaned
+#  6 = Installation in the sandbox failed or did not complete
 ###
 
 [CmdletBinding()]
@@ -23,13 +25,6 @@ Param(
     # Script
     [Parameter(Position = 1, HelpMessage = 'The script to run in the Sandbox.')]
     [ScriptBlock] $Script,
-    # MapFolder
-    [Parameter(HelpMessage = 'The folder to map in the Sandbox.')]
-    [ValidateScript({
-            if (-Not (Test-Path -Path $_ -PathType Container)) { throw "$_ is not a folder." }
-            return $true
-        })]
-    [String] $MapFolder = $pwd,
     # WinGetVersion
     [Parameter(HelpMessage = 'The version of WinGet to use')]
     [string] $WinGetVersion,
@@ -48,6 +43,7 @@ Param(
 )
 
 . (Join-Path $PSScriptRoot 'GitHubApiCache.ps1')
+. (Join-Path $PSScriptRoot 'SandboxResult.ps1')
 
 Write-Host "Running Test-Manifest-Sandbox"
 
@@ -120,11 +116,6 @@ enum DependencySources {
 $ProgressPreference = 'SilentlyContinue'
 $ErrorActionPreference = 'Stop' # This gets overridden most places, but is set explicitly here to help catch errors
 if ($PSBoundParameters.Keys -notcontains 'InformationAction') { $InformationPreference = 'Continue' } # If the user didn't explicitly set an InformationAction, Override their preference
-if ($PSBoundParameters.Keys -contains 'WarningAction') {
-    $script:OnMappedFolderWarning = $PSBoundParameters.WarningAction
-} else {
-    $script:OnMappedFolderWarning = 'Continue'
-}
 $script:UseNuGetForMicrosoftUIXaml = $false
 $script:ScriptName = 'SandboxTest'
 $script:AppInstallerPFN = 'Microsoft.DesktopAppInstaller_8wekyb3d8bbwe'
@@ -161,14 +152,16 @@ $releaseCacheRoot = if (![string]::IsNullOrWhiteSpace($env:RUNNER_TOOL_CACHE)) {
 }
 $script:ReleasesCacheFolder = Join-Path -Path $releaseCacheRoot -ChildPath 'winget-pkgs-updates\github-api'
 $script:TestDataFolder = Join-Path -Path $script:AppInstallerDataFolder -ChildPath $script:ScriptName
-$script:PrimaryMappedFolder = (Resolve-Path -Path $MapFolder).Path
+# Only these two folders are shared with the sandbox: the input read-only, the logs writable.
+$script:InputFolder = Join-Path -Path $script:TestDataFolder -ChildPath 'Input'
+$script:LogsFolder = Join-Path -Path $script:TestDataFolder -ChildPath 'Logs'
 $script:ConfigurationFile = Join-Path -Path $script:TestDataFolder -ChildPath "$script:ScriptName.wsb"
 
 # Sandbox Settings
-$script:SandboxDesktopFolder = 'C:\Users\WDAGUtilityAccount\Desktop'
-$script:SandboxWorkingDirectory = Join-Path -Path $script:SandboxDesktopFolder -ChildPath $($script:PrimaryMappedFolder | Split-Path -Leaf)
-$script:SandboxTestDataFolder = Join-Path -Path $script:SandboxDesktopFolder -ChildPath $($script:TestDataFolder | Split-Path -Leaf)
-$script:SandboxBootstrapFile = Join-Path -Path $script:SandboxTestDataFolder -ChildPath "$script:ScriptName.ps1"
+$script:SandboxInputFolder = 'C:\SandboxInput'
+$script:SandboxLogsFolder = 'C:\SandboxLogs'
+$script:SandboxWorkingDirectory = 'C:\SandboxTest'
+$script:SandboxBootstrapFile = Join-Path -Path $script:SandboxInputFolder -ChildPath "$script:ScriptName.ps1"
 $script:HostGeoID = (Get-WinHomeLocation).GeoID
 
 # Misc
@@ -642,7 +635,9 @@ try {
 }
 
 # Create the paths if they don't exist
-if (!(Initialize-Folder $script:TestDataFolder)) { throw 'Could not create folder for mapping files into the sandbox' }
+foreach ($folder in @($script:InputFolder, $script:LogsFolder)) {
+    if (!(Initialize-Folder $folder)) { throw 'Could not create folder for mapping files into the sandbox' }
+}
 if (!(Initialize-Folder $script:DependenciesCacheFolder)) { throw 'Could not create folder for caching dependencies' }
 
 # Set Experimental Features to be Enabled, If requested
@@ -654,16 +649,16 @@ if ($EnableExperimentalFeatures) {
     }
 }
 
-# Copy Files to the TestDataFolder that will be mapped into sandbox
-Write-Verbose "Copying assets into $script:TestDataFolder"
-if ($Manifest) { Copy-Item -Path $Manifest -Destination $script:TestDataFolder -Recurse -ErrorAction SilentlyContinue }
-$script:SandboxWinGetSettings | ConvertTo-Json | Out-File -FilePath (Join-Path -Path $script:TestDataFolder -ChildPath 'settings.json') -Encoding ascii
-foreach ($dependency in $script:AppInstallerDependencies) { Copy-Item -Path $dependency.SaveTo -Destination $script:TestDataFolder -ErrorAction SilentlyContinue }
+# Copy files to the input folder that will be mapped into the sandbox
+Write-Verbose "Copying assets into $script:InputFolder"
+if ($Manifest) { Copy-Item -Path $Manifest -Destination $script:InputFolder -Recurse -ErrorAction SilentlyContinue }
+$script:SandboxWinGetSettings | ConvertTo-Json | Out-File -FilePath (Join-Path -Path $script:InputFolder -ChildPath 'settings.json') -Encoding ascii
+foreach ($dependency in $script:AppInstallerDependencies) { Copy-Item -Path $dependency.SaveTo -Destination $script:InputFolder -ErrorAction SilentlyContinue }
 
 # Create a script file from the script parameter
 if (-Not [String]::IsNullOrWhiteSpace($Script)) {
     Write-Verbose "Creating script file from 'Script' argument"
-    $Script | Out-File -Path (Join-Path $script:TestDataFolder -ChildPath 'BoundParameterScript.ps1')
+    $Script | Out-File -Path (Join-Path $script:InputFolder -ChildPath 'BoundParameterScript.ps1')
 }
 
 # Create the bootstrapping script
@@ -688,7 +683,9 @@ function Get-ARPTable {
         Select-Object DisplayName, DisplayVersion, Publisher, @{N='ProductCode'; E={`$_.PSChildName}}, @{N='Scope'; E={if(`$_.PSDrive.Name -eq 'HKCU') {'User'} else {'Machine'}}}
 }
 
-Push-Location $($script:SandboxTestDataFolder)
+# The input is mapped read-only, so unpack and install from a copy inside the sandbox
+Copy-Item -Path '$($script:SandboxInputFolder)' -Destination '$($script:SandboxWorkingDirectory)' -Recurse
+Push-Location '$($script:SandboxWorkingDirectory)'
 Write-Host @'
 --> Installing WinGet
 '@
@@ -743,11 +740,7 @@ if (`$manifestFolder) {
 
 `"@
     
-    # Create logs folder
-    `$LogsFolder = Join-Path `$pwd 'Logs'
-    if (-not (Test-Path `$LogsFolder)) {
-        New-Item -ItemType Directory -Path `$LogsFolder -Force | Out-Null
-    }
+    `$LogsFolder = '$($script:SandboxLogsFolder)'
     
     # Capture ARP entries before installation
     `$originalARP = Get-ARPTable
@@ -755,6 +748,8 @@ if (`$manifestFolder) {
     `$originalARP | ConvertTo-Json | Out-File -FilePath (Join-Path `$LogsFolder 'ARP_Before.json') -Encoding utf8
     
     winget install -m `$manifestFolder --accept-package-agreements --verbose-logs --ignore-local-archive-malware-scan --dependency-source winget $WinGetOptions
+    `$installExitCode = `$LASTEXITCODE
+    Write-Host "winget install exited with code `$installExitCode"
 
     Write-Host @'
 
@@ -795,8 +790,11 @@ if (`$manifestFolder) {
 
 --> Creating completion marker
 '@
-    # Create a FINISHED file to signal completion
-    'COMPLETED' | Out-File -FilePath (Join-Path `$LogsFolder 'FINISHED') -Encoding utf8
+    # Create a FINISHED file to signal completion and report the result. The host closes
+    # the sandbox as soon as the file exists, so it must appear with its content.
+    `$pendingMarker = Join-Path `$LogsFolder 'FINISHED.tmp'
+    "INSTALL_EXIT_CODE=`$installExitCode" | Out-File -FilePath `$pendingMarker -Encoding utf8
+    Move-Item -Path `$pendingMarker -Destination (Join-Path `$LogsFolder 'FINISHED')
     Write-Host "Installation and logging complete. You can now close the sandbox."
 }
 
@@ -813,7 +811,7 @@ if (`$BoundParameterScript) {
 }
 
 Pop-Location
-"@ | Out-File -FilePath $(Join-Path -Path $script:TestDataFolder -ChildPath "$script:ScriptName.ps1")
+"@ | Out-File -FilePath $(Join-Path -Path $script:InputFolder -ChildPath "$script:ScriptName.ps1")
 
 # Create the WSB file
 # Although this could be done using the native XML processor, it's easier to just write the content directly as a string
@@ -821,32 +819,33 @@ Write-Verbose 'Creating WSB file for launching the sandbox'
 @"
 <Configuration>
   <Networking>Enable</Networking>
+  <ClipboardRedirection>Disable</ClipboardRedirection>
+  <PrinterRedirection>Disable</PrinterRedirection>
+  <AudioInput>Disable</AudioInput>
+  <VideoInput>Disable</VideoInput>
   <MappedFolders>
     <MappedFolder>
-      <HostFolder>$($script:TestDataFolder)</HostFolder>
+      <HostFolder>$($script:InputFolder)</HostFolder>
+      <SandboxFolder>$($script:SandboxInputFolder)</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
     </MappedFolder>
     <MappedFolder>
-      <HostFolder>$($script:PrimaryMappedFolder)</HostFolder>
+      <HostFolder>$($script:LogsFolder)</HostFolder>
+      <SandboxFolder>$($script:SandboxLogsFolder)</SandboxFolder>
+      <ReadOnly>false</ReadOnly>
     </MappedFolder>
   </MappedFolders>
   <LogonCommand>
-  <Command>PowerShell Start-Process PowerShell -WindowStyle Maximized -WorkingDirectory '$($script:SandboxWorkingDirectory)' -ArgumentList '-ExecutionPolicy Bypass -NoExit -NoLogo -File $($script:SandboxBootstrapFile)'</Command>
+  <Command>PowerShell Start-Process PowerShell -WindowStyle Maximized -WorkingDirectory '$($script:SandboxInputFolder)' -ArgumentList '-ExecutionPolicy Bypass -NoExit -NoLogo -File $($script:SandboxBootstrapFile)'</Command>
   </LogonCommand>
 </Configuration>
 "@ | Out-File -FilePath $script:ConfigurationFile
 
-if ($script:PrimaryMappedFolder -notmatch 'winget-pkgs') {
-    Write-Warning @"
-The mapped folder does not appear to be within the winget-pkgs repository path.
-This will give read-and-write access to $($script:PrimaryMappedFolder) within the sandbox
-"@ -WarningAction $script:OnMappedFolderWarning
-}
-
 Write-Information @"
 --> Starting Windows Sandbox, and:
     - Mounting the following directories:
-      - $($script:TestDataFolder) as read-and-write
-      - $($script:PrimaryMappedFolder) as read-and-write
+      - $($script:InputFolder) as read-only
+      - $($script:LogsFolder) as read-and-write
     - Installing WinGet
     - Configuring Winget
 "@
@@ -875,7 +874,7 @@ Start-Sleep -Seconds 5
 
 # Wait for sandbox to complete with timeout
 Write-Information "--> Waiting for sandbox installation to complete..."
-$LogsFolder = Join-Path $script:TestDataFolder 'Logs'
+$LogsFolder = $script:LogsFolder
 $FinishedFile = Join-Path $LogsFolder 'FINISHED'
 $TimeoutSeconds = 900 # 15 minutes
 $ElapsedSeconds = 0
@@ -885,9 +884,12 @@ $isCiEnvironment = ($env:CI -eq 'true') -or ($env:GITHUB_ACTIONS -eq 'true') -or
 $canPrompt = [Environment]::UserInteractive -and -not [Console]::IsInputRedirected -and -not $isCiEnvironment
 $keepSandboxOpenEffective = $KeepSandboxOpen.IsPresent -or $canPrompt
 
+# Without a manifest nothing reports completion; the sandbox is opened for manual use
+if (-not $Manifest) { Invoke-CleanExit -ExitCode 0 }
+
 $sandboxCompleted = $false
 while ($ElapsedSeconds -lt $TimeoutSeconds) {
-    if ((Test-Path $LogsFolder) -and (Test-Path $FinishedFile)) {
+    if (Test-Path -LiteralPath $FinishedFile) {
         Write-Information "--> Sandbox installation completed successfully"
         $sandboxCompleted = $true
 
@@ -936,22 +938,43 @@ This could mean:
   2. The sandbox was closed before the installation completed
   3. An error occurred during the installation process
 
-Logs folder: $(if (Test-Path $LogsFolder) { 'EXISTS' } else { 'NOT FOUND' })
-Finished marker: $(if (Test-Path $FinishedFile) { 'EXISTS' } else { 'NOT FOUND' })
+Partial logs: $LogsFolder
 "@
-}
 
-# Call Test-Sandbox-Installation to analyze the results
-if ($sandboxCompleted -or (Test-Path $LogsFolder)) {
-    Write-Information "--> Analyzing sandbox installation results"
-    $TestInstallationScript = Join-Path (Split-Path -Parent $PSCommandPath) 'Invoke-SandboxLogValidation.ps1'
-    if (Test-Path $TestInstallationScript) {
-        & $TestInstallationScript -LogFolder $LogsFolder
-    } else {
-        Write-Warning "Invoke-SandboxLogValidation.ps1 not found at: $TestInstallationScript"
+    # Stop the installer before its output is read
+    if (-not $keepSandboxOpenEffective) {
+        Stop-NamedProcess -ProcessName 'WindowsSandboxClient'
+        Stop-NamedProcess -ProcessName 'WindowsSandboxRemoteSession'
+        Start-Sleep -Seconds 20 # Allow time for the sandbox to close gracefully
     }
-} else {
-    Write-Warning "Cannot analyze results - logs folder not found at: $LogsFolder"
 }
 
+$removedLinks = @(Remove-SandboxLogLinks -LogsFolder $LogsFolder)
+
+# The report prints text that the installer controls, so keep the runner from
+# interpreting any of it as workflow commands.
+$resumeToken = [guid]::NewGuid().ToString('N')
+if ($env:GITHUB_ACTIONS -eq 'true') { Write-Host "::stop-commands::$resumeToken" }
+try {
+    & (Join-Path $PSScriptRoot 'Invoke-SandboxLogValidation.ps1') -LogFolder $LogsFolder
+}
+catch {
+    Write-Warning "Could not analyze the sandbox logs: $($_.Exception.Message)"
+}
+finally {
+    if ($env:GITHUB_ACTIONS -eq 'true') { Write-Host "::${resumeToken}::" }
+}
+
+$installResult = Get-SandboxInstallResult -LogsFolder $LogsFolder
+if ($removedLinks.Count -gt 0) {
+    $installResult.Passed = $false
+    $installResult.Reason = "The installer left $($removedLinks.Count) link(s) in the logs folder."
+}
+
+if (-not $installResult.Passed) {
+    Write-Error "Sandbox validation failed: $($installResult.Reason)" -ErrorAction Continue
+    Invoke-CleanExit -ExitCode 6
+}
+
+Write-Host "Sandbox validation passed: $($installResult.Reason)"
 Invoke-CleanExit -ExitCode 0

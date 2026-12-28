@@ -6,37 +6,34 @@ on:
         description: "Package Identifier"
         required: false
   schedule:
-    - cron:  '0 17 * * *'
+    - cron: '0 17 * * *'
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
-  komac-remove-dead-matrix:
-    name: remove dead versions (matrix)
-    runs-on: ubuntu-latest
-    if: ${{ !github.event.inputs.PackageIdentifier }}
+  komac-remove-dead:
+    name: remove dead versions
+    runs-on: windows-2025
+    environment: Production
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - id: "Google.Chrome.Canary"
-          - id: "Deezer.Deezer"
-          - id: "glueckkanja.KONNEKT"
+        id: ${{ inputs.PackageIdentifier && fromJSON(format('[{0}]', toJSON(inputs.PackageIdentifier))) || fromJSON('["Google.Chrome.Canary", "Deezer.Deezer", "glueckkanja.KONNEKT"]') }}
 
     steps:
-      - name: Run Komac
-        uses: b0t-at/run-komac@e5e74ed265cc67a27ce04c428255c40e549ade59
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          args: 'remove-dead-versions --auto --token=${{ secrets.WINGET_PAT }} ${{ matrix.id }}'
-          custom-fork-owner: damn-good-b0t
+          persist-credentials: false
 
-  komac-remove-dead-manual:
-    name: remove dead versions (manual)
-    runs-on: ubuntu-latest
-    if: github.event.inputs.PackageIdentifier
-    steps:
       - name: Run Komac
-        uses: b0t-at/run-komac@e5e74ed265cc67a27ce04c428255c40e549ade59
-        with:
-          args: 'remove-dead-versions --auto --token=${{ secrets.WINGET_PAT }} ${{ github.event.inputs.PackageIdentifier }}'
-          custom-fork-owner: damn-good-b0t
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}
+          KOMAC_FORK_OWNER: damn-good-b0t
+          PACKAGE_IDENTIFIER: ${{ matrix.id }}
+        run: |
+          Import-Module ./modules/WingetMaintainerModule/WingetMaintainerModule.psd1
+          Install-Komac
+          komac remove-dead-versions --auto $env:PACKAGE_IDENTIFIER
