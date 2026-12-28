@@ -38,7 +38,7 @@ Write-Host "[WinGet Log Files]" -ForegroundColor Green
 Write-Host "------------------" -ForegroundColor Green
 $WinGetLogsPath = Join-Path $LogFolder 'WinGetLogs'
 if (Test-Path $WinGetLogsPath) {
-    $logFiles = Get-ChildItem -Path $WinGetLogsPath -Recurse -File
+    $logFiles = @(Get-ChildItem -Path $WinGetLogsPath -Recurse -File)
     if ($logFiles.Count -gt 0) {
         Write-Host "Found $($logFiles.Count) log file(s):`n"
         foreach ($logFile in $logFiles) {
@@ -62,7 +62,7 @@ $arpFiles = @('ARP_Before.csv', 'ARP_After.csv', 'ARP_Differences.csv')
 foreach ($arpFile in $arpFiles) {
     $arpPath = Join-Path $LogFolder $arpFile
     if (Test-Path $arpPath) {
-        $entries = Import-Csv -Path $arpPath
+        $entries = @(Import-Csv -Path $arpPath)
         Write-Host "`n  $arpFile - $($entries.Count) entries" -ForegroundColor Yellow
     } else {
         Write-Host "`n  $arpFile - NOT FOUND" -ForegroundColor Red
@@ -74,7 +74,7 @@ Write-Host "`n`n[Installation Results]" -ForegroundColor Green
 Write-Host "----------------------" -ForegroundColor Green
 $arpDiffPath = Join-Path $LogFolder 'ARP_Differences.csv'
 if (Test-Path $arpDiffPath) {
-    $differences = Import-Csv -Path $arpDiffPath
+    $differences = @(Import-Csv -Path $arpDiffPath)
     if ($differences.Count -gt 0) {
         Write-Host "`nDetected $($differences.Count) new ARP entry/entries:`n" -ForegroundColor Cyan
         $differences | Format-Table DisplayName, DisplayVersion, Publisher, Scope -AutoSize
