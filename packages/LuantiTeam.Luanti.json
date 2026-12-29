@@ -7,5 +7,9 @@
   "validationCount": 1,
   "state": "VALIDATION_PASSED",
   "manifestHash": "B5953C3B8552BFDA043AA63053747F1A39ECDA26A3B7B56A26174961AF62E355",
-  "lastUpdated": "2026-12-01T20:52:14.0728056Z"
+  "lastUpdated": "2026-12-01T20:52:14.0728056Z",
+  "openPr": {
+    "version": "5.18.1",
+    "checkedAt": "2026-12-29T23:14:45.9873610Z"
+  }
 }
