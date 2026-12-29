@@ -92,6 +92,9 @@ function Get-LatestGHVersionTag {
         else {
             'was marked latest'
         }
-        throw "No release tag found for repo $Repo : none of the newest $releaseWindow releases $selection. Check the entry in github-releases-monitored.yml (tagPattern/pre-release) or whether the stream has ended upstream."
+        $exception = [System.Exception]::new("No release tag found for repo $Repo : none of the newest $releaseWindow releases $selection. Check the entry in github-releases-monitored.yml (tagPattern/pre-release) or whether the stream has ended upstream.")
+        # Update-WingetPackage reports this as the reason of the stop.
+        $exception.Data['StepReason'] = 'NoReleaseFound'
+        throw $exception
     }
 }

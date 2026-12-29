@@ -122,6 +122,13 @@ The update precheck additionally skips `ChannelCooldown` packages: identifiers
 ending in `.Nightly`, `.Beta`, `.Preview`, `.PreRelease` or `.Canary` run at
 most once every 3 days, regardless of the previous run's verdict.
 
+It also skips `Held` packages, whose last attempt stopped at a WinMatsch
+question, a rejection, an existing pull request or published version, or found
+no matching release. The summary of each run lists them. They are tried again
+after 7 days, for a new version, or when their list entry changes. To retry one
+earlier, remove `hold` from its file on the
+[`state` branch](ARCHITECTURE.md#state).
+
 Numeric-stream identifiers (`OpenJS.Electron.41`) must pin their stream with a
 `tagPattern`; generation additionally fails closed when the resolved version
 does not start with the pinned number.

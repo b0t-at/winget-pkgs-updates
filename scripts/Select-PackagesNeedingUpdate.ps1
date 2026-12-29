@@ -53,7 +53,16 @@ try {
         -Packages $packages `
         -StatePath $statePath `
         -ConfigHealthBlocks $configHealthBlocks
-    $include = @($result.Include | ForEach-Object { $_.Package })
+    $include = @(foreach ($entry in $result.Include) {
+        $package = $entry.Package
+        if ($entry.PSObject.Properties['Version']) {
+            # If the package stops for a known reason, Save-GenerationHold.ps1
+            # stores these values, so that the next runs can recognize the case.
+            $precheck = [ordered]@{ version = [string]$entry.Version; entryHash = Get-PackageEntryHash $package }
+            $package = $package | Select-Object -Property *, @{ Name = 'precheck'; Expression = { $precheck } }
+        }
+        $package
+    })
     $skipped = @($result.Skipped)
 
     $skippedGroups = @($skipped | Group-Object -Property Reason)
@@ -102,6 +111,27 @@ if ($healthBlocked.Count -gt 0) {
     if (-not [string]::IsNullOrWhiteSpace($env:GITHUB_STEP_SUMMARY)) {
         $summaryText | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append
     }
+}
+
+# Held packages do not run, so their earlier results would otherwise be invisible.
+$held = @($skipped | Where-Object { $_.Reason -eq 'Held' } | Sort-Object HoldReason, { $_.Package.id })
+if ($held.Count -gt 0 -and $env:GITHUB_STEP_SUMMARY) {
+    $summary = @(
+        "## Held packages ($($held.Count))"
+        ''
+        'The last attempt at this version stopped for a known reason. Each package is tried again after 7 days, for a new version, or when its entry in the package list changes.'
+        ''
+        '| Package | Version | Reason | Detail | Since (UTC) |'
+        '| --- | --- | --- | --- | --- |'
+    )
+    foreach ($entry in $held) {
+        $cells = $entry.Package.id, $entry.Version, $entry.HoldReason, $entry.Detail, $entry.HeldAt | ForEach-Object {
+            $text = ("$_" -replace '\s*[\r\n]+\s*', ' ').Replace('|', '\|')
+            if ($text) { $text } else { '-' }
+        }
+        $summary += "| $($cells -join ' | ') |"
+    }
+    $summary -join "`n" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append
 }
 
 # GitHub rejects matrices with more than 256 jobs, and a scheduled run should stay

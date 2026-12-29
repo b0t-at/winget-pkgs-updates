@@ -146,6 +146,39 @@ function Get-WingetPrecheckErroredAlias {
     }
 }
 
+function Get-WingetPrecheckRelease {
+    <#
+    .SYNOPSIS
+        Picks the release a package follows from its GraphQL response, or $null
+        when the repository has no matching stable release.
+    #>
+    param(
+        [Parameter(Mandatory = $true)] $Package,
+        [Parameter()] $Repository
+    )
+
+    $tagPattern = Get-WingetPrecheckPackageField -Package $Package -Name 'tagPattern'
+    if ([string]::IsNullOrWhiteSpace($tagPattern)) {
+        # latestRelease already excludes drafts and prereleases, matching the
+        # full job's isLatest selection.
+        return Get-WingetGraphQlFieldValue -InputObject $Repository -Name 'latestRelease'
+    }
+
+    $releasesValue = Get-WingetGraphQlFieldValue -InputObject (Get-WingetGraphQlFieldValue -InputObject $Repository -Name 'releases') -Name 'nodes'
+    $releaseNodes = if ($null -eq $releasesValue) { @() } else { @($releasesValue) }
+    # Same selection as Get-LatestGHVersionTag: stable releases whose tag
+    # matches the pattern, newest publish date first.
+    return $releaseNodes |
+        Where-Object {
+            $null -ne $_ -and
+            -not [bool](Get-WingetGraphQlFieldValue -InputObject $_ -Name 'isDraft') -and
+            -not [bool](Get-WingetGraphQlFieldValue -InputObject $_ -Name 'isPrerelease') -and
+            "$(Get-WingetGraphQlFieldValue -InputObject $_ -Name 'tagName')" -match $tagPattern
+        } |
+        Sort-Object -Property @{ Expression = { ConvertTo-WingetSortableTimestamp (Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt') } } -Descending |
+        Select-Object -First 1
+}
+
 function Resolve-WingetPrecheckReleaseVersion {
     <#
     .SYNOPSIS
@@ -166,33 +199,9 @@ function Resolve-WingetPrecheckReleaseVersion {
     )
 
     $url = Get-WingetPrecheckPackageField -Package $Package -Name 'url'
-    $tagPattern = Get-WingetPrecheckPackageField -Package $Package -Name 'tagPattern'
     $versionSource = Get-WingetPrecheckPackageField -Package $Package -Name 'versionSource'
 
-    $release = $null
-    if (-not [string]::IsNullOrWhiteSpace($tagPattern)) {
-        $releasesValue = Get-WingetGraphQlFieldValue -InputObject (Get-WingetGraphQlFieldValue -InputObject $Repository -Name 'releases') -Name 'nodes'
-        $releaseNodes = if ($null -eq $releasesValue) { @() } else { @($releasesValue) }
-        # Same selection as Get-LatestGHVersionTag: stable releases whose tag
-        # matches the pattern, newest publish date first.
-        $matching = @($releaseNodes |
-                Where-Object {
-                    $null -ne $_ -and
-                    -not [bool](Get-WingetGraphQlFieldValue -InputObject $_ -Name 'isDraft') -and
-                    -not [bool](Get-WingetGraphQlFieldValue -InputObject $_ -Name 'isPrerelease') -and
-                    "$(Get-WingetGraphQlFieldValue -InputObject $_ -Name 'tagName')" -match $tagPattern
-                } |
-                Sort-Object -Property @{ Expression = { ConvertTo-WingetSortableTimestamp (Get-WingetGraphQlFieldValue -InputObject $_ -Name 'publishedAt') } } -Descending)
-        if ($matching.Count -gt 0) {
-            $release = $matching[0]
-        }
-    }
-    else {
-        # latestRelease already excludes drafts and prereleases, matching the
-        # full job's isLatest selection.
-        $release = Get-WingetGraphQlFieldValue -InputObject $Repository -Name 'latestRelease'
-    }
-
+    $release = Get-WingetPrecheckRelease -Package $Package -Repository $Repository
     if ($null -eq $release) {
         return $null
     }
@@ -261,7 +270,9 @@ function Select-GitHubPackagesNeedingUpdate {
 
     .OUTPUTS
         PSCustomObject with Include and Skipped lists. Each entry carries the
-        original Package object plus a Reason string.
+        original Package object plus a Reason string. Version is the pending
+        version, '' when there is no matching release, and missing when the
+        precheck cannot tell.
     #>
     [CmdletBinding()]
     param(
@@ -350,6 +361,24 @@ function Select-GitHubPackagesNeedingUpdate {
         }
     }
     $openPrChecksUsed = 0
+
+    # Returns the skip entry of a package whose last attempt stopped for a known
+    # reason, or nothing when it may run.
+    function Get-HeldEntry {
+        param($Package, [string] $Version)
+
+        if (-not $openPrCheckEnabled) { return }
+        $hold = Get-PackageStateHold -StatePath $StatePath -Package $Package -Version $Version
+        if ($null -eq $hold) { return }
+        [PSCustomObject]@{
+            Package    = $Package
+            Reason     = 'Held'
+            Version    = $Version
+            HoldReason = [string]$hold['reason']
+            Detail     = [string]$hold['detail']
+            HeldAt     = [string]$hold['heldAt']
+        }
+    }
 
     $include = [System.Collections.Generic.List[object]]::new()
     $skipped = [System.Collections.Generic.List[object]]::new()
@@ -488,7 +517,9 @@ function Select-GitHubPackagesNeedingUpdate {
 
         $latestTag = [string]$latestTagByRepo[$repo]
         if ([string]::IsNullOrWhiteSpace($latestTag)) {
-            $include.Add([PSCustomObject]@{ Package = $package; Reason = 'NoReleaseFound' })
+            $held = Get-HeldEntry -Package $package -Version ''
+            if ($held) { $skipped.Add($held) }
+            else { $include.Add([PSCustomObject]@{ Package = $package; Reason = 'NoReleaseFound'; Version = '' }) }
             continue
         }
 
@@ -561,6 +592,12 @@ function Select-GitHubPackagesNeedingUpdate {
                 continue
             }
             $repository = Get-WingetGraphQlFieldValue -InputObject $data -Name "u$i"
+            if ($null -ne $repository -and $null -eq (Get-WingetPrecheckRelease -Package $slicePackage -Repository $repository)) {
+                $held = Get-HeldEntry -Package $slicePackage -Version ''
+                if ($held) { $skipped.Add($held) }
+                else { $include.Add([PSCustomObject]@{ Package = $slicePackage; Reason = 'NoReleaseFound'; Version = '' }) }
+                continue
+            }
             $resolvedVersion = Resolve-WingetPrecheckReleaseVersion -Package $slicePackage -Repository $repository
             if ([string]::IsNullOrWhiteSpace([string]$resolvedVersion)) {
                 $include.Add([PSCustomObject]@{ Package = $slicePackage; Reason = 'UnpredictableVersionSource' })
@@ -699,6 +736,9 @@ function Select-GitHubPackagesNeedingUpdate {
         $match = Find-WingetPublishedVersionMatch -Version $version -PublishedVersions @($publishedState.Versions)
         if ($null -ne $match) {
             $skipped.Add([PSCustomObject]@{ Package = $package; Reason = 'AlreadyPublished'; Version = $version })
+        }
+        elseif ($held = Get-HeldEntry -Package $package -Version $version) {
+            $skipped.Add($held)
         }
         elseif (-not $openPrCheckEnabled) {
             $include.Add([PSCustomObject]@{ Package = $package; Reason = 'NewVersion'; Version = $version })

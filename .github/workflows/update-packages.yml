@@ -139,7 +139,7 @@ jobs:
 
       - name: Record generation outcome
         id: outcome
-        if: ${{ !cancelled() && (failure() || contains(fromJSON('["QuestionsRequired", "BlockedByUpstreamVerdict"]'), steps.generate.outputs.reason)) }}
+        if: ${{ !cancelled() && (failure() || steps.generate.outputs.reason) }}
         shell: pwsh
         env:
           PACKAGE_NAME: ${{ matrix.id }}
@@ -201,6 +201,41 @@ jobs:
           SELECTED: ${{ needs.check-updates.outputs.include }}
           SKIP_VALIDATION: ${{ vars.SKIP_VALIDATION }}
         run: ./scripts/pipeline/New-ValidationMatrix.ps1
+
+  # Packages that stopped for a known reason make room for others in the next runs.
+  record-holds:
+    name: Record held packages
+    needs: [check-updates, generate-manifest]
+    runs-on: ubuntu-latest
+    # A test run against the fork finds other pull requests than a real run.
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.check-updates.outputs.any == 'true' && inputs.submission_repository != 'damn-good-b0t/winget-pkgs' }}
+    permissions:
+      contents: write # saves the state branch
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
+          persist-credentials: true
+
+      - name: Download generation outcomes
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: generation-outcome__*
+          path: ./outcomes
+
+      - name: Save holds
+        shell: pwsh
+        env:
+          SELECTED: ${{ needs.check-updates.outputs.include }}
+        run: ./scripts/pipeline/Save-GenerationHold.ps1
 
   # Runs installers on the self-hosted runner, so nothing it produces is trusted
   # beyond "passed": later jobs use the manifest uploaded before this job.
@@ -388,6 +423,7 @@ jobs:
       [
         check-updates,
         generate-manifest,
+        record-holds,
         collect-generated,
         validate-and-test,
         collect-validated,
