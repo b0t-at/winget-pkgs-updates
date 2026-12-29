@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/mean00/avidemux2/releases/download/2.8.1/avidemux_2.8.1_win64.exe",
-    "tag": "2.8.1",
-    "checkedAt": "2026-08-18T08:42:19.3437599Z"
-  }
-}

@@ -8,11 +8,5 @@
   ],
   "lastUpdated": "2026-08-06T14:10:17.4172097Z",
   "manifestHash": "5614AC57165FFCF59691032A73D89BCE1DF739C120A9FD77E85C4C80E9D5ABDA",
-  "version": "2.3.0",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.2/GoofCord-Setup-ia32.exe",
-    "tag": "v2.3.2",
-    "checkedAt": "2026-12-07T05:28:34.6789865Z"
-  }
+  "version": "2.3.0"
 }

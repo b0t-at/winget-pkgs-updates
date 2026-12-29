@@ -6,11 +6,5 @@
   "state": "VALIDATION_PASSED",
   "version": "0.22.52",
   "validationCount": 1,
-  "manifestHash": "9205DEC2F69B91879217E7C12F19D04853D1363F7E1E137D27A182E257D7C95C",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/HiroyukiFuruno/KatanA/releases/download/v0.22.53/KatanA-windows-x86_64.msi",
-    "tag": "v0.22.53",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
+  "manifestHash": "9205DEC2F69B91879217E7C12F19D04853D1363F7E1E137D27A182E257D7C95C"
 }

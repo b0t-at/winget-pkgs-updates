@@ -6,11 +6,5 @@
   ],
   "lastUpdated": "2026-12-28T04:50:59.2391948Z",
   "state": "VALIDATION_PASSED",
-  "validationCount": 1,
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/rnwood/smtp4dev/releases/download/3.21.2/Rnwood.Smtp4dev.Desktop-win-x64-3.21.2.zip",
-    "tag": "3.21.2",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
+  "validationCount": 1
 }

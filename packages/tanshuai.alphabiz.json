@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/tanshuai/alphabiz/releases/download/0.4.0-beta.1/alphabiz-0.4.0-beta.1.msi",
-    "tag": "0.4.0-beta.1",
-    "checkedAt": "2026-09-07T05:30:26.3249501Z"
-  }
-}

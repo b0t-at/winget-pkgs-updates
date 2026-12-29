@@ -6,11 +6,5 @@
   ],
   "version": "1.11.0",
   "lastUpdated": "2026-05-11T15:42:46.9420028Z",
-  "validationCount": 0,
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/tom-englert/RegionToShare/releases/download/1.12.0/RegionToShare.zip",
-    "tag": "1.12.0",
-    "checkedAt": "2026-10-19T05:31:20.3528594Z"
-  }
+  "validationCount": 0
 }

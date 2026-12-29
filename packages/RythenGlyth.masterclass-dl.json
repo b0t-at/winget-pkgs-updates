@@ -9,11 +9,5 @@
   "validationCount": 2,
   "version": "1.1.0",
   "lastUpdated": "2026-08-19T17:46:50.1356101Z",
-  "state": "VALIDATION_PASSED",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/RythenGlyth/masterclass-dl/releases/download/v0.0.0-dev/masterclass-dl-windows-arm64.zip https://github.com/RythenGlyth/masterclass-dl/releases/download/v0.0.0-dev/masterclass-dl-windows-arm.zip https://github.com/RythenGlyth/masterclass-dl/releases/download/v0.0.0-dev/masterclass-dl-windows-amd64.zip https://github.com/RythenGlyth/masterclass-dl/releases/download/v0.0.0-dev/masterclass-dl-windows-386.zip",
-    "tag": "0.0.0-dev",
-    "checkedAt": "2026-12-07T05:28:34.6789865Z"
-  }
+  "state": "VALIDATION_PASSED"
 }

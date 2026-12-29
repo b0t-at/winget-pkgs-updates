@@ -13,11 +13,5 @@
   "openPr": {
     "version": "0.3.0",
     "checkedAt": "2026-09-03T05:23:17.1348659Z"
-  },
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/pluveto/upgit/releases/download/v0.3.0/upgit_win_386.exe https://github.com/pluveto/upgit/releases/download/v0.3.0/upgit_win_amd64.exe https://github.com/pluveto/upgit/releases/download/v0.3.0/upgit_win_arm.exe https://github.com/pluveto/upgit/releases/download/v0.3.0/upgit_win_arm64.exe",
-    "tag": "v0.3.0",
-    "checkedAt": "2026-09-07T05:30:26.3249501Z"
   }
 }

@@ -6,11 +6,5 @@
   "manifestHash": "C4C350E3F387ACC4C6BC13878E9AB0094400A5EF327173D2E97947C7641A6B85",
   "state": "VALIDATION_PASSED",
   "validationCount": 1,
-  "lastUpdated": "2026-10-15T01:15:59.5067843Z",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/T-Troll/alienfx-tools/releases/download/10.2.1/alienfx-tools.msi",
-    "tag": "10.2.1",
-    "checkedAt": "2026-12-21T05:25:30.693313Z"
-  }
+  "lastUpdated": "2026-10-15T01:15:59.5067843Z"
 }

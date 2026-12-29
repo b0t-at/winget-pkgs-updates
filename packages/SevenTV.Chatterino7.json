@@ -6,11 +6,5 @@
     "665E7E3D61BF40C2CEA0397E54F42C9C2D9AE3EF4C1252148F407A3258B90AA9"
   ],
   "state": "VALIDATION_PASSED",
-  "manifestHash": "8EB9B09B3F34BBD62C6214FD2953C00CB9D31C7E105179C4F7BC763B6B0DE45D",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/SevenTV/chatterino7/releases/download/v2.5.6/Chatterino7.Portable.zip",
-    "tag": "v2.5.6",
-    "checkedAt": "2026-10-19T05:31:20.3528594Z"
-  }
+  "manifestHash": "8EB9B09B3F34BBD62C6214FD2953C00CB9D31C7E105179C4F7BC763B6B0DE45D"
 }

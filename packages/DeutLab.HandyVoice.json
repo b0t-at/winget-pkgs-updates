@@ -6,11 +6,5 @@
   "version": "0.8.10",
   "lastUpdated": "2026-08-21T09:07:38.1528259Z",
   "validationCount": 1,
-  "manifestHash": "CBBF8C72DC64FF8690BB0DC4407547C04068C03301317886B3FA873EF539F98A",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/deut-lab/Handy/releases/download/voice-v0.10.201/Handy.Voice_oice-v0.10.201_x64-setup.exe",
-    "tag": "voice-v0.10.201",
-    "checkedAt": "2026-11-30T05:27:02.3515351Z"
-  }
+  "manifestHash": "CBBF8C72DC64FF8690BB0DC4407547C04068C03301317886B3FA873EF539F98A"
 }

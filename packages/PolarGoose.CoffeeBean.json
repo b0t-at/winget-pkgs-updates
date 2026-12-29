@@ -2,11 +2,5 @@
   "openPr": {
     "version": "6.0",
     "checkedAt": "2026-11-03T00:34:29.9506969Z"
-  },
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/PolarGoose/CoffeeBean/releases/download/v6.0/CoffeeBean.msi",
-    "tag": "v6.0",
-    "checkedAt": "2026-11-09T05:23:01.5650556Z"
   }
 }

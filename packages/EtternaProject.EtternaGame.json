@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/etternagame/etterna/releases/download/v0.75.1/Etterna-0.75.1-win32.exe",
-    "tag": "v0.75.1",
-    "checkedAt": "2026-09-14T05:31:06.7693921Z"
-  }
-}

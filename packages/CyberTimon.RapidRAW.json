@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.5/01_RapidRAW_v1.7.5_windows_x64.msi https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.5/01_RapidRAW_v1.7.5_windows-11-arm_arm64.msi",
-    "tag": "v1.7.5",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
-}

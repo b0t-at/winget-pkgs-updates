@@ -6,11 +6,5 @@
   "validationCount": 2,
   "manifestHash": "13389E13106BF5B46D6DD1E9E9478A03B70735C00D0C6C3ACE6656983AAAC342",
   "version": "26.2.1",
-  "state": "VALIDATION_PASSED",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/beagleeditor/editor/releases/download/v26.4.3/beagleeditor_26.4.3_x64-setup.exe",
-    "tag": "v26.4.3",
-    "checkedAt": "2026-10-19T05:31:20.3528594Z"
-  }
+  "state": "VALIDATION_PASSED"
 }

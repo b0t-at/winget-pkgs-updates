@@ -6,11 +6,5 @@
     "4E701479BD982379D37D6B3146129FAFD6DA0B66B791693A7CB58CEA5D3C5A46"
   ],
   "state": "VALIDATION_PASSED",
-  "manifestHash": "86EBA9F4DD8BF10F06FE55AB1433EB873A98011FB9F7C564ACDFCC46B33F6685",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/ZauJulio/ZeroWhats/releases/download/vmain/ZeroWhats_main_x64_en-US.msi",
-    "tag": "main",
-    "checkedAt": "2026-12-14T05:29:20.6752601Z"
-  }
+  "manifestHash": "86EBA9F4DD8BF10F06FE55AB1433EB873A98011FB9F7C564ACDFCC46B33F6685"
 }

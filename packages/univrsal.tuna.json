@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/univrsal/tuna/releases/download/v1.9.13/tuna-1.9.13-windows-x64-Installer.exe https://github.com/univrsal/tuna/releases/download/v1.9.13/tuna-1.9.13-windows-x64-Installer.exe",
-    "tag": "1.9.13",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
-}

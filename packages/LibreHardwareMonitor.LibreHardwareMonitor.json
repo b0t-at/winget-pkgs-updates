@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/download/v0.9.6/LibreHardwareMonitor-net472.zip",
-    "tag": "v0.9.6",
-    "checkedAt": "2026-08-18T08:42:19.3437599Z"
-  }
-}

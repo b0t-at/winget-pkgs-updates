@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.3/Stirling-PDF-win-installer.exe",
-    "tag": "v3.6.3",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
-}

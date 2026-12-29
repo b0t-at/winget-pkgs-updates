@@ -1,8 +1,0 @@
-{
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/j178/prek/releases/download/v0.6.2/prek-i686-pc-windows-msvc.zip",
-    "tag": "v0.6.2",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
-}

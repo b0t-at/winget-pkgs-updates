@@ -10,11 +10,5 @@
   "openPr": {
     "version": "7.5.0",
     "checkedAt": "2026-11-08T20:13:56.5315608Z"
-  },
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/Yubico/yubioath-flutter/releases/download/7.5.2/yubico-authenticator-7.5.2-win64.msi",
-    "tag": "7.5.2",
-    "checkedAt": "2026-12-21T05:25:30.693313Z"
   }
 }

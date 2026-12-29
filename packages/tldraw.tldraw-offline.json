@@ -7,11 +7,5 @@
   "installerHashes": [
     "AA3054E73F489597C05B97C962E6BE175F35C8851BF2439144F3B844E1CCEA33",
     "CFC2803C4918201876AABE616198886E1104F34D90B9B68B9D652B062A1E11F5"
-  ],
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/tldraw/tldraw-offline/releases/download/v1.28.0/tldraw-offline-win-x64.exe https://github.com/tldraw/tldraw-offline/releases/download/v1.28.0/tldraw-offline-win-arm64.exe",
-    "tag": "v1.28.0",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
+  ]
 }

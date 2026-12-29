@@ -6,11 +6,5 @@
   ],
   "state": "VALIDATION_PASSED",
   "lastUpdated": "2026-07-09T17:52:24.7808173Z",
-  "validationCount": 1,
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/opengisch/QField/releases/download/v4.4.2/qfield-v4.4.2-windows-x64.exe",
-    "tag": "v4.4.2",
-    "checkedAt": "2026-12-28T05:25:00.3301904Z"
-  }
+  "validationCount": 1
 }

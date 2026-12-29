@@ -7,11 +7,5 @@
   "installerHashes": [
     "FB75D3A1ECDA5DE6949D9A17ED88B666EA6641F4B12F81FAF5759865A36F17C9",
     "CEDFC64AAD26F11212D0F58BC435B962C5D6EA814BE327C2466F18635C4EFA27"
-  ],
-  "configHealth": {
-    "status": "RepoMissing",
-    "detail": "The GitHub repository does not exist or is not readable.",
-    "tag": "",
-    "checkedAt": "2026-11-02T05:23:42.730629Z"
-  }
+  ]
 }

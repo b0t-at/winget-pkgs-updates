@@ -8,11 +8,5 @@
   ],
   "manifestHash": "97705F857E8540A1C2B5A7A28F910984B11D56C53A461555E3FFB1B2390E9D87",
   "version": "8.2",
-  "lastUpdated": "2026-07-11T12:53:25.9025673Z",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/avrdudes/avrdude/releases/download/v8.3/avrdude--v8.3-windows-x86.zip",
-    "tag": "v8.3",
-    "checkedAt": "2026-09-28T05:34:06.1313156Z"
-  }
+  "lastUpdated": "2026-07-11T12:53:25.9025673Z"
 }

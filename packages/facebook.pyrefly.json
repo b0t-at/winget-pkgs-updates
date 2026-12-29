@@ -7,11 +7,5 @@
   "validationCount": 1,
   "lastUpdated": "2026-10-16T13:03:35.9766256Z",
   "version": "1.4.0",
-  "manifestHash": "B71804EBD6739D98C6E34F0D3613216C18D387E56278378D0033B1DC3D56B99D",
-  "configHealth": {
-    "status": "AssetMissing",
-    "detail": "No release asset matches: https://github.com/facebook/pyrefly/releases/download/1.5.3/pyrefly-windows-x86_64.zip https://github.com/facebook/pyrefly/releases/download/1.5.3/pyrefly-windows-arm64.zip",
-    "tag": "1.5.3",
-    "checkedAt": "2026-12-14T05:29:20.6752601Z"
-  }
+  "manifestHash": "B71804EBD6739D98C6E34F0D3613216C18D387E56278378D0033B1DC3D56B99D"
 }
