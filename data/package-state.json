@@ -127,7 +127,7 @@
   },
   "AdGuard.AdGuardDNSCLI": {
     "openPr": {
-      "checkedAt": "2026-12-28T00:35:08.977846Z",
+      "checkedAt": "2026-12-29T00:36:38.7410315Z",
       "version": "0.2.3"
     }
   },
@@ -253,11 +253,7 @@
     "validationCount": 1,
     "version": "0.19.18",
     "manifestHash": "8AB6A8731CCC7E140DC6B05BA80230BC1F61DBABC07B20D0340D41BA3E8ACFE4",
-    "lastUpdated": "2026-12-12T01:06:20.625791Z",
-    "openPr": {
-      "checkedAt": "2026-12-12T04:18:41.579559Z",
-      "version": "0.19.18"
-    }
+    "lastUpdated": "2026-12-12T01:06:20.625791Z"
   },
   "alegauss.ClaudeCodeTray": {
     "validationCount": 1,
@@ -1170,12 +1166,6 @@
     "description": "",
     "version": "0.4.12",
     "state": "VALIDATION_PASSED"
-  },
-  "BlankSpruce.Gersemi": {
-    "openPr": {
-      "version": "0.30.0",
-      "checkedAt": "2026-12-27T20:14:34.2545002Z"
-    }
   },
   "Bloret.Launcher": {
     "version": "27.2.2",
@@ -2286,11 +2276,7 @@
       "E98B332E8CBDF9D417E2AD4B86B0AB0A59B190FCD9D74158DE14F27F743F9195"
     ],
     "description": "",
-    "state": "VALIDATION_PASSED",
-    "openPr": {
-      "checkedAt": "2026-12-28T00:35:16.4850151Z",
-      "version": "1.0.1"
-    }
+    "state": "VALIDATION_PASSED"
   },
   "Dweymouth.Supersonic": {
     "description": "",
@@ -4647,11 +4633,7 @@
     "manifestHash": "1B7D562145110A2AB4483E50909945476B8ED7491B1F57E8408A373E465946E7",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "18.1.1",
-    "openPr": {
-      "version": "18.2.1",
-      "checkedAt": "2026-12-28T20:13:32.8430671Z"
-    }
+    "version": "18.1.1"
   },
   "KellyBrazil.jc": {
     "manifestHash": "FF4A7274DF2334A1F2F9B6CC4BA45E88429121EAC6E6D36603991CCE5B40D336",
