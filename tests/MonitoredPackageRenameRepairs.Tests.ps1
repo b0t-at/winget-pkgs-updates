@@ -7,13 +7,15 @@ Describe 'MonitoredPackageRenameRepairs' {
         $module = Import-Module (Join-Path $repositoryRoot 'modules/WingetMaintainerModule/WingetMaintainerModule.psd1') -Force -PassThru -WarningAction SilentlyContinue
         $packages = @(Get-MonitoredPackage -Path (Join-Path $repositoryRoot 'github-releases-monitored.yml'))
         $fixtures = @(Get-Content (Join-Path $PSScriptRoot 'fixtures/MonitoredPackageRenameRepairs.json') -Raw | ConvertFrom-Json)
-        if ($fixtures.Count -ne 45 -or @($fixtures.id | Sort-Object -Unique).Count -ne 45) {
-            throw 'Expected fixtures for all 45 active Config Health recoveries.'
+        if ($fixtures.Count -ne 43 -or @($fixtures.id | Sort-Object -Unique).Count -ne 43) {
+            throw 'Expected fixtures for all 43 active Config Health recoveries.'
         }
 
         $retiredRepairFixtures = @(
             [PSCustomObject]@{ Id = 'Grandpied33.STH'; ReasonPattern = 'moved to STH\.STH' },
-            [PSCustomObject]@{ Id = 'PatrickHener.Goshs'; ReasonPattern = 'moved to GoshsLabs\.Goshs' }
+            [PSCustomObject]@{ Id = 'PatrickHener.Goshs'; ReasonPattern = 'moved to GoshsLabs\.Goshs' },
+            [PSCustomObject]@{ Id = 'Ombrelin.PandocGui'; ReasonPattern = 'repository no longer exists' },
+            [PSCustomObject]@{ Id = 'PlebOne.nos'; ReasonPattern = 'repository no longer exists' }
         )
         $monitoredText = Get-Content (Join-Path $repositoryRoot 'github-releases-monitored.yml') -Raw
         foreach ($retired in $retiredRepairFixtures) {
