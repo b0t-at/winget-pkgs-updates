@@ -63,5 +63,40 @@ Describe 'Release notes of the package scripts' {
 
             (Invoke-PackageScript 'glueckkanja.KONNEKT').ReleaseNotes | Should -BeNullOrEmpty
         }
+
+        It 'skips a public beta' {
+            $betaUrl = 'https://example.invalid/konnekt-X64-2.0.0.5.Msi'
+            Mock Invoke-WebRequest {
+                New-WebsiteResponse -Links $betaUrl, $installerUrl -Content (
+                    '<h3>2.0.0 Public beta (Published 2026-11-30)</h3><div>Add:</div><ul><li>Beta</li></ul>' +
+                    '<h3>1.2.3 (Published 2026-07-15)</h3><div>Fix:</div><ul><li>Stable</li></ul>')
+            }
+
+            $latest = Invoke-PackageScript 'glueckkanja.KONNEKT'
+
+            $latest.Version | Should -Be '1.2.3'
+            $latest.URLs | Should -Be $installerUrl
+            $latest.ReleaseNotes | Should -Be "* Fix:`n  - Stable"
+        }
+
+        It 'skips the run when the changelog only links a beta' {
+            Mock Invoke-WebRequest {
+                New-WebsiteResponse -Links $installerUrl -Content '<h3>1.2.3 Public beta</h3><div>Add:</div><ul><li>Beta</li></ul>'
+            }
+
+            (Invoke-PackageScript 'glueckkanja.KONNEKT').SilentFail | Should -BeTrue
+        }
+
+        It 'includes breaking changes and decodes HTML' {
+            Mock Invoke-WebRequest {
+                New-WebsiteResponse -Links $installerUrl -Content (
+                    '<h3>1.2.3</h3><div>Intro</div><div>Add:</div><ul><li>First</li></ul>' +
+                    '<div>Breaking changes:</div><ul><li>Can&#x27;t be turned off</li></ul>' +
+                    '<div>Downloads</div><ul><li>Installer</li></ul>')
+            }
+
+            (Invoke-PackageScript 'glueckkanja.KONNEKT').ReleaseNotes |
+                Should -Be "* Add:`n  - First`n* Breaking changes:`n  - Can't be turned off"
+        }
     }
 }
