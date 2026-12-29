@@ -4,7 +4,6 @@ function Test-GitHubToken {
         return ${Env:GITHUB_TOKEN}
     }
     else {
-        Write-Host 'GITHUB_TOKEN not detected'
-        exit 1
+        throw 'GITHUB_TOKEN is not set.'
     }
 }

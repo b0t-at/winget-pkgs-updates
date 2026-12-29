@@ -12,7 +12,7 @@ function Update-PackageStateConfigHealth {
     [CmdletBinding()]
     param(
         [Parameter(Mandatory = $true)]
-        [string] $StateFilePath,
+        [string] $StatePath,
 
         [Parameter(Mandatory = $true)]
         [AllowEmptyCollection()]
@@ -39,16 +39,9 @@ function Update-PackageStateConfigHealth {
         return $property.Value
     }
 
-    $stateData = @{}
-    if (Test-Path -Path $StateFilePath -PathType Leaf) {
-        $stateData = Get-Content -Path $StateFilePath -Raw -ErrorAction Stop |
-            ConvertFrom-Json -AsHashtable -ErrorAction Stop
-    }
-
     $blocked = 0
     $updated = 0
     $cleared = 0
-    $changed = $false
     $checkedAtText = $CheckedAt.ToUniversalTime().ToString('o')
 
     foreach ($result in $Results) {
@@ -59,11 +52,9 @@ function Update-PackageStateConfigHealth {
 
         $status = [string](Get-ConfigHealthResultField -Result $result -Name 'Status')
         $shouldBlock = $status -in @('AssetMissing', 'RepoMissing')
-        $entryExists = $stateData.ContainsKey($packageId)
-        $entry = if ($entryExists) { $stateData[$packageId] } else { @{} }
-        if ($entry -isnot [System.Collections.IDictionary]) {
-            throw "Package state entry '$packageId' must be an object."
-        }
+        $entry = Get-PackageState -StatePath $StatePath -PackageIdentifier $packageId
+        if ($null -eq $entry) { $entry = [ordered]@{} }
+        $stateFile = Get-PackageStateFile $StatePath $packageId
 
         if ($shouldBlock) {
             $blocked++
@@ -88,37 +79,22 @@ function Update-PackageStateConfigHealth {
                 tag       = $tag
                 checkedAt = $checkedAtText
             }
-            $stateData[$packageId] = $entry
+            Write-StateFile -Path $stateFile -Entry $entry
             $updated++
-            $changed = $true
             continue
         }
 
         if ($entry.Contains('configHealth')) {
             $entry.Remove('configHealth')
-            if ($entry.Count -eq 0) {
-                $stateData.Remove($packageId)
-            }
-            else {
-                $stateData[$packageId] = $entry
-            }
+            Write-StateFile -Path $stateFile -Entry $entry
             $cleared++
-            $changed = $true
         }
-    }
-
-    if ($changed) {
-        $directory = Split-Path -Path $StateFilePath -Parent
-        if (-not (Test-Path -Path $directory -PathType Container)) {
-            New-Item -Path $directory -ItemType Directory -Force | Out-Null
-        }
-        $stateData | ConvertTo-Json -Depth 10 | Set-Content -Path $StateFilePath -Encoding utf8 -Force
     }
 
     return [PSCustomObject]@{
         Blocked = $blocked
         Updated = $updated
         Cleared = $cleared
-        Changed = $changed
+        Changed = $updated -gt 0 -or $cleared -gt 0
     }
 }

@@ -110,8 +110,7 @@ function Get-MSIFileInformation {
 
     }
     catch {
-        Write-Warning "Unable to get file $FilePath $($_.Exception.Message)"
-        exit 1
+        throw "Unable to get file $FilePath $($_.Exception.Message)"
     }
 
     $object = [PSCustomObject][ordered]@{

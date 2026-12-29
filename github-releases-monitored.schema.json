@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Monitored GitHub packages",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["id", "repo", "url"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "description": "winget package identifier",
+        "type": "string",
+        "pattern": "^[^\\\\/:*?\"<>|\\s.]+(\\.[^\\\\/:*?\"<>|\\s.]+)+$"
+      },
+      "repo": {
+        "description": "GitHub repository with the releases",
+        "type": "string",
+        "pattern": "^[\\w.-]+/[\\w.-]+$"
+      },
+      "url": {
+        "description": "Installer URLs, separated by spaces. Placeholders: {VERSION}, {TAG}, {ARPVERSION}. An architecture can follow after a |.",
+        "type": "string",
+        "pattern": "^https://[^\\s|]+(\\|\\w+)*( +https://[^\\s|]+(\\|\\w+)*)*$"
+      },
+      "with": {
+        "description": "Manifest generator. Default: winmatsch",
+        "enum": ["winmatsch", "komac", "wingetcreate"]
+      },
+      "tagPattern": {
+        "description": "Regular expression that selects the release tags of this package",
+        "type": "string",
+        "format": "regex"
+      },
+      "pre-release": {
+        "description": "Whether prereleases count",
+        "enum": [true, false, "true", "false"]
+      },
+      "versionSource": {
+        "description": "Where the version comes from. Default: Tag",
+        "enum": ["Tag", "ReleaseName"]
+      },
+      "minReleaseAgeHours": {
+        "description": "Wait this long after a release before submitting it",
+        "type": "number",
+        "minimum": 0
+      },
+      "overridePack": {
+        "description": "Repository path of a WinMatsch override pack",
+        "type": "string",
+        "pattern": "^overrides/.+\\.yaml$"
+      },
+      "allowStructuralRewrite": {
+        "description": "Approves a reviewed change of installer architecture, type or scope",
+        "type": "boolean"
+      },
+      "allowArchitectureMigration": {
+        "description": "Approves correcting a wrong architecture in the published manifest",
+        "type": "boolean"
+      },
+      "ignoreUpstreamVerdict": {
+        "description": "Submits despite a stored upstream rejection",
+        "type": "boolean"
+      }
+    }
+  }
+}

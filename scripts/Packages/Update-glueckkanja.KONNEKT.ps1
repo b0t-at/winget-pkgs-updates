@@ -15,6 +15,7 @@ $FilteredLinks = $WebsiteLinks | Where-Object { $_.href -match $URLFilter }
 $latestVersion = $FilteredLinks | ForEach-Object { $_.href -replace '.*-(\d+\.\d+\.\d+).*', '$1' } | Get-STNumericalSorted -Descending | Select-Object -First 1
 $latestVersionUrl = $FilteredLinks.href | Where-Object { ($_ -match $latestVersion) } | Where-Object { $_ -ne '' }
 
+Add-Type -Path (Join-Path $PSScriptRoot '../../libraries/HtmlAgilityPack/HtmlAgilityPack.dll')
 $htmlDocument = New-Object HtmlAgilityPack.HtmlDocument
 $htmlDocument.LoadHtml($Website)
 

@@ -32,6 +32,13 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
+          persist-credentials: false
+
       - name: Classify upstream PR verdicts
         id: record
         shell: pwsh
@@ -48,11 +55,7 @@ jobs:
             Remove-Item -LiteralPath $feedbackDirectory -Recurse -Force -ErrorAction SilentlyContinue
             New-Item -ItemType Directory -Path $feedbackDirectory -Force | Out-Null
 
-            $committedFeedbackDirectory = Join-Path $env:GITHUB_WORKSPACE 'data/winmatsch-feedback'
-            if (Test-Path -LiteralPath $committedFeedbackDirectory -PathType Container) {
-              Get-ChildItem -LiteralPath $committedFeedbackDirectory -Force |
-                Copy-Item -Destination $feedbackDirectory -Recurse -Force
-            }
+            Copy-Item ./.state/winmatsch-feedback/* $feedbackDirectory -Recurse
 
             try {
               $retentionDays = [int]$env:WINMATSCH_FEEDBACK_RETENTION_DAYS
@@ -102,15 +105,19 @@ jobs:
     needs: record-winmatsch-feedback
     if: needs.record-winmatsch-feedback.outputs.artifact == 'true'
     runs-on: ubuntu-latest
-    concurrency:
-      group: package-state-write
-      cancel-in-progress: false
     permissions:
       contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
+
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
           persist-credentials: true
 
       - name: Download WinMatsch feedback artifact
@@ -124,12 +131,9 @@ jobs:
         run: |
           Import-Module ./modules/WingetMaintainerModule/WingetMaintainerModule.psd1 -Force
 
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-
           Save-WinMatschFeedbackState `
             -FeedbackSourcePath ./winmatsch-feedback-artifact `
-            -RepoPath $env:GITHUB_WORKSPACE
+            -StatePath ./.state
 
   sweep:
     name: Sweep superseded upstream PRs

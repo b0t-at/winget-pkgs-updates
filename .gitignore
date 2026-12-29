@@ -1,9 +1,6 @@
 manifests/
 Tests
 !tests/
-!tests/Save-PackageState.Tests.ps1
-scripts/package-cleanup/broken_packages.csv
-scripts/package-cleanup/cleaned_packages.csv
 *.msi
 *.exe
 *.zip
@@ -12,5 +9,6 @@ scripts/package-cleanup/cleaned_packages.csv
 *.msixbundle
 
 data/e2e-analysis/
-data/winmatsch-feedback/*.lock
+# Checkout of the state branch
+.state/
 .test-output/

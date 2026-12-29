@@ -8,9 +8,34 @@
 
 | Package Version Handling| Count|
 |----------------------------|---------------------------------------------------------------|
-| Script based     | ![Script based Packages](https://img.shields.io/badge/ScriptPackages-22-green) |
-| GitHub Release based     | ![GitHub based Packages](https://img.shields.io/badge/GithubPackages-1019-blue) |
+| Script based     | ![Script based Packages](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/b0t-at/winget-pkgs-updates/state/badges/script-packages.json) |
+| GitHub Release based     | ![GitHub based Packages](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/b0t-at/winget-pkgs-updates/state/badges/github-packages.json) |
 
+
+## How it works
+
+**Update packages** (`.github/workflows/update-packages.yml`) runs every four
+hours:
+
+1. **Check for updates** compares the monitored GitHub packages with
+   winget-pkgs and picks up to 30 random ones that need an update. Script
+   packages are always included.
+2. **Generate** creates one manifest per package.
+3. **Validate** checks it and installs it in Windows Sandbox on the self-hosted
+   runner.
+4. **Submit** opens the pull request in winget-pkgs.
+
+Its steps call the scripts in `scripts/pipeline`. To test a change, start the
+workflow on your branch: it does everything except submitting and saving state.
+To test submitting, start it on `main` with the test fork as
+`submission_repository`.
+
+| File | Content |
+| --- | --- |
+| `github-releases-monitored.yml` | Packages with GitHub releases |
+| `script-packages.yml` | Packages with their own script in `scripts/Packages` |
+| `overrides/` | WinMatsch override packs |
+| `tools/` | Scripts for maintainers that no workflow uses |
 
 ## Fork sync
 
@@ -29,7 +54,7 @@ and re-run the submission.
 
 Keep safety questions enabled by default. When a package has reviewed, stable
 exceptions, add a WinMatsch override-pack YAML file to the repository and set
-its matrix entry's `overridePack` field to that repository-relative path:
+the `overridePack` field of its list entry to that repository-relative path:
 
 ```yaml
 - id: Publisher.App
@@ -38,41 +63,42 @@ its matrix entry's `overridePack` field to that repository-relative path:
   overridePack: overrides/Publisher.App.yaml
 ```
 
-The single-package workflow exposes the same path as `overridePack`. The wrapper
-rejects missing files and rejects override packs with Komac or WinGetCreate, so
-an override cannot be silently ignored.
+The generator rejects missing files and rejects override packs with Komac or
+WinGetCreate, so an override cannot be silently ignored.
 
 For a reviewed installer architecture, type, or scope transition, set
-`allowStructuralRewrite: true` on that package's matrix entry. This approval is
+`allowStructuralRewrite: true` on that package's list entry. This approval is
 disabled by default and maps only to WinMatsch's `--allow-structural-rewrite`
 option.
 
 If the published winget manifest declares the wrong installer architecture and
 the new generated manifest intentionally corrects it for the same installer URL
-pattern, also set `allowArchitectureMigration: true` on that package's matrix
+pattern, also set `allowArchitectureMigration: true` on that package's list
 entry. Use this narrowly after verifying the payload's PE machine type; it only
 approves the repository guard that compares generated installer architectures
 with the previously published manifest.
 
-## Editing the monitored list
+## Editing the package lists
 
-`github-releases-monitored.yml` is the source of truth, but the workflows read
-the generated sidecar `.github/workflows-data/update-github-packages-*.packages.json`.
-PRs only need to edit the yml: the **Orchestrate GH Packages** workflow
-regenerates the sidecar on every push to `main`, and the **Module tests**
-workflow renders it before running the tests (in a pull request, stale
-committed sidecars only produce a notice). To regenerate locally:
+Edit `github-releases-monitored.yml` or `script-packages.yml` and open a pull
+request. `github-releases-monitored.schema.json` describes every field, and the
+tests check both lists. Reading the lists locally needs
+[yq](https://github.com/mikefarah/yq) (`winget install MikeFarah.yq`).
+
+Retire a package by commenting out its entry and adding a
+`#  <Id> is excluded: <reason>` note above it;
+`tools/Disable-ReAddedExcludedPackages.ps1` re-applies documented exclusions.
+
+## State
+
+The workflows keep their state on the `state` branch, not on `main`: one file
+per package in `packages/`, and the upstream verdicts for WinMatsch in
+`winmatsch-feedback/`. To read or repair it, check it out next to the code:
 
 ```powershell
-pip install pyyaml
-python scripts/orchestrate_gh-packages.py
+git fetch origin state
+git worktree add .state state
 ```
-
-`tests/GitHubReleaseMonitoringConfiguration.Tests.ps1` fails when the sidecar
-and the yml disagree; run the script first when running it locally after
-editing the yml. Retire a package by commenting out
-its entry and adding a `#  <Id> is excluded: <reason>` note above it;
-`scripts/Disable-ReAddedExcludedPackages.ps1` re-applies documented exclusions.
 
 The update precheck's **Config Health submission gate** shows stored findings
 from the weekly Config Health workflow, not fresh download failures.
@@ -81,8 +107,8 @@ After repairing a repository or asset rename, check the affected entries with
 maintains the moved project under a new winget identifier before re-enabling an
 old one; if so, retire the old identifier instead of submitting duplicate
 installer hashes. Only after every configured asset resolves, clear their
-`configHealth` markers with `Update-PackageStateConfigHealth` and include the
-state change with the configuration repair; otherwise the packages stay blocked
+`configHealth` markers with `Update-PackageStateConfigHealth -StatePath .state`
+and push the `state` branch after merging the configuration repair; otherwise the packages stay blocked
 until Config Health runs again. Preserve validation failures and open-PR state.
 A missing architecture or an installer-type change is not a filename rename and
 needs a separate migration review.
@@ -94,9 +120,9 @@ stops (reason in the job output) when one of these holds applies:
 
 | Reason | Rule |
 | --- | --- |
-| `ReleaseTooFresh` | The GitHub release is younger than the minimum age, measured from the newest of the release's publish time and the upload time of the assets the package uses. Disabled by default (`0`); set globally via `WINGET_MIN_RELEASE_AGE_HOURS` or per package via `minReleaseAgeHours` on the matrix entry, e.g. `48` for packages whose publisher files their own PR within a day. |
+| `ReleaseTooFresh` | The GitHub release is younger than the minimum age, measured from the newest of the release's publish time and the upload time of the assets the package uses. Disabled by default (`0`); set globally via `WINGET_MIN_RELEASE_AGE_HOURS` or per package via `minReleaseAgeHours` on the list entry, e.g. `48` for packages whose publisher files their own PR within a day. |
 | `BlockedByUpstreamValidation` | The bot's previous PR for the identical version was closed unmerged with a blocking label (`Validation-Defender-Error`, `Binary-Validation-Error`, `Validation-Certificate-Root`, `URL-Validation-Error`, `Validation-Unattended-Failed`, `Validation-Installation-Error`, `Validation-Shell-Execute`, `Blocking-Issue`, `DriverInstall`). A new upstream version is submitted normally. |
-| `BlockedByUpstreamVerdict` | WinMatsch's committed upstream verdict store blocks repeats of a rejected version, unchanged installer traits after an installation failure, rejected URLs that are still present, and certificate rejections. Verdicts expire after 30 days and are pruned when the associated winget-pkgs PR merges. Set `ignoreUpstreamVerdict: true` on a reviewed matrix entry to pass `--ignore-upstream-verdict` and bypass the hold. |
+| `BlockedByUpstreamVerdict` | WinMatsch's upstream verdict store blocks repeats of a rejected version, unchanged installer traits after an installation failure, rejected URLs that are still present, and certificate rejections. Verdicts expire after 30 days and are pruned when the associated winget-pkgs PR merges. Set `ignoreUpstreamVerdict: true` on a reviewed list entry to pass `--ignore-upstream-verdict` and bypass the hold. |
 | `HeldForWaivedValidation` | The bot's open PR for an older version carries a moderator `Waived-*` label. Newer versions wait up to 30 days from the waiver/PR creation so a granted validation waiver is not lost by superseding the PR. |
 
 The update precheck additionally skips `ChannelCooldown` packages: identifiers
@@ -129,10 +155,6 @@ does not start with the pinned number.
 - **Tests:** `./tests/Invoke-Tests.ps1` runs every `tests/*.Tests.ps1` file
   with Pester 5. CI runs it on every pull request, every push to `main` and
   daily, next to PSScriptAnalyzer, actionlint and zizmor.
-- **`update-github-packages-1-z.yml` is generated.** Edit
-  `.github/workflows-templates/github-releases.yml`, run
-  `python scripts/orchestrate_gh-packages.py` and commit both; CI fails when
-  they differ.
 - **A red update run means that the pipeline is broken:** a shared job failed,
   every submission failed, or at least three packages were generated or
   validated and all of them failed. Single failed packages leave the run green

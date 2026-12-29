@@ -11,14 +11,12 @@ $ErrorActionPreference = 'Stop'
 # Workflow file to the longest acceptable time without a success, in hours.
 # 0 means that only the latest result counts, for workflows without a schedule.
 $workflows = [ordered]@{
-    'update-github-packages-1-z.yml' = 12
-    'update-script-packages.yml'     = 12
-    'sync-fork.yml'                  = 36
-    'upstream-pr-hygiene.yml'        = 36
-    'config-health.yml'              = 200
-    'module-tests.yml'               = 36
-    'zizmor.yml'                     = 0
-    'orchestrate-gh-packages.yml'    = 0
+    'update-packages.yml'     = 12
+    'sync-fork.yml'           = 36
+    'upstream-pr-hygiene.yml' = 36
+    'config-health.yml'       = 200
+    'module-tests.yml'        = 36
+    'zizmor.yml'              = 0
 }
 $title = 'Pipeline alert: automation on main needs attention'
 

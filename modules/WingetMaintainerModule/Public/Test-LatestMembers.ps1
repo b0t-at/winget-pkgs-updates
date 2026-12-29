@@ -21,8 +21,7 @@ Function Test-LatestMembers {
             $returnObject.Version = $version
         }
         else {
-            Write-Host "No Version ($version) found."
-            exit 1
+            throw 'The package script returned no version.'
         }
     }
     if (-not ($returnObject.URLs)) {
@@ -34,8 +33,7 @@ Function Test-LatestMembers {
             $returnObject.URLs = ($URLs -split "," -replace "^\s+|\s+$", "")
         }
         else {
-            Write-Host "No URL ($($URLs -join ',')) found."
-            exit 1
+            throw 'The package script returned no installer URL.'
         }
     }
     if (-not ($returnObject.ReleaseNotes)) {

@@ -1,79 +1,47 @@
-$scriptPath = $MyInvocation.MyCommand.Path
-$scriptDirectory = Split-Path -Parent $scriptPath
-Import-Module "$scriptDirectory\..\modules\WingetMaintainerModule"
+<#
+.SYNOPSIS
+    Generates the manifest for one entry of the package lists.
+.DESCRIPTION
+    PACKAGE holds the entry as JSON. The keys are those of
+    github-releases-monitored.yml and script-packages.yml.
+#>
+$ErrorActionPreference = 'Stop'
+Import-Module (Join-Path $PSScriptRoot '../modules/WingetMaintainerModule/WingetMaintainerModule.psd1') -Force
 
-# Pfad zur HtmlAgilityPack DLL
-$HtmlAgilityPackPath = "$scriptDirectory\..\libraries\HtmlAgilityPack\HtmlAgilityPack.dll"
-# Laden der HtmlAgilityPack DLL
-Add-Type -Path $HtmlAgilityPackPath
+$package = $env:PACKAGE | ConvertFrom-Json -AsHashtable
+$parameters = @{ WingetPackage = $package['id'] }
 
-#### Main
-$params = @{
-    wingetPackage = ${Env:PackageName}
+$textKeys = @{
+    websiteUrl         = 'WebsiteURL'
+    with               = 'With'
+    url                = 'GHURLs'
+    repo               = 'GHRepo'
+    tagPattern         = 'GHTagPattern'
+    versionSource      = 'GHVersionSource'
+    overridePack       = 'WinMatschOverridePack'
+    minReleaseAgeHours = 'GHMinReleaseAgeHours'
 }
-if($Env:WebsiteURL) {
-    $params.Add("WebsiteURL", $Env:WebsiteURL)
-}
-if($Env:With) {
-    $params.Add("With", $Env:With)
-}
-if($Env:Submit -eq $true) {
-    $params.Add("Submit", $true)
-}
-else {
-    $params.Add("Submit", $false)
-}
-if($Env:latestVersion) {
-    $params.Add("latestVersion", $Env:latestVersion)
-}
-if($Env:latestVersionURL) {
-    $params.Add("latestVersionURL", $Env:latestVersionURL)
-}
-if($Env:resolves) {
-    $params.Add("resolves", $Env:resolves)
-}
-# make use of truthy evaluation to convert to clean bool
-if($Env:IsTemplateUpdate -eq $true) {
-    $params.Add("IsTemplateUpdate", $true)
-}
-else {
-    $params.Add("IsTemplateUpdate", $false)
-}
-if($Env:releaseNotes) {
-    $params.Add("releaseNotes", $Env:releaseNotes)
-}
-if ($Env:GHURLs) {
-    $params.Add("GHURLs", $Env:GHURLs)
-}
-if ($Env:GHRepo) {
-    $params.Add("GHRepo", $Env:GHRepo)
-}
-if ($Env:GHTagPattern) {
-    $params.Add("GHTagPattern", $Env:GHTagPattern)
-}
-if ($Env:GHVersionSource) {
-    $params.Add("GHVersionSource", $Env:GHVersionSource)
-}
-if ($Env:GHPreRelease -eq $true) {
-    $params.Add("GHPreRelease", $true)
-}
-if ($Env:WinMatschOverridePack) {
-    $params.Add("WinMatschOverridePack", $Env:WinMatschOverridePack)
-}
-if ($Env:AllowStructuralRewrite -eq $true) {
-    $params.Add("AllowStructuralRewrite", $true)
-}
-if ($Env:AllowArchitectureMigration -eq $true) {
-    $params.Add("AllowArchitectureMigration", $true)
-}
-if ($Env:IgnoreUpstreamVerdict -eq $true) {
-    $params.Add("IgnoreUpstreamVerdict", $true)
-}
-if ($Env:GHMinReleaseAgeHours) {
-    $params.Add("GHMinReleaseAgeHours", $Env:GHMinReleaseAgeHours)
-}
-if ($Env:WINGET_PKGS_SUBMISSION_REPOSITORY) {
-    $params.Add("Repository", $Env:WINGET_PKGS_SUBMISSION_REPOSITORY)
+foreach ($key in $textKeys.Keys) {
+    if ($package[$key]) { $parameters[$textKeys[$key]] = "$($package[$key])" }
 }
 
-Update-WingetPackage @params
+$switchKeys = @{
+    'pre-release'              = 'GHPreRelease'
+    allowStructuralRewrite     = 'AllowStructuralRewrite'
+    allowArchitectureMigration = 'AllowArchitectureMigration'
+    ignoreUpstreamVerdict      = 'IgnoreUpstreamVerdict'
+}
+foreach ($key in $switchKeys.Keys) {
+    # The lists contain both true and "true".
+    if ("$($package[$key])" -eq 'true') { $parameters[$switchKeys[$key]] = $true }
+}
+
+if ($env:WINGET_PKGS_SUBMISSION_REPOSITORY) {
+    $parameters['Repository'] = $env:WINGET_PKGS_SUBMISSION_REPOSITORY
+}
+
+$result = Update-WingetPackage @parameters | Select-Object -Last 1
+if ($result.Generated) {
+    Normalize-WingetManifestLineEndings -ManifestPath $result.ManifestPath
+    Export-ManifestToJobSummary -ManifestPath $result.ManifestPath -PackageId $result.PackageId -Version $result.Version
+}

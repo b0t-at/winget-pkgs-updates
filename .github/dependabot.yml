@@ -4,10 +4,7 @@
 version: 2
 updates:
   - package-ecosystem: "github-actions"
-    directories:
-      - "/"
-      # Keeps the template level with the workflow that is generated from it.
-      - "/.github/workflows-templates"
+    directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"

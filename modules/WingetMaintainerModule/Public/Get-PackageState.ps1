@@ -1,40 +1,29 @@
 function Get-PackageState {
     <#
     .SYNOPSIS
-        Reads package validation state from the state file.
-
-    .PARAMETER StateFilePath
-        Path to the package-state.json file.
-
+        Reads the stored state of one package, or of all packages.
+    .PARAMETER StatePath
+        Path of the checked-out state branch.
     .PARAMETER PackageIdentifier
-        Optional package identifier to retrieve. If omitted, returns all entries.
-
+        Returns only this package's entry, or $null when it has none.
     .OUTPUTS
-        The state entry for the specified package, or a hashtable of all entries.
-        Returns $null if the file or entry doesn't exist.
+        One entry, or a dictionary from package identifier to entry.
     #>
     [CmdletBinding()]
     param(
-        [Parameter(Mandatory = $true)]
-        [string] $StateFilePath,
-
-        [Parameter(Mandatory = $false)]
+        [Parameter(Mandatory)] [string] $StatePath,
         [string] $PackageIdentifier
     )
 
-    if (-not (Test-Path -Path $StateFilePath -PathType Leaf)) {
-        return $null
+    if ($PackageIdentifier) {
+        $file = Get-PackageStateFile $StatePath $PackageIdentifier
+        if (-not (Test-Path -LiteralPath $file -PathType Leaf)) { return $null }
+        return ConvertFrom-StateJson (Get-Content -LiteralPath $file -Raw) $file
     }
 
-    $stateData = Get-Content -Path $StateFilePath -Raw -ErrorAction Stop | ConvertFrom-Json -AsHashtable -ErrorAction Stop
-
-    if ([string]::IsNullOrWhiteSpace($PackageIdentifier)) {
-        return $stateData
+    $state = @{}
+    foreach ($file in Get-ChildItem -Path (Join-Path $StatePath 'packages') -Filter '*.json' -File -ErrorAction Ignore) {
+        $state[$file.BaseName] = ConvertFrom-StateJson (Get-Content -LiteralPath $file.FullName -Raw) $file.Name
     }
-
-    if ($stateData.ContainsKey($PackageIdentifier)) {
-        return $stateData[$PackageIdentifier]
-    }
-
-    return $null
+    return $state
 }

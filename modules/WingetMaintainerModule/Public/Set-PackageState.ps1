@@ -4,11 +4,11 @@ function Set-PackageState {
         Creates or updates a package validation state entry in the state file.
 
     .DESCRIPTION
-        If the same version and manifestHash already exist, increments validationCount and updates state/description/timestamp.
+        If the same version and manifestHash already exist, increments validationCount and updates state/timestamp.
         If version or manifestHash differ, resets the entry entirely (new manifest supersedes old state).
 
-    .PARAMETER StateFilePath
-        Path to the package-state.json file.
+    .PARAMETER StatePath
+        Path of the checked-out state branch.
 
     .PARAMETER PackageIdentifier
         The winget package identifier (e.g., "MongoDB.Server").
@@ -24,14 +24,11 @@ function Set-PackageState {
 
     .PARAMETER State
         Validation state: "VALIDATION_PASSED" or "VALIDATION_FAILED".
-
-    .PARAMETER Description
-        Optional description of the validation result (e.g., failure reason).
     #>
     [CmdletBinding()]
     param(
         [Parameter(Mandatory = $true)]
-        [string] $StateFilePath,
+        [string] $StatePath,
 
         [Parameter(Mandatory = $true)]
         [string] $PackageIdentifier,
@@ -43,54 +40,27 @@ function Set-PackageState {
         [string] $ManifestHash,
 
         [Parameter(Mandatory = $true)]
+        [AllowEmptyCollection()]
         [string[]] $InstallerHashes,
 
         [Parameter(Mandatory = $true)]
         [ValidateSet('VALIDATION_PASSED', 'VALIDATION_FAILED')]
-        [string] $State,
-
-        [Parameter(Mandatory = $false)]
-        [string] $Description
+        [string] $State
     )
 
-    # Load existing state or create new
-    $stateData = @{}
-    if (Test-Path -Path $StateFilePath -PathType Leaf) {
-        $stateData = Get-Content -Path $StateFilePath -Raw -ErrorAction Stop | ConvertFrom-Json -AsHashtable -ErrorAction Stop
-    }
+    $now = [datetime]::UtcNow.ToString('o')
+    $entry = Get-PackageState -StatePath $StatePath -PackageIdentifier $PackageIdentifier
+    if ($null -eq $entry) { $entry = [ordered]@{} }
 
-    $now = (Get-Date).ToUniversalTime().ToString('o')
-    $existingEntry = if ($stateData.ContainsKey($PackageIdentifier)) { $stateData[$PackageIdentifier] } else { $null }
-
-    if ($null -ne $existingEntry -and $existingEntry.version -eq $Version -and $existingEntry.manifestHash -eq $ManifestHash) {
-        # Same manifest — increment count, update state
-        $existingEntry.validationCount = [int]$existingEntry.validationCount + 1
-        $existingEntry.state = $State
-        $existingEntry.lastUpdated = $now
-        if (-not [string]::IsNullOrWhiteSpace($Description)) {
-            $existingEntry.description = $Description
-        }
-        $existingEntry.installerHashes = @($InstallerHashes)
+    $isSameManifest = $entry['version'] -eq $Version -and $entry['manifestHash'] -eq $ManifestHash
+    if (-not $isSameManifest) {
+        # Anything recorded for the previous manifest is outdated.
+        $entry = [ordered]@{ version = $Version; manifestHash = $ManifestHash; validationCount = 0 }
     }
-    else {
-        # New version or new manifest — reset entry
-        $stateData[$PackageIdentifier] = @{
-            version         = $Version
-            manifestHash    = $ManifestHash
-            installerHashes = @($InstallerHashes)
-            state           = $State
-            validationCount = 1
-            description     = if (-not [string]::IsNullOrWhiteSpace($Description)) { $Description } else { '' }
-            lastUpdated     = $now
-        }
-    }
+    $entry['installerHashes'] = @($InstallerHashes)
+    $entry['state'] = $State
+    $entry['validationCount'] = [int] $entry['validationCount'] + 1
+    $entry['lastUpdated'] = $now
 
-    # Ensure directory exists
-    $directory = Split-Path -Path $StateFilePath -Parent
-    if (-not (Test-Path -Path $directory -PathType Container)) {
-        New-Item -Path $directory -ItemType Directory -Force | Out-Null
-    }
-
-    # Write state file with consistent formatting
-    $stateData | ConvertTo-Json -Depth 5 | Set-Content -Path $StateFilePath -Encoding utf8 -Force
+    Write-StateFile -Path (Get-PackageStateFile $StatePath $PackageIdentifier) -Entry $entry
 }

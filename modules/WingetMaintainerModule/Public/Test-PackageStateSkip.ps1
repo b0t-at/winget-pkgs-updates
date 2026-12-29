@@ -9,8 +9,8 @@ function Test-PackageStateSkip {
         previously passed, or fewer failures than threshold). The hold expires after RetryAfterDays, so
         that failures caused by the runner rather than the package do not block a version forever.
 
-    .PARAMETER StateFilePath
-        Path to the package-state.json file.
+    .PARAMETER StatePath
+        Path of the checked-out state branch.
 
     .PARAMETER PackageIdentifier
         The winget package identifier.
@@ -34,7 +34,7 @@ function Test-PackageStateSkip {
     [OutputType([bool])]
     param(
         [Parameter(Mandatory = $true)]
-        [string] $StateFilePath,
+        [string] $StatePath,
 
         [Parameter(Mandatory = $true)]
         [string] $PackageIdentifier,
@@ -52,7 +52,7 @@ function Test-PackageStateSkip {
         [int] $RetryAfterDays = 7
     )
 
-    $entry = Get-PackageState -StateFilePath $StateFilePath -PackageIdentifier $PackageIdentifier
+    $entry = Get-PackageState -StatePath $StatePath -PackageIdentifier $PackageIdentifier
 
     if ($null -eq $entry) {
         return $false
