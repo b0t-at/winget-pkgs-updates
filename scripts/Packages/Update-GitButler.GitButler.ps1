@@ -1,23 +1,15 @@
 $websiteURL = "https://app.gitbutler.com/releases/release"
-$releaseNotesURL = "https://github.com/gitbutlerapp/gitbutler/releases"
 
 $website = Invoke-WebRequest -Uri $websiteURL -UseBasicParsing
 $WebsiteContent = $website.Content
 $LatestJSON = $WebsiteContent | ConvertFrom-Json
 
 $latestVersionUrl = ($LatestJSON.platforms.'windows-x86_64'.url).Replace(".zip", "")
-$releaseNotesJSON = $LatestJSON.notes
 
 $latestVersion = $LatestJSON[0].Version
 
-# Convert the extracted content to YAML format
-$yamlContent = "ReleaseNotes: |-`n"
-$lines = $releaseNotesJSON -split "`n"
-foreach ($line in $lines) {
-    $yamlContent += "  $line`n"
-}
-
-$releaseNotes = $yamlContent.trim() + "`nReleaseNotesUrl: $releaseNotesURL"
+# Plain text: Update-WingetPackage builds the YAML.
+$releaseNotes = "$($LatestJSON.notes)".Trim()
 
 return [PSCustomObject]@{
     Version = $latestVersion
