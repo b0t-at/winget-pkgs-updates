@@ -80,6 +80,41 @@ function Select-ValidatedPackage {
     $Generated | Where-Object { "validated__$($_.PackageName)__$($_.version)" -cin $ArtifactNames }
 }
 
+function Get-GenerationHold {
+    <#
+    .SYNOPSIS
+        Lists the packages that would stop for the same reason in the next run.
+    .PARAMETER Outcomes
+        The files written by Write-GenerationOutcome.ps1.
+    .PARAMETER Selected
+        The entries of the generation matrix. Entries without `precheck` are left
+        out: the update check does not know their pending version, so a hold
+        could suppress a new one.
+    .OUTPUTS
+        Parameters for Set-PackageStateHold.
+    #>
+    [CmdletBinding()]
+    [OutputType([hashtable])]
+    param(
+        [Parameter(Mandatory)] [AllowEmptyCollection()] [object[]] $Outcomes,
+        [Parameter(Mandatory)] [AllowEmptyCollection()] [object[]] $Selected
+    )
+
+    # Other stops, such as a crash or a release that is too fresh, can end at any time.
+    $lastingReasons = 'QuestionsRequired', 'BlockedByUpstreamVerdict', 'BlockedByUpstreamValidation', 'NoReleaseFound', 'PRExists', 'VersionExists'
+    foreach ($outcome in $Outcomes) {
+        $precheck = ($Selected | Where-Object id -CEQ $outcome.package | Select-Object -First 1).precheck
+        if ($outcome.reason -cnotin $lastingReasons -or -not $precheck) { continue }
+        @{
+            PackageIdentifier = $outcome.package
+            Version           = $precheck.version
+            EntryHash         = $precheck.entryHash
+            Reason            = $outcome.reason
+            Detail            = "$($outcome.error)"
+        }
+    }
+}
+
 function ConvertTo-MatrixJson {
     <#
     .SYNOPSIS
@@ -115,6 +150,7 @@ function Format-GenerationSummary {
     $groups = [ordered]@{
         QuestionsRequired        = ':warning: Packages waiting on a safety-question decision', 'WinMatsch stopped at a safety question. Review the entry in the package list: URL architecture hints, `overridePack`, `allowStructuralRewrite`.'
         BlockedByUpstreamVerdict = ':no_entry: Packages blocked by stored upstream verdicts', 'The update would repeat a rejected winget-pkgs submission. Verdicts expire on their own; set `ignoreUpstreamVerdict: true` only after a review.'
+        NoReleaseFound           = ':ghost: Packages without a matching release', 'None of the newest releases matches the entry in the package list. Check `tagPattern`, or retire the entry if the stream has ended.'
         Failed                   = ':x: Failed generations', 'The generator or the package script failed. The job log has the details.'
     }
     $sections = foreach ($reason in $groups.Keys) {

@@ -15,6 +15,7 @@ pipeline code changes on `main`.
 flowchart LR
     check[Check for updates] --> generate[Generate]
     generate --> collectGenerated[Collect manifests]
+    generate --> holds[Record holds]
     collectGenerated --> validate["Validate<br>(self-hosted)"]
     validate --> collectValidated[Collect validated]
     collectValidated --> submit[Submit]
@@ -24,12 +25,14 @@ flowchart LR
     state -.-> collectGenerated
     check -.-> state
     record -.-> state
+    holds -.-> state
 ```
 
 | Job | Runs on | What it does |
 | --- | --- | --- |
 | `check-updates` | Ubuntu | Compares `github-releases-monitored.yml` with winget-pkgs and picks up to 30 random packages that need an update. Adds every package from `script-packages.yml`. |
 | `generate-manifest` | Windows, one job per package | Finds version and installer URLs, applies the [submission policies](README.md#submission-policies) and generates the manifest, by default with [WinMatsch](https://github.com/b0t-at/winmatsch). Uploads it as an artifact. |
+| `record-holds` | Ubuntu | Saves to the `state` branch which packages stopped for a reason that a retry does not change. |
 | `collect-generated` | Ubuntu | Builds the validation matrix. Leaves out manifests that already failed three times. |
 | `validate-and-test` | Self-hosted Windows, one job per package | Checks the manifest content, then installs it in Windows Sandbox. Uploads a marker when both pass. |
 | `collect-validated` | Ubuntu | Builds the submission matrix from the markers. |
@@ -66,12 +69,13 @@ human commits. Jobs check it out to `.state/`.
 | `winmatsch-feedback/*.json` | Reasons why winget-pkgs rejected earlier pull requests. WinMatsch reads them. | Upstream PR Hygiene |
 | `badges/*.json` | Package counts for the README | Update packages |
 
-A package file has three independent parts, and each is optional:
+A package file has four independent parts, and each is optional:
 
 | Fields | Meaning | Effect |
 | --- | --- | --- |
 | `version`, `manifestHash`, `installerHashes`, `state`, `validationCount`, `lastUpdated` | Result of the last validation. A different version or manifest starts the count again. | After three failures the same manifest is held for 7 days. Nightly and beta packages run at most every 3 days. |
 | `openPr` | An open pull request seen for a version | The update check skips the package without asking GitHub again for 24 hours. |
+| `hold` | The last attempt at a version stopped at a WinMatsch question, an earlier rejection, an existing pull request or published version, or found no matching release | The update check skips the package for 7 days, unless there is a new version or its list entry changes. |
 | `configHealth` | The configured download or repository no longer exists | The update check skips the package until the weekly check, or a maintainer, clears it. |
 
 **Writing.** `Save-PackageState` fetches the newest branch, applies only the

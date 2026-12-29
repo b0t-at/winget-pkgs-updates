@@ -648,7 +648,7 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
         Assert-Equal '7.7.7' $resolved.NameSourceVersion 'release name version is trimmed'
         Assert-Equal 'Skipped:OpenPrExists' (Get-ReasonFor $resolved.Selection 'Vendor.NameNew') 'resolved new version participates in the open-PR check'
         Assert-Equal 'Include:UnpredictableVersionSource' (Get-ReasonFor $resolved.Selection 'Vendor.NameEmpty') 'blank release name fails open'
-        Assert-Equal 'Include:UnpredictableVersionSource' (Get-ReasonFor $resolved.Selection 'Vendor.NoTagMatch') 'tagPattern without a matching stable release fails open'
+        Assert-Equal 'Include:NoReleaseFound' (Get-ReasonFor $resolved.Selection 'Vendor.NoTagMatch') 'tagPattern without a matching stable release fails open'
         Assert-Equal 'Include:UnpredictableVersionSource' (Get-ReasonFor $resolved.Selection 'Vendor.NoAssetMatch') 'ARPVERSION url without a matching asset fails open'
         Assert-Equal 'Include:UnpredictableVersionSource' (Get-ReasonFor $resolved.Selection 'Vendor.AssetCap') 'a full asset page fails open against truncation'
         Assert-Equal 'Include:UnpredictableVersionSource' (Get-ReasonFor $resolved.Selection 'Vendor.TagArpCombo') 'tagPattern plus ARPVERSION combination is not resolved'

@@ -63,13 +63,13 @@ Describe 'Update workflow tokens' {
         $writers = $jobs.Keys | Where-Object {
             $jobs[$_].Contains('permissions') -and $jobs[$_]['permissions'].Values -contains 'write'
         } | Sort-Object
-        $writers | Should -Be @('check-updates', 'record-validation')
+        $writers | Should -Be @('check-updates', 'record-holds', 'record-validation')
     }
 
     It 'persists checkout credentials only for the state in those jobs' {
         foreach ($jobName in $jobs.Keys) {
             foreach ($step in $jobs[$jobName]['steps'] | Where-Object { "$($_['uses'])" -like 'actions/checkout@*' }) {
-                $expected = $jobName -in 'check-updates', 'record-validation' -and $step['name'] -eq 'Checkout state'
+                $expected = $jobName -in 'check-updates', 'record-holds', 'record-validation' -and $step['name'] -eq 'Checkout state'
                 $step['with']['persist-credentials'] | Should -Be $expected -Because "$jobName/$($step['name'])"
             }
         }
@@ -100,6 +100,7 @@ Describe 'Update workflow submission' {
         $jobs['submit-pr']['if'] | Should -Not -Match 'vars\.'
         (Get-Step 'submit-pr' 'Submit PR')['env']['SUBMIT_PR'] | Should -BeExactly '${{ vars.SUBMIT_PR }}'
         $jobs['record-validation']['if'] | Should -Match "github\.ref == 'refs/heads/main' && "
+        $jobs['record-holds']['if'] | Should -Match "github\.ref == 'refs/heads/main' && "
         (Get-Step 'check-updates' 'Save package state')['if'] | Should -Be "github.ref == 'refs/heads/main'"
         foreach ($jobName in 'check-updates', 'generate-manifest') {
             $jobs[$jobName]['environment'] | Should -BeExactly '${{ github.ref == ''refs/heads/main'' && ''Production'' || ''Test'' }}'

@@ -135,7 +135,7 @@ function Update-WingetPackage {
             $trapVersion = if ($result.Version) { $result.Version } else { $latestVersion }
             Write-StepOutput ([ordered]@{
                 generated = 'false'
-                reason    = 'UnhandledError'
+                reason    = if ($_.Exception.Data['StepReason']) { $_.Exception.Data['StepReason'] } else { 'UnhandledError' }
                 version   = $trapVersion
                 generator = $trapGenerator
                 error     = "$_"

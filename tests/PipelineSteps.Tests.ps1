@@ -83,7 +83,9 @@ Describe 'Format-GenerationSummary' {
 Describe 'Write-GenerationOutcome.ps1' {
     It '<Reason> becomes <Expected>' -ForEach @(
         @{ Reason = 'QuestionsRequired'; Expected = 'QuestionsRequired' }
+        @{ Reason = 'PRExists'; Expected = 'PRExists' }
         @{ Reason = 'GeneratorFailed'; Expected = 'Failed' }
+        @{ Reason = 'UnhandledError'; Expected = 'Failed' }
         @{ Reason = $null; Expected = 'Failed' }
     ) {
         $env:PACKAGE_NAME = 'Vendor.App'
