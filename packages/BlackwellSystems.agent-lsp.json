@@ -7,5 +7,9 @@
     "9F5E8FB5A767EB48998C5F97D941176DDBD835702CC9B15016FADC0A5DE325B3"
   ],
   "version": "0.30.1",
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "0.30.3",
+    "checkedAt": "2026-12-29T13:35:54.4444732Z"
+  }
 }
