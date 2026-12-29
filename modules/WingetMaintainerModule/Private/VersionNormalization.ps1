@@ -117,6 +117,39 @@ function Get-WingetSortableVersionKey {
     return $key + '1'
 }
 
+function Get-WingetNewestVersion {
+    <#
+    .SYNOPSIS
+        Returns the newest of the version folders of a package.
+    .DESCRIPTION
+        Folders without a leading digit belong to other packages:
+        SublimeHQ/SublimeMerge also holds Dev and Portable. They only count when
+        there is nothing else.
+    #>
+    [OutputType([string])]
+    param([AllowNull()] [AllowEmptyCollection()] [string[]] $Versions)
+
+    $numbered = @($Versions -match '^v?\d')
+    $(if ($numbered) { $numbered } else { $Versions }) |
+        Sort-Object { Get-WingetSortableVersionKey -Version $_ } -Descending |
+        Select-Object -First 1
+}
+
+function Test-WingetVersionOlder {
+    <#
+    .SYNOPSIS
+        Tells whether a version is older than a published one.
+    #>
+    [OutputType([bool])]
+    param(
+        [Parameter(Mandatory)] [string] $Version,
+        [AllowNull()] [AllowEmptyString()] [string] $PublishedVersion
+    )
+
+    if (-not $PublishedVersion) { return $false }
+    return (Get-WingetSortableVersionKey -Version $Version) -lt (Get-WingetSortableVersionKey -Version $PublishedVersion)
+}
+
 function Get-WingetNumericVersionAlias {
     param([AllowNull()] [string] $Version)
 

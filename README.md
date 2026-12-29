@@ -116,6 +116,7 @@ stops (reason in the job output) when one of these holds applies:
 | `ReleaseTooFresh` | The GitHub release is younger than the minimum age, measured from the newest of the release's publish time and the upload time of the assets the package uses. Disabled by default (`0`); set globally via `WINGET_MIN_RELEASE_AGE_HOURS` or per package via `minReleaseAgeHours` on the list entry, e.g. `48` for packages whose publisher files their own PR within a day. |
 | `BlockedByUpstreamValidation` | The bot's previous PR for the identical version was closed unmerged with a blocking label (`Validation-Defender-Error`, `Binary-Validation-Error`, `Validation-Certificate-Root`, `URL-Validation-Error`, `Validation-Unattended-Failed`, `Validation-Installation-Error`, `Validation-Shell-Execute`, `Blocking-Issue`, `DriverInstall`). A new upstream version is submitted normally. |
 | `BlockedByUpstreamVerdict` | WinMatsch's upstream verdict store blocks repeats of a rejected version, unchanged installer traits after an installation failure, rejected URLs that are still present, and certificate rejections. Verdicts expire after 30 days and are pruned when the associated winget-pkgs PR merges. Set `ignoreUpstreamVerdict: true` on a reviewed list entry to pass `--ignore-upstream-verdict` and bypass the hold. |
+| `OlderThanPublished` | The script of a package in `script-packages.yml` found a version older than the newest one in winget-pkgs. GitHub packages are not checked, because a repository can still release an older line. |
 | `HeldForWaivedValidation` | The bot's open PR for an older version carries a moderator `Waived-*` label. Newer versions wait up to 30 days from the waiver/PR creation so a granted validation waiver is not lost by superseding the PR. |
 
 The update precheck additionally skips `ChannelCooldown` packages: identifiers
@@ -125,7 +126,7 @@ most once every 3 days, regardless of the previous run's verdict.
 It also skips `Held` packages, whose last attempt stopped at a WinMatsch
 question, a rejection, an existing pull request or published version, or found
 no matching release. The summary of each run lists them. They are tried again
-after 7 days, for a new version, or when their list entry changes. To retry one
+after 7 days, for a new version, or when their list entry or script changes. To retry one
 earlier, remove `hold` from its file on the
 [`state` branch](ARCHITECTURE.md#state).
 

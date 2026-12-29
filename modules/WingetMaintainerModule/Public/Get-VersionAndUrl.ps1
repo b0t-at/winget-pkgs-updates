@@ -4,7 +4,7 @@ Function Get-VersionAndUrl {
         [Parameter(Mandatory = $false)] [string] $WebsiteURL
     )
 
-    $scriptPath = ".\scripts\Packages\Update-$($wingetPackage).ps1"
+    $scriptPath = "./scripts/Packages/Update-$($wingetPackage).ps1"
 
     if (-not (Test-Path -Path $scriptPath)) {
         throw "The script '$scriptPath' does not exist. Run from the repository root and check the package identifier."

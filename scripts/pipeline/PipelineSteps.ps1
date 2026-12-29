@@ -151,6 +151,7 @@ function Format-GenerationSummary {
         QuestionsRequired        = ':warning: Packages waiting on a safety-question decision', 'WinMatsch stopped at a safety question. Review the entry in the package list: URL architecture hints, `overridePack`, `allowStructuralRewrite`.'
         BlockedByUpstreamVerdict = ':no_entry: Packages blocked by stored upstream verdicts', 'The update would repeat a rejected winget-pkgs submission. Verdicts expire on their own; set `ignoreUpstreamVerdict: true` only after a review.'
         NoReleaseFound           = ':ghost: Packages without a matching release', 'None of the newest releases matches the entry in the package list. Check `tagPattern`, or retire the entry if the stream has ended.'
+        OlderThanPublished       = ':rewind: Packages with a version older than the published one', 'The package script found an older version than winget-pkgs has. Check the website and the script in `scripts/Packages`.'
         Failed                   = ':x: Failed generations', 'The generator or the package script failed. The job log has the details.'
     }
     $sections = foreach ($reason in $groups.Keys) {

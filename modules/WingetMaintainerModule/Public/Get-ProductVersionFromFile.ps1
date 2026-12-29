@@ -25,11 +25,12 @@ function Get-ProductVersionFromFile {
         throw "'$WebsiteURL' contains no installer."
     }
 
-    if ($null -eq $file.VersionInfo) {
+    $fileVersionInfo = if ($IsWindows) { $file.VersionInfo } else { Get-PeProductVersion -Path $file.FullName }
+    if ($null -eq $fileVersionInfo) {
         throw "'$WebsiteURL' has no version info."
     }
 
-    $versionInfo = $file.VersionInfo.$VersionInfoProperty
+    $versionInfo = $fileVersionInfo.$VersionInfoProperty
     if ($null -eq $versionInfo) {
         throw "'$WebsiteURL' has no $VersionInfoProperty."
     }
