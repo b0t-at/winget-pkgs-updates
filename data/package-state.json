@@ -1362,8 +1362,8 @@
     "manifestHash": "8182EF8256A19FD340BB315D70B4F264A4E92FFD87DB46E39A6C88C139F330BB",
     "lastUpdated": "2026-12-26T04:43:35.0996746Z",
     "openPr": {
-      "version": "1.2.10",
-      "checkedAt": "2026-12-28T08:22:09.7473634Z"
+      "checkedAt": "2026-12-29T08:59:11.8614388Z",
+      "version": "1.2.10"
     }
   },
   "CargoLambda.CargoLambda": {
@@ -1809,11 +1809,7 @@
     "version": "0.35.0",
     "lastUpdated": "2026-11-20T20:06:18.5320671Z",
     "description": "",
-    "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
-    "openPr": {
-      "version": "0.35.0",
-      "checkedAt": "2026-12-28T08:21:06.3458646Z"
-    }
+    "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB"
   },
   "CrewHaus.CLI": {
     "state": "VALIDATION_PASSED",
@@ -2906,8 +2902,8 @@
     ],
     "description": "",
     "openPr": {
-      "version": "3.4.9",
-      "checkedAt": "2026-12-28T08:21:08.8576449Z"
+      "checkedAt": "2026-12-29T08:58:04.5121482Z",
+      "version": "3.4.9"
     }
   },
   "Fly-io.flyctl": {
@@ -4974,8 +4970,8 @@
     "manifestHash": "76C706C2B1F73E63CDB932725FC2F228903B29A7BFD224D9C01420E24AEE6C4D",
     "lastUpdated": "2026-12-26T04:43:35.0519224Z",
     "openPr": {
-      "version": "2.2.1.7",
-      "checkedAt": "2026-12-28T08:21:10.3347562Z"
+      "checkedAt": "2026-12-29T08:58:06.7171159Z",
+      "version": "2.2.1.7"
     }
   },
   "LibreHardwareMonitor.LibreHardwareMonitor": {
@@ -5540,8 +5536,8 @@
     "description": "",
     "manifestHash": "D79AD8C42A131BFC541325962C417356E026DD89313FB73432E85BF5099AC009",
     "openPr": {
-      "version": "1.7.756201",
-      "checkedAt": "2026-12-28T08:21:10.8879733Z"
+      "checkedAt": "2026-12-29T08:58:07.050909Z",
+      "version": "1.7.756201"
     }
   },
   "Microsoft.DSC": {
@@ -5648,11 +5644,7 @@
       "50C441F39C7087679BC23A957FD1AE1C67A0B47DFE7B93EF611921F41FD5697C",
       "7C82DECB3914A960494DE072FB0D9C6A16BE9A4269B7503451595D4FE45D0F4E"
     ],
-    "description": "",
-    "openPr": {
-      "version": "1.11.0",
-      "checkedAt": "2026-12-28T08:21:11.4240166Z"
-    }
+    "description": ""
   },
   "Microsoft.Wassette": {
     "state": "VALIDATION_PASSED",
@@ -9199,11 +9191,7 @@
       "A091233B41AD3EBD2277892AD9EF077148F1720171AE225C041E895E573343FE",
       "24F28F6D78C0346012F6F7B7AF71BCE882CD168F13B9A205E826E7002C5BA340"
     ],
-    "validationCount": 1,
-    "openPr": {
-      "version": "5.7.2",
-      "checkedAt": "2026-12-28T08:21:15.6339952Z"
-    }
+    "validationCount": 1
   },
   "termio.soft-jp.com.TermioWin": {
     "version": "1.2.24",
