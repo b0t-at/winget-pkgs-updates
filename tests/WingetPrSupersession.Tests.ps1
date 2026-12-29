@@ -71,6 +71,21 @@ Describe 'WingetPrSupersession' {
             throw "Newest PR 251 should be kept as current, got: $($byNumber[251] | ConvertTo-Json -Compress)"
         }
 
+        Write-Host 'TEST: the release supersedes its release candidate, not the other way around'
+        foreach ($case in @(
+                @{ Open = '1.2.0-rc1'; New = '1.2.0'; Expected = 1 },
+                @{ Open = '1.2.0'; New = '1.2.0-rc1'; Expected = 0 }
+            )) {
+            $openPrs = @([PSCustomObject]@{ number = 150; title = "Update version: Foo.Bar version $($case.Open)" })
+            $selected = @(& $module {
+                    param($OpenPrs, $NewVersion)
+                    Select-WingetSupersededOpenPrs -OpenPrs $OpenPrs -PackageIdentifier 'Foo.Bar' -NewVersion $NewVersion
+                } $openPrs $case.New)
+            if ($selected.Count -ne $case.Expected) {
+                throw "Expected $($case.Expected) pull request(s) for $($case.Open) selected by $($case.New), got: $($selected | ConvertTo-Json -Compress)"
+            }
+        }
+
         Write-Host 'TEST: version comparison is numeric, not lexicographic'
         $openPrs = @([PSCustomObject]@{ number = 200; title = 'Update version: Foo.Bar version 9.0.0' })
         $selected = @(& $module {

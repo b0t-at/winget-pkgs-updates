@@ -59,3 +59,62 @@ Describe 'Find-WingetPublishedVersionMatch' {
         }
     }
 }
+
+Describe 'Get-WingetSortableVersionKey' {
+    It 'sorts <Older> below <Newer>' -ForEach @(
+        # Prereleases
+        @{ Older = '1.2.0-rc1'; Newer = '1.2.0' }
+        @{ Older = '1.2.0-beta.2'; Newer = '1.2.0' }
+        @{ Older = '1.2.0-RC1'; Newer = '1.2.0' }
+        @{ Older = '1.2.0rc1'; Newer = '1.2.0' }
+        @{ Older = '1.2.0.beta'; Newer = '1.2.0' }
+        @{ Older = '2026.1 EAP'; Newer = '2026.1' }
+        @{ Older = '1.2.0-pre-release.3'; Newer = '1.2.0' }
+        @{ Older = '1.2.0-rc1'; Newer = '1.2' }
+        @{ Older = '1.2-rc1'; Newer = '1.2.0' }
+        @{ Older = '1.1.9'; Newer = '1.2.0-rc1' }
+        @{ Older = '1.2.0-rc1'; Newer = '1.2.0.1' }
+        @{ Older = '1.2.0-alpha.9'; Newer = '1.2.0-beta.1' }
+        @{ Older = '1.2.0-beta.2'; Newer = '1.2.0-rc1' }
+        @{ Older = '1.2.0-rc'; Newer = '1.2.0-rc1' }
+        @{ Older = '1.2.0-rc.2'; Newer = '1.2.0-rc10' }
+        @{ Older = '1.2.0-beta'; Newer = '1.2.0-mac' }
+        # Suffixes that are not prereleases
+        @{ Older = '3.9'; Newer = '3.9a' }
+        @{ Older = '3.9a'; Newer = '3.9b' }
+        @{ Older = '3.9a'; Newer = '3.10' }
+        @{ Older = '0.3.37'; Newer = '0.3.37-hotfix1' }
+        @{ Older = '8.1.4'; Newer = '8.1.4-1' }
+        @{ Older = '8.1.4-2'; Newer = '8.1.4-10' }
+        @{ Older = '1.2.0'; Newer = '1.2.0-devolutions' }
+        # Plain numbers
+        @{ Older = '1.9.0'; Newer = '1.10.0' }
+        @{ Older = '1.2'; Newer = '1.2.1' }
+        @{ Older = '1.2.0'; Newer = '1.2.0.1' }
+    ) {
+        InModuleScope WingetMaintainerModule -Parameters @{ Older = $Older; Newer = $Newer } {
+            $olderKey = Get-WingetSortableVersionKey -Version $Older
+            $newerKey = Get-WingetSortableVersionKey -Version $Newer
+            $olderKey -lt $newerKey | Should -BeTrue
+            @($newerKey, $olderKey | Sort-Object)[0] | Should -Be $olderKey
+        }
+    }
+
+    It 'returns an empty key without a version' {
+        InModuleScope WingetMaintainerModule {
+            Get-WingetSortableVersionKey -Version $null | Should -Be ''
+        }
+    }
+}
+
+Describe 'Test-PackageAndVersionInGithub' {
+    It 'reports the release as the latest published version, not its release candidate' {
+        InModuleScope WingetMaintainerModule {
+            Mock Get-WingetPublishedVersionsFromGitHub {
+                [PSCustomObject]@{ PackageExists = $true; Versions = @('1.1.0', '1.2.0', '1.2.0-rc1') }
+            }
+            $result = Test-PackageAndVersionInGithub -latestVersion '1.3.0' -wingetPackage 'Foo.Bar'
+            $result.LatestPublishedVersion | Should -Be '1.2.0'
+        }
+    }
+}
