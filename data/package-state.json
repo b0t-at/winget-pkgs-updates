@@ -2019,7 +2019,7 @@
     ],
     "state": "VALIDATION_FAILED",
     "openPr": {
-      "checkedAt": "2026-12-28T12:19:38.2036893Z",
+      "checkedAt": "2026-12-29T12:19:56.9930916Z",
       "version": "3.61.1"
     }
   },
@@ -3813,7 +3813,11 @@
     ],
     "validationCount": 1,
     "description": "",
-    "lastUpdated": "2026-12-29T09:17:25.4911088Z"
+    "lastUpdated": "2026-12-29T09:17:25.4911088Z",
+    "openPr": {
+      "checkedAt": "2026-12-29T12:18:50.3336629Z",
+      "version": "0.19.0"
+    }
   },
   "Hiddify.Next": {
     "manifestHash": "A4BC06E17DC45BF87A765AC86996BCC39E8146B2882AAB2144B33BCF3DE26CA4",
