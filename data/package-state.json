@@ -244,16 +244,16 @@
     "lastUpdated": "2026-10-28T12:41:12.8538476Z"
   },
   "aimotrens.impulsar": {
-    "state": "VALIDATION_PASSED",
-    "description": "",
-    "installerHashes": [
-      "FBC90E9734A41EF669F6BCAB5BB9CC9FB1966608167D92A3B4E83C0A2C788ED6",
-      "4FE721D508F211B42E781F5F67347ECBD92D32A3FD08D1C7C0464203477D379E"
-    ],
+    "version": "0.19.19",
+    "manifestHash": "965F2A987AE92E0FFCB87C54CC63B5E54C29B585FA30F672B641437660A23494",
     "validationCount": 1,
-    "version": "0.19.18",
-    "manifestHash": "8AB6A8731CCC7E140DC6B05BA80230BC1F61DBABC07B20D0340D41BA3E8ACFE4",
-    "lastUpdated": "2026-12-12T01:06:20.625791Z"
+    "lastUpdated": "2026-12-29T05:11:57.9166731Z",
+    "installerHashes": [
+      "8626281403B2943276789163DDFE390A80CD21AFFEE67CED524DBF3C7248ACC3",
+      "920276ADE0FE6BBE22545DD7C68252665FEA81B5B554804C2FD60A25AD36D950"
+    ],
+    "description": "",
+    "state": "VALIDATION_PASSED"
   },
   "alegauss.ClaudeCodeTray": {
     "validationCount": 1,
@@ -3098,16 +3098,16 @@
     }
   },
   "GAM-Team.gam.Portable": {
-    "state": "VALIDATION_PASSED",
-    "version": "7.57.04",
-    "description": "",
-    "lastUpdated": "2026-12-25T08:58:24.7402388Z",
-    "manifestHash": "330B958D7BF778CDC658A6100B10192EC92F815624E317ACBEC823855D8A0B34",
+    "version": "7.57.05",
+    "manifestHash": "A6133E486712D5E54DFCFBA4AB974776B95851262F1902CD7D891A10D130DD89",
+    "validationCount": 1,
+    "lastUpdated": "2026-12-29T05:11:58.0014794Z",
     "installerHashes": [
-      "94C83BB037D739D97F60485E26420D30D610EFFE0A055B5B5BB8F61FB337E37D",
-      "FD3883211100C65DD42439143265EC110BA0A12BE8A285B0E0D9F6621099867E"
+      "7A1E8D2D79C7B118B3209E0B0861D7312B86CA1BAB7F364DCF5BE0A6B66C4CA7",
+      "18907D52B92FAEA07E2915D840C39D24DE02CCFD9E1FC9995C38F8F9BCAD21E8"
     ],
-    "validationCount": 1
+    "description": "",
+    "state": "VALIDATION_PASSED"
   },
   "GAM-Team.GotYourBack": {
     "version": "1.98",
@@ -3306,15 +3306,15 @@
     "manifestHash": "C8931CAD1D8866DA87C26E370108810C811E933B5A6ACD854DB16879148383D1"
   },
   "git-cola.git-cola": {
-    "state": "VALIDATION_PASSED",
-    "description": "",
-    "installerHashes": [
-      "1A9CA2AAF3F0657CA697C2D4677F3C6F5740CD4138E50B058647436908B6B5D7"
-    ],
+    "version": "4.21.0",
+    "manifestHash": "DFBFE375C4A5F6D473BBEABBAA5D55ADB272C25F524919A6044F06120D4DEF29",
     "validationCount": 1,
-    "lastUpdated": "2026-11-28T00:56:06.4560782Z",
-    "version": "4.20.1",
-    "manifestHash": "7A2ACE8125B942F2D4221D2FCE09A4805CE2E44C9370D2BC17B6A2A19C97763C"
+    "lastUpdated": "2026-12-29T05:11:57.9617285Z",
+    "installerHashes": [
+      "3F0CEA722516BCEA48283389026DB3B501D794584E50EBD330C1A47A43BC73EC"
+    ],
+    "description": "",
+    "state": "VALIDATION_PASSED"
   },
   "GitButler.GitButler": {
     "manifestHash": "96AABDA9FC583C8838621B15ECCD1361935A7DBF42FAB2731DC40AEF623D9D9B",
@@ -3591,15 +3591,15 @@
     "description": ""
   },
   "h3poteto.fedistar": {
-    "description": "",
+    "version": "1.13.5",
+    "manifestHash": "00B08B3EE7D8EB663C582330DC7CE052A636F92E00432D51EE8B6B0C3254356C",
     "validationCount": 1,
-    "manifestHash": "A53B08293DF9C622E2ECF32DE47A3111CFDFC289CD257B1261B4B03178DF8684",
+    "lastUpdated": "2026-12-29T05:11:58.0233691Z",
     "installerHashes": [
-      "B2BCAFD830AF556E5F321049E29A529D1A3CEF022E51ADB3D21B55A37F9F4270"
+      "6ABF6B5F8C2259A3BC8ADBFA7DF8607225B54661F06506F2A14114B52C66FA67"
     ],
-    "lastUpdated": "2026-12-05T20:32:25.4179767Z",
-    "state": "VALIDATION_PASSED",
-    "version": "1.13.4"
+    "description": "",
+    "state": "VALIDATION_PASSED"
   },
   "h3poteto.whalebird-desktop": {
     "state": "VALIDATION_PASSED",
@@ -4144,15 +4144,15 @@
     "version": "0.15.2"
   },
   "instaloader.instaloader": {
+    "version": "4.16.2",
+    "manifestHash": "C858A473E4170BC8E7F5E9847145E2E296F0AB05EE7D1DE504A9CD1E59EA26AE",
     "validationCount": 1,
-    "description": "",
+    "lastUpdated": "2026-12-29T05:11:58.0770127Z",
     "installerHashes": [
-      "EFD7188E54768CDE310015BA8BFC4A44E8DBC145E43F5FACAAC24D5E75FCE21D"
+      "1232AF5FAE6B8B950BD65165AA2B6653CFCA11C28B3B56A5BA1F661C137B6B69"
     ],
-    "version": "4.16.1",
-    "state": "VALIDATION_PASSED",
-    "manifestHash": "71EE7BD8F40EF48AADC1DB49F5FBE23B4F11BBD7880EAA7A35EFFCE863930AA5",
-    "lastUpdated": "2026-11-29T20:43:15.1258873Z"
+    "description": "",
+    "state": "VALIDATION_PASSED"
   },
   "Internxt.Drive": {
     "state": "VALIDATION_PASSED",
@@ -8451,15 +8451,15 @@
     "manifestHash": "E287E5EFDF457EB47DC8F18007B1E361CAE20763BDA63DD266E50CCF3C4BAC3A"
   },
   "skyhook-io.Radar": {
-    "installerHashes": [
-      "788410EE79D5B8FDD63F75CE80A094D1D89CFE5388BD0EBFD661AD02D1D15218"
-    ],
-    "lastUpdated": "2026-12-25T16:31:16.9640916Z",
-    "state": "VALIDATION_PASSED",
-    "description": "",
-    "manifestHash": "A94BC8E118376F6027E5D80719F8A5E78AC05F0B499B694119F006D13534B4DE",
+    "version": "1.25.1",
+    "manifestHash": "5D6F8CFF8F59AE8EF7BB5770CD9C942C3DEF4A4FE807A88783D27AD89249B415",
     "validationCount": 1,
-    "version": "1.25.0"
+    "lastUpdated": "2026-12-29T05:11:58.0549026Z",
+    "installerHashes": [
+      "C6B624AB01C9F3233922314BD5A47737A8860B86D66CFD6AE326156802C517D8"
+    ],
+    "description": "",
+    "state": "VALIDATION_PASSED"
   },
   "Skylot.jadx": {
     "version": "1.5.7",
