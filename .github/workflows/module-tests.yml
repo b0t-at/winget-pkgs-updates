@@ -90,6 +90,19 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: ./scripts/Update-PinnedTools.ps1
 
+      # Reads the package lists. The Ubuntu image includes it.
+      - name: Install yq
+        if: matrix.os == 'windows-latest'
+        shell: pwsh
+        env:
+          YQ_VERSION: 4.44.3
+          YQ_SHA256: d509d51e6db30ebb7c9363b7ca8714224f93a456a421d7a7819ab564b868acc7
+        run: |
+          $folder = New-Item -ItemType Directory "$env:RUNNER_TEMP/yq"
+          Invoke-WebRequest "https://github.com/mikefarah/yq/releases/download/v$env:YQ_VERSION/yq_windows_amd64.exe" -OutFile "$folder/yq.exe"
+          if ((Get-FileHash "$folder/yq.exe").Hash -ne $env:YQ_SHA256) { throw 'yq does not match its pinned hash.' }
+          "$folder" >> $env:GITHUB_PATH
+
       - name: Run tests
         shell: pwsh
         run: ./tests/Invoke-Tests.ps1

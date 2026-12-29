@@ -691,6 +691,8 @@ Describe 'Update-WingetPackage' {
         Write-Host 'TEST: early validation failures write the failure payload before throwing'
         $earlyValidationResult = & $module {
             $originalGitHubOutput = $env:GITHUB_OUTPUT
+            $originalToken = $env:GITHUB_TOKEN
+            $env:GITHUB_TOKEN = 'test'
             $outputFile = Join-Path ([IO.Path]::GetTempPath()) "winget-early-failure-$([guid]::NewGuid().ToString('N')).txt"
             $env:GITHUB_OUTPUT = $outputFile
             try {
@@ -710,6 +712,7 @@ Describe 'Update-WingetPackage' {
                 }
             }
             finally {
+                $env:GITHUB_TOKEN = $originalToken
                 $env:GITHUB_OUTPUT = $originalGitHubOutput
                 Remove-Item -LiteralPath $outputFile -Force -ErrorAction SilentlyContinue
             }

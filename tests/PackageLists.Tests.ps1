@@ -1,17 +1,13 @@
 $ErrorActionPreference = 'Stop'
 
-# Windows runners have no yq; the Linux job covers the lists.
-$skip = $IsWindows -and -not (Get-Command yq -ErrorAction Ignore)
-
 BeforeAll {
-    if ($IsWindows -and -not (Get-Command yq -ErrorAction Ignore)) { return }
     $repositoryRoot = Split-Path -Parent $PSScriptRoot
     Import-Module (Join-Path $repositoryRoot 'modules/WingetMaintainerModule/WingetMaintainerModule.psd1') -Force -WarningAction SilentlyContinue
     $monitored = @(Get-MonitoredPackage -Path (Join-Path $repositoryRoot 'github-releases-monitored.yml'))
     $scripted = @(Get-MonitoredPackage -Path (Join-Path $repositoryRoot 'script-packages.yml'))
 }
 
-Describe 'Package lists' -Skip:$skip {
+Describe 'Package lists' {
     It 'github-releases-monitored.yml matches its schema' {
         $json = ConvertTo-Json -InputObject $monitored -Depth 5
         Test-Json -Json $json -SchemaFile (Join-Path $repositoryRoot 'github-releases-monitored.schema.json') -ErrorAction Stop | Should -BeTrue

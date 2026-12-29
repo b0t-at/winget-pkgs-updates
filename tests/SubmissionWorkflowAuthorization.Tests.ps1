@@ -1,8 +1,8 @@
 BeforeAll {
-    Import-Module powershell-yaml
     $repositoryRoot = Split-Path -Parent $PSScriptRoot
-    $script:workflowText = Get-Content -LiteralPath (Join-Path $repositoryRoot '.github/workflows/update-packages.yml') -Raw
-    $script:workflow = ConvertFrom-Yaml $script:workflowText
+    $workflowPath = Join-Path $repositoryRoot '.github/workflows/update-packages.yml'
+    $script:workflowText = Get-Content -LiteralPath $workflowPath -Raw
+    $script:workflow = yq --output-format json '.' $workflowPath | ConvertFrom-Json -AsHashtable
     $script:jobs = $script:workflow['jobs']
     $script:probeAction = Get-Content -LiteralPath (Join-Path $repositoryRoot '.github/actions/probe-winget-upstream-read/action.yml') -Raw
 

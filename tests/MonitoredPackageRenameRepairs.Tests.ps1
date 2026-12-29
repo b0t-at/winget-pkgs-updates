@@ -1,7 +1,4 @@
-# Windows runners have no yq; the Linux job covers the lists.
-$skip = $IsWindows -and -not (Get-Command yq -ErrorAction Ignore)
-
-Describe 'MonitoredPackageRenameRepairs' -Skip:$skip {
+Describe 'MonitoredPackageRenameRepairs' {
     It 'passes every regression check' {
         $ErrorActionPreference = 'Stop'
         Set-StrictMode -Version Latest
