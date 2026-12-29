@@ -336,7 +336,7 @@ jobs:
     continue-on-error: true # judged by run-health
     needs: collect-validated
     runs-on: windows-2025
-    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.collect-validated.outputs.has_packages == 'true' && vars.SUBMIT_PR == 'true' }}
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.collect-validated.outputs.has_packages == 'true' }}
     environment: Production
     # Serialize submissions for the same package.
     concurrency:
@@ -369,6 +369,8 @@ jobs:
       - name: Submit PR
         shell: pwsh
         env:
+          # Belongs to the Production environment, which a job's `if` cannot read.
+          SUBMIT_PR: ${{ vars.SUBMIT_PR }}
           PACKAGE_NAME: ${{ matrix.PackageName }}
           PACKAGE_VERSION: ${{ matrix.version }}
           GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}

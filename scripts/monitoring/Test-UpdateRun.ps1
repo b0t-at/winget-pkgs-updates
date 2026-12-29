@@ -16,7 +16,8 @@ $jobs = @(for ($page = 1; ; $page++) {
     if ($batch.Count -lt 100) { break }
 })
 
-$health = Get-UpdateRunHealth -Needs ($env:NEEDS | ConvertFrom-Json -AsHashtable) -Jobs $jobs
+$health = Get-UpdateRunHealth -Needs ($env:NEEDS | ConvertFrom-Json -AsHashtable) -Jobs $jobs `
+    -MustSubmit:($env:GITHUB_REF -eq 'refs/heads/main')
 
 $summary = @('## Run health', '', '| Stage | Succeeded | Failed |', '| --- | --- | --- |')
 foreach ($stage in $health.Stages) {

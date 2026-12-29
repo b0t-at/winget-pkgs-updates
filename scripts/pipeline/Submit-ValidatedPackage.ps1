@@ -3,10 +3,16 @@
     Opens the winget-pkgs pull request for one validated manifest.
 .DESCRIPTION
     Then closes older open pull requests for the same package. Environment:
-    PACKAGE_NAME, PACKAGE_VERSION, GITHUB_TOKEN, WINGET_PKGS_FORK_REPO and
-    WINGET_PKGS_SUBMISSION_REPOSITORY. Expects the manifest in ./manifest.
+    SUBMIT_PR (submits only when 'true'), PACKAGE_NAME, PACKAGE_VERSION,
+    GITHUB_TOKEN, WINGET_PKGS_FORK_REPO and WINGET_PKGS_SUBMISSION_REPOSITORY.
+    Expects the manifest in ./manifest.
 #>
 $ErrorActionPreference = 'Stop'
+if ($env:SUBMIT_PR -ne 'true') {
+    Write-Host "::warning::Not submitting ${env:PACKAGE_NAME}: the variable SUBMIT_PR is not 'true'."
+    return
+}
+
 Import-Module (Join-Path $PSScriptRoot '../../modules/WingetMaintainerModule/WingetMaintainerModule.psd1') -Force
 . (Join-Path $PSScriptRoot 'PipelineSteps.ps1')
 

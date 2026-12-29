@@ -96,6 +96,9 @@ Describe 'Update workflow submission' {
     It 'submits and saves state on main only' {
         $jobs['submit-pr']['if'] | Should -Match "github\.ref == 'refs/heads/main' && "
         $jobs['submit-pr']['environment'] | Should -Be 'Production'
+        # A job's `if` sees no variables of the environment, so it once skipped every submission.
+        $jobs['submit-pr']['if'] | Should -Not -Match 'vars\.'
+        (Get-Step 'submit-pr' 'Submit PR')['env']['SUBMIT_PR'] | Should -BeExactly '${{ vars.SUBMIT_PR }}'
         $jobs['record-validation']['if'] | Should -Match "github\.ref == 'refs/heads/main' && "
         (Get-Step 'check-updates' 'Save package state')['if'] | Should -Be "github.ref == 'refs/heads/main'"
         foreach ($jobName in 'check-updates', 'generate-manifest') {

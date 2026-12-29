@@ -40,6 +40,14 @@ Describe 'Get-UpdateRunHealth' {
         $health.Problems | Should -Be "Job 'collect-validated' ended as $Result."
     }
 
+    It 'reports validated packages that were not submitted, on main only' {
+        $needs = @{ 'collect-validated' = @{ result = 'success'; outputs = @{ has_packages = 'true' } }; 'submit-pr' = @{ result = 'skipped' } }
+        (Get-UpdateRunHealth -Needs $needs -Jobs @() -MustSubmit).Problems | Should -Be 'Packages passed validation, but the submission was skipped.'
+        (Get-UpdateRunHealth -Needs $needs -Jobs @()).Problems | Should -BeNullOrEmpty
+        $needs['collect-validated'].outputs.has_packages = 'false'
+        (Get-UpdateRunHealth -Needs $needs -Jobs @() -MustSubmit).Problems | Should -BeNullOrEmpty
+    }
+
     It 'ignores stages that were skipped' {
         (Get-UpdateRunHealth -Needs $healthyNeeds -Jobs @(New-Job 'Submit ${{ matrix.PackageName }}' 'skipped')).Problems | Should -BeNullOrEmpty
     }

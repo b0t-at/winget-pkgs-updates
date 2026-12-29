@@ -13,11 +13,14 @@ function Get-UpdateRunHealth {
     .PARAMETER Jobs
         The run's jobs from the GitHub API. Package jobs use continue-on-error,
         so `needs` reports them as successful; only the API has the real result.
+    .PARAMETER MustSubmit
+        Reports validated packages that no job submitted. Only runs on main submit.
     #>
     [CmdletBinding()]
     param(
         [Parameter(Mandatory)] [System.Collections.IDictionary] $Needs,
-        [Parameter(Mandatory)] [AllowEmptyCollection()] [object[]] $Jobs
+        [Parameter(Mandatory)] [AllowEmptyCollection()] [object[]] $Jobs,
+        [switch] $MustSubmit
     )
 
     $problems = @(foreach ($name in $Needs.Keys | Sort-Object) {
@@ -25,6 +28,9 @@ function Get-UpdateRunHealth {
             "Job '$name' ended as $($Needs[$name].result)."
         }
     })
+    if ($MustSubmit -and $Needs['collect-validated'].outputs.has_packages -eq 'true' -and $Needs['submit-pr'].result -eq 'skipped') {
+        $problems += 'Packages passed validation, but the submission was skipped.'
+    }
 
     # Few packages can all fail by coincidence, so generation and validation
     # need three attempts to count. A run without any successful submission
