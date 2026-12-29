@@ -213,18 +213,22 @@ ManifestVersion: 1.12.0
 
         # ---------------------------------------------------------------------------
         Write-Host 'TEST: channel cooldown blocks recently validated Nightly/Beta/Canary packages only'
-        $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) "channel-cooldown-$([guid]::NewGuid()).json"
+        $statePath = Join-Path ([System.IO.Path]::GetTempPath()) "channel-cooldown-$([guid]::NewGuid())"
         try {
-            @{
+            New-Item -ItemType Directory -Path (Join-Path $statePath 'packages') -Force | Out-Null
+            $entries = @{
                 'mikf.gallery-dl.Nightly'   = @{ version = '2026.09.02'; state = 'VALIDATION_PASSED'; lastUpdated = $now.AddDays(-1).ToString('o') }
                 'yt-dlp.yt-dlp.nightly'     = @{ version = '2026.08.30'; state = 'VALIDATION_FAILED'; lastUpdated = $now.AddDays(-4).ToString('o') }
                 'Vendicated.Vencord.Canary' = @{ version = '1.0.0'; state = 'VALIDATION_FAILED'; lastUpdated = $now.AddHours(-2).ToString('o') }
                 'Vendor.App.Beta'           = @{ version = '1.0.0'; state = 'VALIDATION_PASSED'; lastUpdated = $now.AddDays(-2.5).ToString('o') }
                 'Vendor.Stable'             = @{ version = '1.0.0'; state = 'VALIDATION_PASSED'; lastUpdated = $now.ToString('o') }
                 'Vendor.NoTimestamp.Nightly' = @{ version = '1.0.0'; state = 'VALIDATION_PASSED' }
-            } | ConvertTo-Json -Depth 4 | Set-Content -Path $stateFile -Encoding utf8
+            }
+            foreach ($id in $entries.Keys) {
+                $entries[$id] | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $statePath "packages/$id.json")
+            }
 
-            $blocks = Get-PackageStateChannelCooldownBlocks -StateFilePath $stateFile -CooldownDays 3 -Now $now
+            $blocks = Get-PackageStateChannelCooldownBlocks -StatePath $statePath -CooldownDays 3 -Now $now
             Assert-True ($blocks.Contains('mikf.gallery-dl.Nightly')) 'Nightly validated yesterday must be blocked.'
             Assert-True ($blocks.Contains('Vendicated.Vencord.Canary')) 'Canary validated 2 h ago must be blocked.'
             Assert-True ($blocks.Contains('Vendor.App.Beta')) 'Beta validated 2.5 days ago must be blocked.'
@@ -233,11 +237,11 @@ ManifestVersion: 1.12.0
             Assert-True (-not $blocks.Contains('Vendor.NoTimestamp.Nightly')) 'Entries without lastUpdated are not blocked.'
             Assert-True ($blocks['mikf.gallery-dl.Nightly']['lastVersion'] -ceq '2026.09.02') 'Block details must carry the last version.'
 
-            $disabledBlocks = Get-PackageStateChannelCooldownBlocks -StateFilePath $stateFile -CooldownDays 0 -Now $now
+            $disabledBlocks = Get-PackageStateChannelCooldownBlocks -StatePath $statePath -CooldownDays 0 -Now $now
             Assert-True ($disabledBlocks.Count -eq 0) 'CooldownDays 0 must disable the throttle.'
         }
         finally {
-            Remove-Item -Path $stateFile -Force -ErrorAction SilentlyContinue
+            Remove-Item -Path $statePath -Recurse -Force -ErrorAction SilentlyContinue
         }
 
         Write-Host 'TEST: channel identifier classification'

@@ -17,13 +17,14 @@ ManifestVersion: 1.12.0
     }
 
     AfterEach {
+        $env:WINGET_PKGS_FORK_REPO = $null
         Remove-Item -LiteralPath $global:FinalValidationManifestPath -Recurse -Force -ErrorAction SilentlyContinue
         Remove-Variable -Name FinalValidationManifestPath -Scope Global -ErrorAction SilentlyContinue
     }
 
     It 'fails closed when final validation after normalization fails' {
         InModuleScope WingetMaintainerModule {
-            Mock Install-WinMatsch {}
+            $env:WINGET_PKGS_FORK_REPO = 'damn-good-b0t/winget-pkgs'
             Mock Test-ExistingPRs { $false }
             Mock Get-WingetPkgsPrUrl { $null }
             Mock Test-WingetManifestContent {
@@ -35,7 +36,7 @@ ManifestVersion: 1.12.0
             } -ParameterFilter {
                 $ManifestPath -eq $global:FinalValidationManifestPath -and $SkipPublishedComparison
             }
-            Mock Invoke-WinMatschSubmitAttempt {}
+            Mock Invoke-ForkBranchSubmission {}
 
             $result = Submit-WingetPackage `
                 -ManifestPath $global:FinalValidationManifestPath `
@@ -49,7 +50,7 @@ ManifestVersion: 1.12.0
             if ($result.Error -notmatch 'Injected final validation failure') {
                 throw "Final validation failure was not surfaced: $($result.Error)"
             }
-            Assert-MockCalled Invoke-WinMatschSubmitAttempt -Times 0 -Exactly -Scope It
+            Assert-MockCalled Invoke-ForkBranchSubmission -Times 0 -Exactly -Scope It
             Assert-MockCalled Test-WingetManifestContent -Times 1 -Exactly -Scope It -ParameterFilter {
                 $ManifestPath -eq $global:FinalValidationManifestPath -and $SkipPublishedComparison
             }

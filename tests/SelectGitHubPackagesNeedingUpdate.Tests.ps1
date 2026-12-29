@@ -356,13 +356,13 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
             }
 
             $newPackage = { param([string] $Id) @{ id = $Id; repo = "vendor/$($Id.ToLowerInvariant())"; url = 'https://example.com/{VERSION}.exe' } }
-            $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) "openpr-state-$([guid]::NewGuid()).json"
+            $statePath = Join-Path ([System.IO.Path]::GetTempPath()) "openpr-state-$([guid]::NewGuid())"
 
             # Seed: fresh marker for Vendor.Fresh, expired marker for Vendor.Expired,
             # version-mismatched marker for Vendor.Mismatch.
-            Set-PackageStateOpenPr -StateFilePath $stateFile -PackageIdentifier 'Vendor.Fresh' -Version '2.0.0'
-            Set-PackageStateOpenPr -StateFilePath $stateFile -PackageIdentifier 'Vendor.Expired' -Version '2.0.0' -CheckedAt ((Get-Date).ToUniversalTime().AddHours(-48))
-            Set-PackageStateOpenPr -StateFilePath $stateFile -PackageIdentifier 'Vendor.Mismatch' -Version '1.5.0'
+            Set-PackageStateOpenPr -StatePath $statePath -PackageIdentifier 'Vendor.Fresh' -Version '2.0.0'
+            Set-PackageStateOpenPr -StatePath $statePath -PackageIdentifier 'Vendor.Expired' -Version '2.0.0' -CheckedAt ((Get-Date).ToUniversalTime().AddHours(-48))
+            Set-PackageStateOpenPr -StatePath $statePath -PackageIdentifier 'Vendor.Mismatch' -Version '1.5.0'
 
             $script:testerCalls = [System.Collections.Generic.List[string]]::new()
             $tester = {
@@ -386,10 +386,10 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
                 (& $newPackage 'Vendor.NoPr')
             )
 
-            $selection = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StateFilePath $stateFile -OpenPrTester $tester -WarningAction SilentlyContinue
+            $selection = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StatePath $statePath -OpenPrTester $tester -WarningAction SilentlyContinue
 
-            $state = Get-PackageState -StateFilePath $stateFile
-            Remove-Item -Path $stateFile -Force -ErrorAction SilentlyContinue
+            $state = Get-PackageState -StatePath $statePath
+            Remove-Item -Path $statePath -Recurse -Force -ErrorAction SilentlyContinue
 
             [PSCustomObject]@{
                 Selection        = $selection
@@ -413,12 +413,12 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
         Assert-Equal $true $openPr.FreshMarker 'fresh marker is left in place'
         Assert-Equal '2.0.0' $openPr.ExpiredVersion 'refreshed marker keeps the pending version'
         Assert-Equal $true $openPr.MismatchCleared 'stale marker is cleared when no open PR exists'
-        Assert-Equal '2.0.0' $openPr.PrFoundVersion 'newly found open PR is recorded in the state file'
+        Assert-Equal '2.0.0' $openPr.PrFoundVersion 'newly found open PR is recorded in the state'
         Assert-Equal $false $openPr.ErrorHasMarker 'tester failure records no marker'
         Assert-Equal $false $openPr.NoPrHasMarker 'absent PR records no marker'
 
         # 7b) Channel packages validated within the cooldown window are throttled;
-        #     everything else is untouched, and preloaded blocks win over the state file.
+        #     everything else is untouched, and preloaded blocks win over the state.
         $channelCooldown = & $module {
             $invoker = {
                 param([string] $Query)
@@ -443,13 +443,17 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
                 return @{ data = @{ repository = $repoData } }
             }
 
-            $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) "channel-state-$([guid]::NewGuid()).json"
+            $statePath = Join-Path ([System.IO.Path]::GetTempPath()) "channel-state-$([guid]::NewGuid())"
             $nowUtc = (Get-Date).ToUniversalTime()
-            @{
+            $entries = @{
                 'Vendor.Recent.Nightly' = @{ version = '2026.09.02'; state = 'VALIDATION_FAILED'; lastUpdated = $nowUtc.AddDays(-1).ToString('o') }
                 'Vendor.Old.Nightly'    = @{ version = '2026.08.28'; state = 'VALIDATION_PASSED'; lastUpdated = $nowUtc.AddDays(-5).ToString('o') }
                 'Vendor.Stable'         = @{ version = '1.0.0'; state = 'VALIDATION_FAILED'; lastUpdated = $nowUtc.ToString('o') }
-            } | ConvertTo-Json -Depth 4 | Set-Content -Path $stateFile -Encoding utf8
+            }
+            New-Item -ItemType Directory -Path (Join-Path $statePath 'packages') -Force | Out-Null
+            foreach ($id in $entries.Keys) {
+                $entries[$id] | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $statePath "packages/$id.json")
+            }
 
             $packages = @(
                 @{ id = 'Vendor.Recent.Nightly'; repo = 'vendor/recent'; url = 'https://example.com/{VERSION}.exe'; tagPattern = '^\d{4}\.' },
@@ -457,10 +461,10 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
                 @{ id = 'Vendor.Stable'; repo = 'vendor/stable'; url = 'https://example.com/{VERSION}.exe' }
             )
 
-            $fromState = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StateFilePath $stateFile -OpenPrTester { $false } -WarningAction SilentlyContinue
-            $disabled = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StateFilePath $stateFile -OpenPrTester { $false } -ChannelCooldownDays 0 -WarningAction SilentlyContinue
-            $preloaded = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StateFilePath $stateFile -OpenPrTester { $false } -ChannelCooldownBlocks @{} -WarningAction SilentlyContinue
-            Remove-Item -Path $stateFile -Force -ErrorAction SilentlyContinue
+            $fromState = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StatePath $statePath -OpenPrTester { $false } -WarningAction SilentlyContinue
+            $disabled = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StatePath $statePath -OpenPrTester { $false } -ChannelCooldownDays 0 -WarningAction SilentlyContinue
+            $preloaded = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StatePath $statePath -OpenPrTester { $false } -ChannelCooldownBlocks @{} -WarningAction SilentlyContinue
+            Remove-Item -Path $statePath -Recurse -Force -ErrorAction SilentlyContinue
 
             [PSCustomObject]@{ FromState = $fromState; Disabled = $disabled; Preloaded = $preloaded }
         }
@@ -468,11 +472,11 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
         Assert-Equal 'Include:NewVersion' (Get-ReasonFor $channelCooldown.FromState 'Vendor.Old.Nightly') 'nightly validated five days ago is included'
         Assert-Equal 'Include:NewVersion' (Get-ReasonFor $channelCooldown.FromState 'Vendor.Stable') 'stable packages are never throttled'
         Assert-Equal 'Include:NewVersion' (Get-ReasonFor $channelCooldown.Disabled 'Vendor.Recent.Nightly') 'ChannelCooldownDays 0 disables the throttle'
-        Assert-Equal 'Include:NewVersion' (Get-ReasonFor $channelCooldown.Preloaded 'Vendor.Recent.Nightly') 'preloaded empty blocks bypass the state file'
+        Assert-Equal 'Include:NewVersion' (Get-ReasonFor $channelCooldown.Preloaded 'Vendor.Recent.Nightly') 'preloaded empty blocks bypass the state'
         $cooldownEntry = @($channelCooldown.FromState.Skipped | Where-Object { $_.Package.id -eq 'Vendor.Recent.Nightly' })[0]
         Assert-Equal '2026.09.02' $cooldownEntry.LastVersion 'throttled entry reports the last validated version'
 
-        # 8) Without a state file path the tester is never consulted.
+        # 8) Without a state path the tester is never consulted.
         $openPrDisabled = & $module {
             $invoker = {
                 param([string] $Query)
@@ -485,8 +489,8 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
             $selection = Select-GitHubPackagesNeedingUpdate -Packages @(@{ id = 'Vendor.A'; repo = 'vendor/a'; url = 'https://example.com/{VERSION}.exe' }) -GraphQlInvoker $invoker -OpenPrTester { $script:testerCalls++; $true }
             [PSCustomObject]@{ Reason = $selection.Include[0].Reason; TesterCalls = $script:testerCalls }
         }
-        Assert-Equal 'NewVersion' $openPrDisabled.Reason 'open-PR check is disabled without a state file path'
-        Assert-Equal 0 $openPrDisabled.TesterCalls 'tester is not consulted without a state file path'
+        Assert-Equal 'NewVersion' $openPrDisabled.Reason 'open-PR check is disabled without a state path'
+        Assert-Equal 0 $openPrDisabled.TesterCalls 'tester is not consulted without a state path'
 
         # 9) MaxOpenPrChecks caps live searches; capped candidates are included.
         $openPrCapped = & $module {
@@ -506,12 +510,12 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
                 return @{ data = @{ repository = $repoData } }
             }
 
-            $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) "openpr-cap-$([guid]::NewGuid()).json"
+            $statePath = Join-Path ([System.IO.Path]::GetTempPath()) "openpr-cap-$([guid]::NewGuid())"
             $script:testerCalls = 0
             $packages = @(1..3 | ForEach-Object { @{ id = "Vendor.P$_"; repo = "vendor/p$_"; url = 'https://example.com/{VERSION}.exe' } })
 
-            $selection = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StateFilePath $stateFile -OpenPrTester { $script:testerCalls++; $true } -MaxOpenPrChecks 1
-            Remove-Item -Path $stateFile -Force -ErrorAction SilentlyContinue
+            $selection = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StatePath $statePath -OpenPrTester { $script:testerCalls++; $true } -MaxOpenPrChecks 1
+            Remove-Item -Path $statePath -Recurse -Force -ErrorAction SilentlyContinue
 
             [PSCustomObject]@{
                 TesterCalls  = $script:testerCalls
@@ -526,8 +530,9 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
         # 10) Definitive Config Health blocks bypass GraphQL and prevent a package from
         #     entering the generation matrix.
         $healthBlocked = & $module {
-            $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) "config-health-state-$([guid]::NewGuid()).json"
-            @{
+            $statePath = Join-Path ([System.IO.Path]::GetTempPath()) "config-health-state-$([guid]::NewGuid())"
+            New-Item -ItemType Directory -Path (Join-Path $statePath 'packages') -Force | Out-Null
+            $entries = @{
                 'Vendor.AssetMissing' = @{
                     configHealth = @{
                         status    = 'AssetMissing'
@@ -542,7 +547,10 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
                         checkedAt = '2026-08-18T00:00:00Z'
                     }
                 }
-            } | ConvertTo-Json -Depth 5 | Set-Content -Path $stateFile -Encoding utf8
+            }
+            foreach ($id in $entries.Keys) {
+                $entries[$id] | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $statePath "packages/$id.json")
+            }
 
             $script:queries = [System.Collections.Generic.List[string]]::new()
             $invoker = {
@@ -559,10 +567,10 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
                     @{ id = 'Vendor.AssetMissing'; repo = 'vendor/assetmissing'; url = 'https://example.com/{VERSION}.exe' },
                     @{ id = 'Vendor.RepoMissing'; repo = 'vendor/repomissing'; url = 'https://example.com/{VERSION}.exe' },
                     @{ id = 'Vendor.Healthy'; repo = 'vendor/healthy'; url = 'https://example.com/{VERSION}.exe' }
-                ) -GraphQlInvoker $invoker -StateFilePath $stateFile -OpenPrTester { $false }
+                ) -GraphQlInvoker $invoker -StatePath $statePath -OpenPrTester { $false }
             }
             finally {
-                Remove-Item -Path $stateFile -Force -ErrorAction SilentlyContinue
+                Remove-Item -Path $statePath -Recurse -Force -ErrorAction SilentlyContinue
             }
 
             [PSCustomObject]@{
@@ -624,11 +632,11 @@ Describe 'SelectGitHubPackagesNeedingUpdate' {
                 return @{ data = @{ repository = $repoData } }
             }
 
-            $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) "openpr-resolved-$([guid]::NewGuid()).json"
+            $statePath = Join-Path ([System.IO.Path]::GetTempPath()) "openpr-resolved-$([guid]::NewGuid())"
             $tester = { param([string] $PackageIdentifier, [string] $Version) $PackageIdentifier -eq 'Vendor.NameNew' -and $Version -eq '8.8.8' }
 
-            $selection = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StateFilePath $stateFile -OpenPrTester $tester -WarningAction SilentlyContinue
-            Remove-Item -Path $stateFile -Force -ErrorAction SilentlyContinue
+            $selection = Select-GitHubPackagesNeedingUpdate -Packages $packages -GraphQlInvoker $invoker -StatePath $statePath -OpenPrTester $tester -WarningAction SilentlyContinue
+            Remove-Item -Path $statePath -Recurse -Force -ErrorAction SilentlyContinue
 
             [PSCustomObject]@{
                 Selection         = $selection

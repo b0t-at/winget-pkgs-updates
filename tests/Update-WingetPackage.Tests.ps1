@@ -355,8 +355,7 @@ Describe 'Update-WingetPackage' {
                     -With 'WinMatsch' `
                     -GHRepo 'electron/electron' `
                     -GHURLs 'https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip' `
-                    -GHTagPattern '^v4' `
-                    -IsTemplateUpdate $true | Out-Null
+                    -GHTagPattern '^v4' | Out-Null
             }
         }
         catch {
@@ -682,9 +681,6 @@ Describe 'Update-WingetPackage' {
         if ($archValidationResult.OutputContent -notmatch '(?m)^reason=UnhandledError\s*$') {
             throw "The architecture-validation failure did not write the failure payload: $($archValidationResult.OutputContent)"
         }
-        if ($archValidationResult.OutputContent -notmatch '(?m)^package-id=Test\.Package\s*$') {
-            throw "The failure payload is missing the package id: $($archValidationResult.OutputContent)"
-        }
         if ($archValidationResult.OutputContent -notmatch '(?m)^version=1\.0\.0\s*$') {
             throw "The failure payload is missing the version: $($archValidationResult.OutputContent)"
         }
@@ -718,14 +714,11 @@ Describe 'Update-WingetPackage' {
                 Remove-Item -LiteralPath $outputFile -Force -ErrorAction SilentlyContinue
             }
         }
-        if (-not $earlyValidationResult.Threw -or $earlyValidationResult.Message -notmatch 'WebsiteURL') {
+        if (-not $earlyValidationResult.Threw -or $earlyValidationResult.Message -notmatch 'does not exist') {
             throw "The early validation failure no longer propagates: $($earlyValidationResult | ConvertTo-Json -Compress)"
         }
         if ($earlyValidationResult.OutputContent -notmatch '(?m)^reason=UnhandledError\s*$') {
             throw "The early validation failure did not write the failure payload: $($earlyValidationResult.OutputContent)"
-        }
-        if ($earlyValidationResult.OutputContent -notmatch '(?m)^package-id=Test\.Package\s*$') {
-            throw "The early failure payload is missing the package id: $($earlyValidationResult.OutputContent)"
         }
 
         Write-Host 'TEST: WinMatsch release notes fallback inserts before ManifestType without duplicating keys'

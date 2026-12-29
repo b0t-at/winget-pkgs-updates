@@ -1,11 +1,14 @@
-Describe 'MonitoredPackageRenameRepairs' {
+# Windows runners have no yq; the Linux job covers the lists.
+$skip = $IsWindows -and -not (Get-Command yq -ErrorAction Ignore)
+
+Describe 'MonitoredPackageRenameRepairs' -Skip:$skip {
     It 'passes every regression check' {
         $ErrorActionPreference = 'Stop'
         Set-StrictMode -Version Latest
 
         $repositoryRoot = Split-Path -Parent $PSScriptRoot
         $module = Import-Module (Join-Path $repositoryRoot 'modules/WingetMaintainerModule/WingetMaintainerModule.psd1') -Force -PassThru -WarningAction SilentlyContinue
-        $packages = @(Get-Content (Join-Path $repositoryRoot '.github/workflows-data/update-github-packages-1-z.packages.json') -Raw | ConvertFrom-Json)
+        $packages = @(Get-MonitoredPackage -Path (Join-Path $repositoryRoot 'github-releases-monitored.yml'))
         $fixtures = @(Get-Content (Join-Path $PSScriptRoot 'fixtures/MonitoredPackageRenameRepairs.json') -Raw | ConvertFrom-Json)
         if ($fixtures.Count -ne 45 -or @($fixtures.id | Sort-Object -Unique).Count -ne 45) {
             throw 'Expected fixtures for all 45 active Config Health recoveries.'
@@ -21,7 +24,7 @@ Describe 'MonitoredPackageRenameRepairs' {
                 throw "$($retired.Id) must not stay in active rename-repair fixtures after being retired."
             }
             if (@($packages | Where-Object { $_.id -ceq $retired.Id }).Count -ne 0) {
-                throw "$($retired.Id) must not be active in the generated monitored package sidecar."
+                throw "$($retired.Id) must not be active in github-releases-monitored.yml."
             }
             if ($monitoredText -notmatch "(?m)^#\s+$([regex]::Escape($retired.Id)) is excluded: .*($($retired.ReasonPattern))") {
                 throw "$($retired.Id) must stay documented as an excluded rename repair in github-releases-monitored.yml."

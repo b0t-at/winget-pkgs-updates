@@ -22,22 +22,18 @@ function Get-ProductVersionFromFile {
     }
 
     if ($null -eq $file) {
-        Write-Host "File not found"
-        exit 1
+        throw "'$WebsiteURL' contains no installer."
     }
 
     if ($null -eq $file.VersionInfo) {
-        Write-Host "No version info found in file"
-        exit 1
+        throw "'$WebsiteURL' has no version info."
     }
 
     $versionInfo = $file.VersionInfo.$VersionInfoProperty
-    $versionInfo = $versionInfo.ToString().Trim()
-
     if ($null -eq $versionInfo) {
-        Write-Host "Could not find version info in file"
-        exit 1
+        throw "'$WebsiteURL' has no $VersionInfoProperty."
     }
+    $versionInfo = $versionInfo.ToString().Trim()
 
     # Clean up: delete the downloaded file and extracted folder (if any)
     if (Test-Path $DownloadFileName) {

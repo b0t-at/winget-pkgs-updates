@@ -17,7 +17,7 @@ function Get-PackageStateChannelCooldownBlocks {
     [OutputType([System.Collections.IDictionary])]
     param(
         [Parameter(Mandatory = $true)]
-        [string] $StateFilePath,
+        [string] $StatePath,
 
         [Parameter(Mandatory = $false)]
         [ValidateRange(0, 365)]
@@ -32,10 +32,7 @@ function Get-PackageStateChannelCooldownBlocks {
         return $blocks
     }
 
-    $stateData = Get-PackageState -StateFilePath $StateFilePath
-    if ($null -eq $stateData) {
-        return $blocks
-    }
+    $stateData = Get-PackageState -StatePath $StatePath
 
     foreach ($packageId in @($stateData.Keys)) {
         if (-not (Test-WingetChannelPackageId -PackageId $packageId)) {

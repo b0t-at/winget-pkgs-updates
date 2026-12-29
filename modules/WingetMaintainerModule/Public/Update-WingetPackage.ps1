@@ -77,7 +77,6 @@ function Update-WingetPackage {
 
     .DESCRIPTION
         Fetches the latest version information and generates the manifest files locally.
-        This function NO LONGER submits PRs directly - it only generates manifests.
         Use Submit-WingetPackage after validation to create the PR.
 
     .OUTPUTS
@@ -87,18 +86,14 @@ function Update-WingetPackage {
         - PackageId: The package identifier
         - Version: The package version
         - PrTitle: Suggested PR title
-        - Resolves: Issue number if applicable
         - Reason: Reason if manifest was not generated (e.g., "VersionExists", "PRExists")
     #>
     param(
         [Parameter(Mandatory = $false)] [string] $WebsiteURL,
-        [Parameter(Mandatory = $false)] [string] $WingetPackage = ${Env:PackageName},
+        [Parameter(Mandatory = $true)] [string] $WingetPackage,
         [Parameter(Mandatory = $false)][ValidateSet("WinMatsch", "Komac", "WinGetCreate")] [string] $With = "WinMatsch",
-        [Parameter(Mandatory = $false)] [string] $resolves = (${Env:resolves} -match '^\d+$' ? ${Env:resolves} : ""),
-        [Parameter(Mandatory = $false)] [bool] $Submit = $false,
         [Parameter(Mandatory = $false)] [string] $latestVersion,
         [Parameter(Mandatory = $false)] [string] $latestVersionURL,
-        [Parameter(Mandatory = $false)] [bool] $IsTemplateUpdate = $false,
         [Parameter(Mandatory = $false)] [string] $releaseNotes,
         [Parameter(Mandatory = $false)] [string] $GHRepo,
         [Parameter(Mandatory = $false)] [string] $GHURLs,
@@ -124,7 +119,6 @@ function Update-WingetPackage {
         PackageId    = $WingetPackage
         Version      = $null
         PrTitle      = $null
-        Resolves     = $resolves
         Reason       = $null
     }
 
@@ -135,32 +129,20 @@ function Update-WingetPackage {
     # richer payload itself and sets $failurePayloadWritten so this trap skips it.
     $failurePayloadWritten = $false
     trap {
-        if ($env:GITHUB_OUTPUT -and -not $failurePayloadWritten) {
+        if (-not $failurePayloadWritten) {
             $trapGeneratorVariable = Get-Variable -Name EffectiveWith -ErrorAction SilentlyContinue
             $trapGenerator = if ($trapGeneratorVariable) { $trapGeneratorVariable.Value } else { $With }
             $trapVersion = if ($result.Version) { $result.Version } else { $latestVersion }
-            # GITHUB_OUTPUT key=value entries are line based, so flatten the message.
-            $trapError = ("$_" -replace '\r?\n', ' ').Trim()
-            "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            "reason=UnhandledError" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            "package-id=$WingetPackage" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            "version=$trapVersion" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            "generator=$trapGenerator" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            "error=$trapError" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+            Write-StepOutput ([ordered]@{
+                generated = 'false'
+                reason    = 'UnhandledError'
+                version   = $trapVersion
+                generator = $trapGenerator
+                error     = "$_"
+            })
         }
         # Rethrow the original error so the step still fails.
         break
-    }
-
-    # Custom validation
-    if (-not $IsTemplateUpdate -and -not $WebsiteURL -and (-not $latestVersion -or -not $latestVersionURL)) {
-        throw "Either WebsiteURL or both latestVersion and latestVersionURL are required."
-    }
-
-    # NOTE: The $Submit parameter is now deprecated. This function always generates locally.
-    # Use Submit-WingetPackage after validation to create the PR.
-    if ($Submit) {
-        Write-Warning "The -Submit parameter is deprecated. Manifests are now generated locally only. Use Submit-WingetPackage after validation."
     }
 
     $gitToken = Test-GitHubToken
@@ -283,10 +265,10 @@ function Update-WingetPackage {
         Write-Host "Package $wingetPackage not yet in winget-pkgs. Skipping manifest generation."
         $result.Reason = "PackageMissing"
 
-        if ($env:GITHUB_OUTPUT) {
-            "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            "reason=PackageMissing" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-        }
+        Write-StepOutput ([ordered]@{
+            generated = 'false'
+            reason    = 'PackageMissing'
+        })
         return $result
     }
 
@@ -313,13 +295,12 @@ function Update-WingetPackage {
             Write-Host "::notice::Not generating $wingetPackage $($Latest.Version) [$($policyHold.Reason)]: $($policyHold.Detail)"
             $result.Reason = $policyHold.Reason
 
-            if ($env:GITHUB_OUTPUT) {
-                "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                "reason=$($policyHold.Reason)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                "package-id=$wingetPackage" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                "version=$($Latest.Version)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                "detail=$(("$($policyHold.Detail)" -replace '\r?\n', ' ').Trim())" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            }
+            Write-StepOutput ([ordered]@{
+                generated = 'false'
+                reason    = $policyHold.Reason
+                version   = $Latest.Version
+                detail    = $policyHold.Detail
+            })
         }
         elseif (!$PRExists) {
             Write-Host "Downloading $EffectiveWith and generate manifest for $wingetPackage Version $($Latest.Version)"
@@ -339,10 +320,6 @@ function Update-WingetPackage {
                     }
                     if ($IgnoreUpstreamVerdict) {
                         $winmatschArgs += "--ignore-upstream-verdict"
-                    }
-                    if ($resolves -match '^\d+$') {
-                        $winmatschArgs += "--resolves"
-                        $winmatschArgs += $resolves
                     }
                     if ($ResolvedWinMatschOverridePack) {
                         $winmatschArgs += "--override-pack"
@@ -379,10 +356,6 @@ function Update-WingetPackage {
                     )
                     $komacArgs += $RequestedInstallerUrls
                     $komacArgs += "--dry-run"
-                    if ($resolves -match '^\d+$') {
-                        $komacArgs += "--resolves"
-                        $komacArgs += $resolves
-                    }
                     $komacArgs += "--output"
                     $komacArgs += "$ManifestOutPath"
 
@@ -420,23 +393,19 @@ function Update-WingetPackage {
                     }
                 }
 
-                # A line break would start a new entry in GITHUB_OUTPUT.
-                $generatorError = "$generatorError" -replace '\s*[\r\n]+\s*', ' '
-
                 if ($EffectiveWith -eq 'WinMatsch' -and $generatorErrorCode -eq 'WF_UPSTREAM_VERDICT') {
                     $result.Reason = "BlockedByUpstreamVerdict"
                     Write-Warning "$EffectiveWith blocked $wingetPackage $($Latest.Version) on stored upstream verdict feedback: $generatorError"
 
-                    if ($env:GITHUB_OUTPUT) {
-                        "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "reason=BlockedByUpstreamVerdict" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "package-id=$wingetPackage" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "version=$($Latest.Version)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "generator=$EffectiveWith" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "generator-exit-code=$generatorExitCode" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "error-code=$generatorErrorCode" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "error=$generatorError" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    }
+                    Write-StepOutput ([ordered]@{
+                        generated             = 'false'
+                        reason                = 'BlockedByUpstreamVerdict'
+                        version               = $Latest.Version
+                        generator             = $EffectiveWith
+                        'generator-exit-code' = $generatorExitCode
+                        'error-code'          = $generatorErrorCode
+                        error                 = $generatorError
+                    })
 
                     $global:LASTEXITCODE = 0
                     return $result
@@ -452,16 +421,15 @@ function Update-WingetPackage {
                     $result.Reason = "QuestionsRequired"
                     Write-Warning "$EffectiveWith stopped at a safety question for $wingetPackage $($Latest.Version): $generatorError Review the package's matrix entry (URL architecture hints, overridePack, allowStructuralRewrite)."
 
-                    if ($env:GITHUB_OUTPUT) {
-                        "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "reason=QuestionsRequired" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "package-id=$wingetPackage" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "version=$($Latest.Version)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "generator=$EffectiveWith" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "generator-exit-code=$generatorExitCode" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "error-code=$generatorErrorCode" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                        "error=$generatorError" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    }
+                    Write-StepOutput ([ordered]@{
+                        generated             = 'false'
+                        reason                = 'QuestionsRequired'
+                        version               = $Latest.Version
+                        generator             = $EffectiveWith
+                        'generator-exit-code' = $generatorExitCode
+                        'error-code'          = $generatorErrorCode
+                        error                 = $generatorError
+                    })
 
                     # The GitHub runner's pwsh step epilogue runs
                     # `if (Test-Path variable:\LASTEXITCODE) { exit $LASTEXITCODE }`,
@@ -475,17 +443,16 @@ function Update-WingetPackage {
                 $result.Reason = "GeneratorFailed"
 
                 # Surface the failure details so the workflow can render them in the run summary.
-                if ($env:GITHUB_OUTPUT) {
-                    "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "reason=GeneratorFailed" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "package-id=$wingetPackage" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "version=$($Latest.Version)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "generator=$EffectiveWith" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "generator-exit-code=$generatorExitCode" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "error-code=$generatorErrorCode" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "error=$generatorError" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    $failurePayloadWritten = $true
-                }
+                Write-StepOutput ([ordered]@{
+                    generated             = 'false'
+                    reason                = 'GeneratorFailed'
+                    version               = $Latest.Version
+                    generator             = $EffectiveWith
+                    'generator-exit-code' = $generatorExitCode
+                    'error-code'          = $generatorErrorCode
+                    error                 = $generatorError
+                })
+                $failurePayloadWritten = $true
 
                 throw "$EffectiveWith update failed for $wingetPackage $($Latest.Version) with exit code $generatorExitCode. $generatorError"
             }
@@ -511,13 +478,11 @@ function Update-WingetPackage {
                 Write-Host "Manifest generated successfully at: $($result.ManifestPath)" -ForegroundColor Green
 
                 # Output for GitHub Actions
-                if ($env:GITHUB_OUTPUT) {
-                    "generated=true" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "manifest-path=$($result.ManifestPath)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "package-id=$wingetPackage" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "version=$($Latest.Version)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                    "pr-title=$prMessage" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                }
+                Write-StepOutput ([ordered]@{
+                    generated       = 'true'
+                    'manifest-path' = $result.ManifestPath
+                    version         = $Latest.Version
+                })
             }
             else {
                 Write-Warning "Manifest folder not found at expected path: $fullManifestPath"
@@ -528,10 +493,10 @@ function Update-WingetPackage {
             Write-Host "PR already exists for $wingetPackage version $($Latest.Version)"
             $result.Reason = "PRExists"
 
-            if ($env:GITHUB_OUTPUT) {
-                "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-                "reason=PRExists" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            }
+            Write-StepOutput ([ordered]@{
+                generated = 'false'
+                reason    = 'PRExists'
+            })
         }
     }
     else {
@@ -543,10 +508,10 @@ function Update-WingetPackage {
         }
         $result.Reason = "VersionExists"
 
-        if ($env:GITHUB_OUTPUT) {
-            "generated=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-            "reason=VersionExists" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-        }
+        Write-StepOutput ([ordered]@{
+            generated = 'false'
+            reason    = 'VersionExists'
+        })
     }
 
     return $result

@@ -1,59 +1,32 @@
-# Reads the monitored package list, determines which packages actually need a
-# manifest update via batched GraphQL queries, and writes the resulting matrix
-# include list to GITHUB_OUTPUT.
+# Decides which packages the update workflow processes in this run, and writes
+# them as the `include` list of the generation matrix.
 #
-# The list arrives either as a file path (MONITORED_PACKAGES_FILE, what the
-# generated workflows use) or inline as JSON (MONITORED_PACKAGES, convenient for
-# ad-hoc runs and tests). The file form exists because Linux caps a single
-# environment variable at 128 KiB; the full monitored list is well past that and
-# would fail the step with "Argument list too long".
+# Environment:
+#   MONITORED_PACKAGES_FILE  Packages with GitHub releases. Only those with an
+#                            unpublished release are included (batched GraphQL).
+#   SCRIPT_PACKAGES_FILE     Packages with an update script (optional). They
+#                            have no cheap check, so every run includes them.
+#   STATE_PATH               Checkout of the state branch. Default: ./.state
+#   UPDATE_BATCH_SIZE        Limit for GitHub packages per run. Default: 30
 #
-# Fail-open: if the precheck itself fails for any reason, all packages are
-# emitted so a broken precheck can never suppress real updates.
+# Fail-open: if the precheck itself fails, all packages are candidates, so that
+# a broken precheck can never suppress real updates.
 $ErrorActionPreference = 'Stop'
 
 Import-Module (Join-Path $PSScriptRoot '..' 'modules' 'WingetMaintainerModule' 'WingetMaintainerModule.psd1') -Force
 
-if (-not [string]::IsNullOrWhiteSpace($env:MONITORED_PACKAGES_FILE)) {
-    $packagesPath = $env:MONITORED_PACKAGES_FILE
-    if (-not [System.IO.Path]::IsPathRooted($packagesPath)) {
-        $packagesPath = Join-Path $PSScriptRoot '..' $packagesPath
-    }
-
-    if (-not (Test-Path -LiteralPath $packagesPath)) {
-        throw "MONITORED_PACKAGES_FILE points at '$($env:MONITORED_PACKAGES_FILE)', which does not exist. The orchestrator must generate the package list alongside the workflow."
-    }
-
-    $packagesJson = Get-Content -LiteralPath $packagesPath -Raw
-}
-elseif (-not [string]::IsNullOrWhiteSpace($env:MONITORED_PACKAGES)) {
-    $packagesJson = $env:MONITORED_PACKAGES
-}
-else {
-    throw 'Neither MONITORED_PACKAGES_FILE nor MONITORED_PACKAGES is set. The orchestrator must inject the package list.'
-}
-
-$packages = @($packagesJson | ConvertFrom-Json)
-if ($packages.Count -eq 0) {
-    throw 'The monitored package list is empty.'
-}
-
-$stateFilePath = $env:PACKAGE_STATE_FILE
-if ([string]::IsNullOrWhiteSpace($stateFilePath)) {
-    $stateFilePath = Join-Path $PSScriptRoot '..' 'data' 'package-state.json'
-}
-elseif (-not [System.IO.Path]::IsPathRooted($stateFilePath)) {
-    $stateFilePath = Join-Path $PSScriptRoot '..' $stateFilePath
-}
+$packages = @(Get-MonitoredPackage -Path $env:MONITORED_PACKAGES_FILE)
+$scriptPackages = @(if ($env:SCRIPT_PACKAGES_FILE) { Get-MonitoredPackage -Path $env:SCRIPT_PACKAGES_FILE })
+$statePath = if ($env:STATE_PATH) { $env:STATE_PATH } else { './.state' }
 
 # Health blocks are a safety control, but a corrupt cache must not take down
 # every healthy package. The final installer URL preflight still blocks
 # definitive dead URLs when this cache cannot be read.
 try {
-    $configHealthBlocks = Get-PackageStateConfigHealthBlocks -StateFilePath $stateFilePath
+    $configHealthBlocks = Get-PackageStateConfigHealthBlocks -StatePath $statePath
 }
 catch {
-    Write-Warning "Could not load Config Health blocks from '$stateFilePath': $($_.Exception.Message). Continuing without cached blocks; final installer URL preflight remains active."
+    Write-Warning "Could not load Config Health blocks from '$statePath': $($_.Exception.Message). Continuing without cached blocks; final installer URL preflight remains active."
     $configHealthBlocks = @{}
 }
 
@@ -78,7 +51,7 @@ $skipped = @()
 try {
     $result = Select-GitHubPackagesNeedingUpdate `
         -Packages $packages `
-        -StateFilePath $stateFilePath `
+        -StatePath $statePath `
         -ConfigHealthBlocks $configHealthBlocks
     $include = @($result.Include | ForEach-Object { $_.Package })
     $skipped = @($result.Skipped)
@@ -131,13 +104,10 @@ if ($healthBlocked.Count -gt 0) {
     }
 }
 
-# Two separate limits apply here:
-#   * GitHub Actions rejects matrices with more than 256 jobs (hard limit).
-#   * A scheduled run should stay short and predictable, so only a slice of the
-#     eligible packages runs per invocation. UPDATE_BATCH_SIZE tunes that slice.
-# The selection is randomized so repeated capped runs rotate coverage across all
-# packages instead of starving the alphabetical tail.
-$maxMatrixJobs = 256
+# GitHub rejects matrices with more than 256 jobs, and a scheduled run should stay
+# short. The pick is random, so that consecutive runs rotate through all packages
+# instead of starving the end of the alphabet.
+$maxBatchSize = 256 - $scriptPackages.Count
 $defaultBatchSize = 30
 $batchSize = $defaultBatchSize
 
@@ -151,9 +121,9 @@ if (-not [string]::IsNullOrWhiteSpace($env:UPDATE_BATCH_SIZE)) {
     }
 }
 
-if ($batchSize -gt $maxMatrixJobs) {
-    Write-Warning "UPDATE_BATCH_SIZE $batchSize exceeds the $maxMatrixJobs-job matrix limit; capping at $maxMatrixJobs."
-    $batchSize = $maxMatrixJobs
+if ($batchSize -gt $maxBatchSize) {
+    Write-Warning "UPDATE_BATCH_SIZE $batchSize exceeds the matrix limit; capping at $maxBatchSize."
+    $batchSize = $maxBatchSize
 }
 
 if (@($include).Count -gt $batchSize) {
@@ -162,13 +132,21 @@ if (@($include).Count -gt $batchSize) {
     $include = @($include | Get-Random -Count $batchSize)
 }
 
-$includeJson = ConvertTo-Json -InputObject @($include) -Depth 10 -Compress
-$any = if (@($include).Count -gt 0) { 'true' } else { 'false' }
+Write-Host "Selected $(@($include).Count) of $($packages.Count) GitHub packages and all $($scriptPackages.Count) script packages."
+$include = @($include) + $scriptPackages
 
-Write-Host "Selected $(@($include).Count) of $($packages.Count) monitored package(s) for manifest generation."
+Write-StepOutput @{
+    include              = ConvertTo-Json -InputObject $include -Depth 10 -Compress
+    any                  = "$($include.Count -gt 0)".ToLower()
+    health_blocked_count = $healthBlocked.Count
+}
 
-if (-not [string]::IsNullOrWhiteSpace($env:GITHUB_OUTPUT)) {
-    Add-Content -Path $env:GITHUB_OUTPUT -Value "include=$includeJson"
-    Add-Content -Path $env:GITHUB_OUTPUT -Value "any=$any"
-    Add-Content -Path $env:GITHUB_OUTPUT -Value "health_blocked_count=$($healthBlocked.Count)"
+# shields.io reads these files for the badges in the README.
+$badges = @{
+    'github-packages.json' = [ordered]@{ schemaVersion = 1; label = 'GitHub packages'; message = "$($packages.Count)"; color = 'blue' }
+    'script-packages.json' = [ordered]@{ schemaVersion = 1; label = 'Script packages'; message = "$($scriptPackages.Count)"; color = 'green' }
+}
+$badgesPath = New-Item -ItemType Directory -Path (Join-Path $statePath 'badges') -Force
+foreach ($name in $badges.Keys) {
+    $badges[$name] | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $badgesPath $name) -Encoding utf8
 }

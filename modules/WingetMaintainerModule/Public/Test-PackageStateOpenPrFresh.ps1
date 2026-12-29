@@ -9,8 +9,8 @@ function Test-PackageStateOpenPrFresh {
         Any missing, mismatched, unparsable, or expired marker returns $false so the caller
         falls back to a live PR search.
 
-    .PARAMETER StateFilePath
-        Path to the package-state.json file.
+    .PARAMETER StatePath
+        Path of the checked-out state branch.
 
     .PARAMETER PackageIdentifier
         The winget package identifier (e.g., "MongoDB.Server").
@@ -28,7 +28,7 @@ function Test-PackageStateOpenPrFresh {
     [OutputType([bool])]
     param(
         [Parameter(Mandatory = $true)]
-        [string] $StateFilePath,
+        [string] $StatePath,
 
         [Parameter(Mandatory = $true)]
         [string] $PackageIdentifier,
@@ -44,7 +44,7 @@ function Test-PackageStateOpenPrFresh {
         [datetime] $Now = (Get-Date).ToUniversalTime()
     )
 
-    $entry = Get-PackageState -StateFilePath $StateFilePath -PackageIdentifier $PackageIdentifier
+    $entry = Get-PackageState -StatePath $StatePath -PackageIdentifier $PackageIdentifier
     if ($null -eq $entry -or -not $entry.ContainsKey('openPr')) {
         return $false
     }

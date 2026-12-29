@@ -985,7 +985,7 @@
             url: "https://github.com/wazero/wazero/releases/download/v{VERSION}/wazero_{VERSION}_windows_amd64.zip"
           - id: "TeXstudio.TeXstudio"
             repo: "texstudio-org/texstudio"
-            url: " https://github.com/texstudio-org/texstudio/releases/download/{VERSION}/texstudio-{VERSION}-win-qt6-signed.exe"
+            url: "https://github.com/texstudio-org/texstudio/releases/download/{VERSION}/texstudio-{VERSION}-win-qt6-signed.exe"
           - id: "ThaddeusMcCleary.Seatsmart"
             repo: "thaddeusm/seatsmart-FHSU"
             url: "https://github.com/thaddeusm/seatsmart-FHSU/releases/download/v{VERSION}/Seatsmart-Setup-{VERSION}.exe"

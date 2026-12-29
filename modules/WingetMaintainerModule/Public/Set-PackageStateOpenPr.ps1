@@ -12,8 +12,8 @@ function Set-PackageStateOpenPr {
         With -Clear, removes the openPr marker (and the entry itself when nothing else
         remains). Clearing is a no-op that leaves the file untouched when no marker exists.
 
-    .PARAMETER StateFilePath
-        Path to the package-state.json file.
+    .PARAMETER StatePath
+        Path of the checked-out state branch.
 
     .PARAMETER PackageIdentifier
         The winget package identifier (e.g., "MongoDB.Server").
@@ -30,7 +30,7 @@ function Set-PackageStateOpenPr {
     [CmdletBinding(DefaultParameterSetName = 'Set')]
     param(
         [Parameter(Mandatory = $true)]
-        [string] $StateFilePath,
+        [string] $StatePath,
 
         [Parameter(Mandatory = $true)]
         [string] $PackageIdentifier,
@@ -45,37 +45,18 @@ function Set-PackageStateOpenPr {
         [switch] $Clear
     )
 
-    $stateData = @{}
-    if (Test-Path -Path $StateFilePath -PathType Leaf) {
-        $stateData = Get-Content -Path $StateFilePath -Raw -ErrorAction Stop | ConvertFrom-Json -AsHashtable -ErrorAction Stop
-    }
+    $entry = Get-PackageState -StatePath $StatePath -PackageIdentifier $PackageIdentifier
+    if ($null -eq $entry) { $entry = [ordered]@{} }
 
     if ($Clear) {
-        if (-not $stateData.ContainsKey($PackageIdentifier)) {
-            return
-        }
-        $entry = $stateData[$PackageIdentifier]
-        if (-not $entry.ContainsKey('openPr')) {
-            return
-        }
+        if (-not $entry.Contains('openPr')) { return }
         $entry.Remove('openPr')
-        if ($entry.Count -eq 0) {
-            $stateData.Remove($PackageIdentifier)
-        }
     }
     else {
-        $entry = if ($stateData.ContainsKey($PackageIdentifier)) { $stateData[$PackageIdentifier] } else { @{} }
-        $entry['openPr'] = @{
+        $entry['openPr'] = [ordered]@{
             version   = $Version
             checkedAt = $CheckedAt.ToUniversalTime().ToString('o')
         }
-        $stateData[$PackageIdentifier] = $entry
     }
-
-    $directory = Split-Path -Path $StateFilePath -Parent
-    if (-not (Test-Path -Path $directory -PathType Container)) {
-        New-Item -Path $directory -ItemType Directory -Force | Out-Null
-    }
-
-    $stateData | ConvertTo-Json -Depth 5 | Set-Content -Path $StateFilePath -Encoding utf8 -Force
+    Write-StateFile -Path (Get-PackageStateFile $StatePath $PackageIdentifier) -Entry $entry
 }

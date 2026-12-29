@@ -1,0 +1,420 @@
+name: Update packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "GitHub packages to process (random pick from everything needing an update)"
+        required: false
+        default: 30
+        type: number
+      submission_repository:
+        description: "Pull request target; the fork is for tests"
+        required: true
+        default: microsoft/winget-pkgs
+        type: choice
+        options:
+          - microsoft/winget-pkgs
+          - damn-good-b0t/winget-pkgs
+  schedule:
+    - cron: "3 0/4 * * *" # every 4 hours
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/update-packages.yml
+      - scripts/pipeline/**
+      - scripts/Packages/**
+      - script-packages.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-packages
+  cancel-in-progress: false
+
+# The steps call scripts in scripts/pipeline, which describe their inputs.
+# Runs on other branches do everything except saving state and submitting.
+jobs:
+  check-updates:
+    name: Check for updates
+    runs-on: ubuntu-latest
+    environment: ${{ github.ref == 'refs/heads/main' && 'Production' || 'Test' }}
+    permissions:
+      contents: write # saves the state branch
+    outputs:
+      include: ${{ steps.select.outputs.include }}
+      any: ${{ steps.select.outputs.any }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Remove this step together with data/ after the first run on main.
+      - name: Create state branch
+        if: github.ref == 'refs/heads/main'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./scripts/pipeline/Initialize-StateBranch.ps1
+
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
+          persist-credentials: true
+
+      - name: Select packages
+        id: select
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT || github.token }}
+          WINGET_UPSTREAM_READ_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT || github.token }}
+          UPDATE_BATCH_SIZE: ${{ inputs.batch_size || 30 }}
+          MONITORED_PACKAGES_FILE: github-releases-monitored.yml
+          SCRIPT_PACKAGES_FILE: script-packages.yml
+        run: ./scripts/Select-PackagesNeedingUpdate.ps1
+
+      # The precheck caches open pull requests. Losing that costs API calls only.
+      - name: Save package state
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          Import-Module ./modules/WingetMaintainerModule/WingetMaintainerModule.psd1
+          Save-PackageState -StatePath ./.state
+
+  generate-manifest:
+    name: Generate ${{ matrix.id }}
+    continue-on-error: true # judged by run-health
+    needs: check-updates
+    if: needs.check-updates.outputs.any == 'true'
+    runs-on: windows-2025
+    environment: ${{ github.ref == 'refs/heads/main' && 'Production' || 'Test' }}
+
+    strategy:
+      fail-fast: false
+      max-parallel: 10 # avoids GitHub API rate limits
+      matrix:
+        include: ${{ fromJSON(needs.check-updates.outputs.include) }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
+          persist-credentials: false
+
+      - name: Probe upstream read access
+        id: upstream-read-probe
+        uses: $/.github/actions/probe-winget-upstream-read
+        with:
+          github-token: ${{ github.token }}
+
+      - name: Generate manifest
+        id: generate
+        shell: pwsh
+        env:
+          PACKAGE: ${{ toJSON(matrix) }}
+          # Generation only reads. Falls back to the submission PAT until a
+          # scope-less read token is configured.
+          GITHUB_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT || github.token }}
+          WINGET_UPSTREAM_READ_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT || github.token }}
+          WINGET_UPSTREAM_READ_FALLBACK_TOKEN: ${{ steps.upstream-read-probe.outputs.available == 'true' && github.token || secrets.WINGET_PUBLIC_READ_TOKEN }}
+          WINGET_PKGS_FORK_REPO: ${{ vars.WINGET_PKGS_FORK_REPO }}
+          WINGET_PKGS_SUBMISSION_REPOSITORY: ${{ inputs.submission_repository || 'microsoft/winget-pkgs' }}
+          WINMATSCH_FEEDBACK_DIRECTORY: ${{ github.workspace }}/.state/winmatsch-feedback
+        run: ./scripts/Update-Package.ps1
+
+      - name: Upload manifest
+        if: steps.generate.outputs.generated == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: manifest__${{ matrix.id }}__${{ steps.generate.outputs.version }}
+          path: ${{ steps.generate.outputs.manifest-path }}
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Record generation outcome
+        id: outcome
+        if: ${{ !cancelled() && (failure() || contains(fromJSON('["QuestionsRequired", "BlockedByUpstreamVerdict"]'), steps.generate.outputs.reason)) }}
+        shell: pwsh
+        env:
+          PACKAGE_NAME: ${{ matrix.id }}
+          GENERATE_OUTPUTS: ${{ toJSON(steps.generate.outputs) }}
+        run: ./scripts/pipeline/Write-GenerationOutcome.ps1
+
+      - name: Upload generation outcome
+        if: ${{ !cancelled() && steps.outcome.outcome == 'success' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        continue-on-error: true
+        with:
+          name: generation-outcome__${{ matrix.id }}
+          path: ./generation-outcome
+          retention-days: 7
+
+  collect-generated:
+    name: Collect generated manifests
+    needs: [check-updates, generate-manifest]
+    runs-on: ubuntu-latest
+    if: ${{ !cancelled() && needs.check-updates.result == 'success' }}
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      has_packages: ${{ steps.matrix.outputs.has_packages }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
+          persist-credentials: false
+
+      - name: Download manifests
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: manifest__*
+          path: ./manifests
+
+      - name: Download generation outcomes
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: generation-outcome__*
+          path: ./outcomes
+
+      - name: Build validation matrix
+        id: matrix
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SELECTED: ${{ needs.check-updates.outputs.include }}
+          SKIP_VALIDATION: ${{ vars.SKIP_VALIDATION }}
+        run: ./scripts/pipeline/New-ValidationMatrix.ps1
+
+  # Runs installers on the self-hosted runner, so nothing it produces is trusted
+  # beyond "passed": later jobs use the manifest uploaded before this job.
+  validate-and-test:
+    name: Validate ${{ matrix.PackageName }}
+    continue-on-error: true # judged by run-health
+    needs: collect-generated
+    runs-on: [self-hosted, Windows, X64]
+    if: ${{ !cancelled() && needs.collect-generated.outputs.has_packages == 'true' && vars.SKIP_VALIDATION != 'true' }}
+
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.collect-generated.outputs.matrix) }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download manifest
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ matrix.artifactId }}
+          path: ./manifest
+
+      - name: Locate manifest
+        id: manifest
+        shell: pwsh
+        run: |
+          $file = Get-ChildItem ./manifest -Filter *.yaml -Recurse | Select-Object -First 1
+          if (-not $file) { throw 'The artifact contains no manifest.' }
+          "path=$($file.DirectoryName)" >> $env:GITHUB_OUTPUT
+          "sandbox-logs=$env:LOCALAPPDATA\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\SandboxTest\Logs" >> $env:GITHUB_OUTPUT
+
+      - name: Run content validation
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MANIFEST_PATH: ${{ steps.manifest.outputs.path }}
+          ALLOW_STRUCTURAL_REWRITE: ${{ matrix.allowStructuralRewrite }}
+        run: ./scripts/validation/Test-ManifestContent.ps1 -ManifestPath $env:MANIFEST_PATH -AllowStructuralRewrite:($env:ALLOW_STRUCTURAL_REWRITE -eq 'true')
+
+      - name: Run sandbox validation
+        id: sandbox
+        timeout-minutes: 30
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MANIFEST_PATH: ${{ steps.manifest.outputs.path }}
+        run: ./scripts/validation/Test-Manifest-Sandbox.ps1 -ManifestPath $env:MANIFEST_PATH
+
+      - name: Upload sandbox logs
+        if: ${{ !cancelled() && steps.sandbox.outcome != 'skipped' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        continue-on-error: true
+        with:
+          name: sandbox-logs-${{ matrix.PackageName }}
+          path: ${{ steps.manifest.outputs.sandbox-logs }}
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Write validation marker
+        shell: pwsh
+        run: Set-Content -Path "$env:RUNNER_TEMP/validated.txt" -Value 'true'
+
+      - name: Upload validation marker
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: validated__${{ matrix.PackageName }}__${{ matrix.version }}
+          path: ${{ runner.temp }}/validated.txt
+          retention-days: 1
+          if-no-files-found: error
+
+  collect-validated:
+    name: Collect validated packages
+    needs: [collect-generated, validate-and-test]
+    runs-on: ubuntu-latest
+    if: ${{ !cancelled() && needs.collect-generated.outputs.has_packages == 'true' }}
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      has_packages: ${{ steps.matrix.outputs.has_packages }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build submission matrix
+        id: matrix
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GENERATED_MATRIX: ${{ needs.collect-generated.outputs.matrix }}
+          SKIP_VALIDATION: ${{ vars.SKIP_VALIDATION }}
+        run: ./scripts/pipeline/New-SubmissionMatrix.ps1
+
+  # A separate job, so that a problem with the state cannot stop submissions.
+  record-validation:
+    name: Record validation results
+    needs: [collect-generated, collect-validated]
+    runs-on: ubuntu-latest
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.collect-validated.result == 'success' && vars.SKIP_VALIDATION != 'true' }}
+    permissions:
+      contents: write # saves the state branch
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
+          persist-credentials: true
+
+      - name: Save validation results
+        shell: pwsh
+        env:
+          GENERATED_MATRIX: ${{ needs.collect-generated.outputs.matrix }}
+          VALIDATED_MATRIX: ${{ needs.collect-validated.outputs.matrix }}
+        run: ./scripts/pipeline/Save-ValidationResult.ps1
+
+  submit-pr:
+    name: Submit ${{ matrix.PackageName }}
+    continue-on-error: true # judged by run-health
+    needs: collect-validated
+    runs-on: windows-2025
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.collect-validated.outputs.has_packages == 'true' && vars.SUBMIT_PR == 'true' }}
+    environment: Production
+    # Serialize submissions for the same package.
+    concurrency:
+      group: winget-pkgs-submit-${{ matrix.PackageName }}
+      cancel-in-progress: false
+
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: ${{ fromJSON(needs.collect-validated.outputs.matrix) }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download manifest
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ matrix.artifactId }}
+          path: ./manifest
+
+      - name: Probe upstream read access
+        id: upstream-read-probe
+        uses: $/.github/actions/probe-winget-upstream-read
+        with:
+          github-token: ${{ github.token }}
+
+      - name: Submit PR
+        shell: pwsh
+        env:
+          PACKAGE_NAME: ${{ matrix.PackageName }}
+          PACKAGE_VERSION: ${{ matrix.version }}
+          GITHUB_TOKEN: ${{ secrets.WINGET_PAT }}
+          WINGET_UPSTREAM_READ_TOKEN: ${{ secrets.WINGET_PAT }}
+          WINGET_UPSTREAM_READ_FALLBACK_TOKEN: ${{ steps.upstream-read-probe.outputs.available == 'true' && github.token || secrets.WINGET_PUBLIC_READ_TOKEN }}
+          WINGET_PKGS_FORK_REPO: ${{ vars.WINGET_PKGS_FORK_REPO }}
+          WINGET_PKGS_SUBMISSION_REPOSITORY: ${{ inputs.submission_repository || 'microsoft/winget-pkgs' }}
+        run: ./scripts/pipeline/Submit-ValidatedPackage.ps1
+
+  # Package jobs use continue-on-error, so this job alone decides whether the run
+  # is red: only when the pipeline is broken, not for a single package.
+  run-health:
+    name: Run health
+    needs:
+      [
+        check-updates,
+        generate-manifest,
+        collect-generated,
+        validate-and-test,
+        collect-validated,
+        record-validation,
+        submit-pr,
+      ]
+    runs-on: ubuntu-latest
+    if: always()
+    permissions:
+      actions: read
+      contents: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check run health
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEEDS: ${{ toJSON(needs) }}
+        run: ./scripts/monitoring/Test-UpdateRun.ps1

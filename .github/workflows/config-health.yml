@@ -17,13 +17,17 @@ jobs:
     name: Check monitored package URLs
     runs-on: ubuntu-latest
     environment: Production
-    concurrency:
-      group: package-state-write
-      cancel-in-progress: false
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
+
+      - name: Checkout state
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: .state
           persist-credentials: true
 
       # Verifies every monitored package's release-asset URL template, then
@@ -34,19 +38,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT }}
           WINGET_UPSTREAM_READ_TOKEN: ${{ secrets.WINGET_PUBLIC_READ_TOKEN || secrets.WINGET_PAT }}
-          MONITORED_PACKAGES_FILE: .github/workflows-data/update-github-packages-1-z.packages.json
         run: ./scripts/Test-MonitoredPackageAssets.ps1
 
       - name: Persist definitive Config Health blocks
         shell: pwsh
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           Import-Module ./modules/WingetMaintainerModule/WingetMaintainerModule.psd1 -Force
 
-          $stateFile = Join-Path $env:GITHUB_WORKSPACE 'data/package-state.json'
           $results = @(Get-Content -LiteralPath ./config-health-report.json -Raw | ConvertFrom-Json)
-          $sync = Update-PackageStateConfigHealth -StateFilePath $stateFile -Results $results
+          $sync = Update-PackageStateConfigHealth -StatePath ./.state -Results $results
 
           $summary = @(
             '## Config Health submission gate'
@@ -57,10 +57,7 @@ jobs:
           $summary | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append
 
           if ($sync.Changed) {
-            gh auth setup-git
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            Save-PackageState -StateFilePath $stateFile -RepoPath $env:GITHUB_WORKSPACE
+            Save-PackageState -StatePath ./.state
           }
 
       - name: Upload report

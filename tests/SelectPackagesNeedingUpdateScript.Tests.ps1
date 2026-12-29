@@ -13,63 +13,29 @@ Describe 'SelectPackagesNeedingUpdateScript' {
             param(
                 [Parameter(Mandatory = $true)]
                 [object[]] $Packages,
-                [Parameter(Mandatory = $false)]
+                [object[]] $ScriptPackages,
                 [string] $BatchSize,
-                [Parameter(Mandatory = $false)]
-                [switch] $ViaFile,
-                [Parameter(Mandatory = $false)]
-                [System.Collections.IDictionary] $PackageState,
-                [Parameter(Mandatory = $false)]
+                [System.Collections.IDictionary] $PackageState = @{},
+                # Overrides the state of Package.Blocked with raw file content.
                 [string] $PackageStateContent
             )
 
-            $outputFile = Join-Path ([System.IO.Path]::GetTempPath()) ("precheck-output-" + [guid]::NewGuid().ToString('N') + ".txt")
-            New-Item -Path $outputFile -ItemType File -Force | Out-Null
-            $packagesFile = $null
-            $stateFile = $null
+            $folder = Join-Path ([System.IO.Path]::GetTempPath()) "precheck-$([guid]::NewGuid().ToString('N'))"
+            New-Item -ItemType Directory -Path (Join-Path $folder 'state/packages') -Force | Out-Null
+            $outputFile = Join-Path $folder 'output.txt'
             try {
-                $batchSizeLine = if ([string]::IsNullOrWhiteSpace($BatchSize)) {
-                    "`$env:UPDATE_BATCH_SIZE = `$null"
+                # JSON is valid YAML, so the lists can be written without a YAML module.
+                ConvertTo-Json -InputObject $Packages -Depth 10 | Set-Content (Join-Path $folder 'packages.yml')
+                $scriptPackagesFile = ''
+                if ($ScriptPackages) {
+                    $scriptPackagesFile = Join-Path $folder 'scripts.yml'
+                    ConvertTo-Json -InputObject $ScriptPackages -Depth 10 | Set-Content $scriptPackagesFile
                 }
-                else {
-                    "`$env:UPDATE_BATCH_SIZE = '$BatchSize'"
+                foreach ($id in $PackageState.Keys) {
+                    $PackageState[$id] | ConvertTo-Json -Depth 10 | Set-Content (Join-Path $folder "state/packages/$id.json")
                 }
-
-                $packagesJson = ConvertTo-Json -InputObject $Packages -Depth 10 -Compress
-
-                # The generated workflows pass a file path; inline JSON stays supported
-                # for ad-hoc runs.
-                if ($ViaFile) {
-                    $packagesFile = Join-Path ([System.IO.Path]::GetTempPath()) ("precheck-packages-" + [guid]::NewGuid().ToString('N') + ".json")
-                    Set-Content -LiteralPath $packagesFile -Value $packagesJson -Encoding utf8
-                    $packageLines = @(
-                        "`$env:MONITORED_PACKAGES = `$null",
-                        "`$env:MONITORED_PACKAGES_FILE = '$packagesFile'"
-                    )
-                }
-                else {
-                    $packageLines = @(
-                        "`$env:MONITORED_PACKAGES_FILE = `$null",
-                        "`$env:MONITORED_PACKAGES = @'",
-                        $packagesJson,
-                        "'@"
-                    )
-                }
-
-                $hasPackageState = $PSBoundParameters.ContainsKey('PackageState')
-                $hasPackageStateContent = $PSBoundParameters.ContainsKey('PackageStateContent')
-                if ($hasPackageState -or $hasPackageStateContent) {
-                    $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) ("precheck-state-" + [guid]::NewGuid().ToString('N') + ".json")
-                    if ($hasPackageStateContent) {
-                        Set-Content -LiteralPath $stateFile -Value $PackageStateContent -Encoding utf8
-                    }
-                    else {
-                        $PackageState | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $stateFile -Encoding utf8
-                    }
-                    $stateLines = @("`$env:PACKAGE_STATE_FILE = '$stateFile'")
-                }
-                else {
-                    $stateLines = @("`$env:PACKAGE_STATE_FILE = `$null")
+                if ($PackageStateContent) {
+                    Set-Content (Join-Path $folder 'state/packages/Package.Blocked.json') $PackageStateContent
                 }
 
                 # No tokens: the precheck GraphQL call fails, exercising the fail-open path.
@@ -77,8 +43,10 @@ Describe 'SelectPackagesNeedingUpdateScript' {
                     "`$env:WINGET_UPSTREAM_READ_TOKEN = `$null",
                     "`$env:GITHUB_TOKEN = `$null",
                     "`$env:GH_TOKEN = `$null",
-                    $batchSizeLine
-                ) + $stateLines + $packageLines + @(
+                    "`$env:UPDATE_BATCH_SIZE = '$BatchSize'",
+                    "`$env:MONITORED_PACKAGES_FILE = '$folder/packages.yml'",
+                    "`$env:SCRIPT_PACKAGES_FILE = '$scriptPackagesFile'",
+                    "`$env:STATE_PATH = '$folder/state'",
                     "`$env:GITHUB_OUTPUT = '$outputFile'",
                     "& '$scriptPath'"
                 ) -join [Environment]::NewLine
@@ -100,17 +68,11 @@ Describe 'SelectPackagesNeedingUpdateScript' {
                     Any                = $anyLine.Substring('any='.Length)
                     HealthBlockedCount = [int]$healthBlockedLine.Substring('health_blocked_count='.Length)
                     ChildOutput        = ($childOutput | ForEach-Object { "$_" }) -join "`n"
-                    StateContent       = if ($stateFile) { Get-Content -LiteralPath $stateFile -Raw } else { '' }
+                    ScriptBadge        = Get-Content (Join-Path $folder 'state/badges/script-packages.json') -Raw | ConvertFrom-Json
                 }
             }
             finally {
-                Remove-Item -LiteralPath $outputFile -Force -ErrorAction SilentlyContinue
-                if ($packagesFile) {
-                    Remove-Item -LiteralPath $packagesFile -Force -ErrorAction SilentlyContinue
-                }
-                if ($stateFile) {
-                    Remove-Item -LiteralPath $stateFile -Force -ErrorAction SilentlyContinue
-                }
+                Remove-Item -LiteralPath $folder -Recurse -Force -ErrorAction SilentlyContinue
             }
         }
 
@@ -168,15 +130,14 @@ Describe 'SelectPackagesNeedingUpdateScript' {
             $failures += "A list below the batch size must stay intact, got $(@($underResult.Include).Count) of 7."
         }
 
-        # --- The package list can be supplied as a file, which is what the generated
-        #     workflows do: the full list far exceeds the Linux 128 KiB limit for a
-        #     single environment variable. ---
-        $fileResult = Invoke-PrecheckScript -Packages $underBatch -ViaFile
-        if (@($fileResult.Include).Count -ne 7) {
-            $failures += "MONITORED_PACKAGES_FILE must be honoured, got $(@($fileResult.Include).Count) of 7."
+        # --- Script packages have no precheck: all of them run, on top of the batch ---
+        $scriptList = @(1..3 | ForEach-Object { [PSCustomObject]@{ id = "Script.Package$_"; websiteUrl = "https://example.invalid/$_" } })
+        $scriptResult = Invoke-PrecheckScript -Packages $largeList -ScriptPackages $scriptList -BatchSize '1000'
+        if (@($scriptResult.Include).Count -ne 256 -or @($scriptResult.Include | Where-Object id -Like 'Script.*').Count -ne 3) {
+            $failures += "The matrix must hold all script packages and at most 256 jobs, got $(@($scriptResult.Include).Count)."
         }
-        if ($fileResult.Any -ne 'true') {
-            $failures += "A file-supplied list must report any=true, got '$($fileResult.Any)'."
+        if ($scriptResult.ScriptBadge.message -ne '3') {
+            $failures += "The badge must show the number of script packages, got '$($scriptResult.ScriptBadge.message)'."
         }
 
         # --- Definitive Config Health blocks survive GraphQL precheck fallback. ---
@@ -195,10 +156,10 @@ Describe 'SelectPackagesNeedingUpdateScript' {
         )
         $healthResult = Invoke-PrecheckScript -Packages $healthPackages -PackageState $healthState
         if (@($healthResult.Include).Count -ne 1 -or $healthResult.Include[0].id -ne 'Package.Healthy') {
-            $failures += "Config Health block must remain excluded when GraphQL precheck falls back. State: $($healthResult.StateContent) Child output: $($healthResult.ChildOutput)"
+            $failures += "Config Health block must remain excluded when GraphQL precheck falls back. Child output: $($healthResult.ChildOutput)"
         }
         if ($healthResult.HealthBlockedCount -ne 1) {
-            $failures += "Expected one Config Health block in fallback, got $($healthResult.HealthBlockedCount). State: $($healthResult.StateContent) Child output: $($healthResult.ChildOutput)"
+            $failures += "Expected one Config Health block in fallback, got $($healthResult.HealthBlockedCount). Child output: $($healthResult.ChildOutput)"
         }
         if ($healthResult.Any -ne 'true') {
             $failures += "Fallback with one healthy package must report any=true, got '$($healthResult.Any)'."
@@ -219,19 +180,10 @@ Describe 'SelectPackagesNeedingUpdateScript' {
         }
 
         # --- A missing package file must fail loudly instead of silently doing nothing ---
-        $missingFileOutput = Join-Path ([System.IO.Path]::GetTempPath()) ("precheck-output-" + [guid]::NewGuid().ToString('N') + ".txt")
-        New-Item -Path $missingFileOutput -ItemType File -Force | Out-Null
-        $missingScript = @(
-            "`$env:MONITORED_PACKAGES = `$null",
-            "`$env:MONITORED_PACKAGES_FILE = 'does-not-exist.packages.json'",
-            "`$env:GITHUB_OUTPUT = '$missingFileOutput'",
-            "& '$scriptPath'"
-        ) -join [Environment]::NewLine
-        $null = & pwsh -NoProfile -Command $missingScript 2>&1
+        $null = & pwsh -NoProfile -Command "`$env:MONITORED_PACKAGES_FILE = 'does-not-exist.yml'; & '$scriptPath'" 2>&1
         if ($LASTEXITCODE -eq 0) {
             $failures += 'A missing MONITORED_PACKAGES_FILE must fail the precheck.'
         }
-        Remove-Item -LiteralPath $missingFileOutput -Force -ErrorAction SilentlyContinue
 
         if ($failures.Count -gt 0) {
             throw "$($failures.Count) check(s) failed:`n$($failures -join "`n")"

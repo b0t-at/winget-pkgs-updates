@@ -1,6 +1,6 @@
 name: Module tests
 
-# No path filters: every change is tested. State commits carry [skip ci].
+# No path filters: every change is tested. State is on its own branch.
 on:
   pull_request:
   push:
@@ -82,34 +82,6 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.x'
-
-      # The workflow must match its template. The sidecar may lag behind the yml
-      # in a pull request, because Orchestrate GH Packages regenerates it after
-      # the merge; on the daily run a stale sidecar means that this did not work.
-      - name: Check generated package workflows
-        shell: pwsh
-        run: |
-          pip install --quiet pyyaml
-          python scripts/orchestrate_gh-packages.py
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-
-          git diff --exit-code -- .github/workflows
-          if ($LASTEXITCODE -ne 0 -or (git status --porcelain -- .github/workflows)) {
-            Write-Host '::error::Generated workflows differ from .github/workflows-templates. Edit the template, run scripts/orchestrate_gh-packages.py and commit both.'
-            exit 1
-          }
-
-          if (git status --porcelain -- .github/workflows-data) {
-            $level = $env:GITHUB_EVENT_NAME -eq 'schedule' ? 'error' : 'notice'
-            Write-Host "::${level}::The committed package list differs from github-releases-monitored.yml. Orchestrate GH Packages regenerates it after a merge."
-            if ($level -eq 'error') { exit 1 }
-          }
-          exit 0
-
       # Prints the actual hash of a download that does not match its pin.
       - name: Verify pinned tool downloads
         if: matrix.os == 'ubuntu-latest'
@@ -134,7 +106,7 @@ jobs:
       - name: Run PSScriptAnalyzer
         shell: pwsh
         run: |
-          $findings = foreach ($folder in 'modules', 'scripts', 'tests') {
+          $findings = foreach ($folder in 'modules', 'scripts', 'tools', 'tests') {
             $arguments = @{ Path = $folder; Recurse = $true; Settings = '.github/PSScriptAnalyzerSettings.psd1' }
             # The rule does not see that Pester shares BeforeAll variables with tests.
             if ($folder -eq 'tests') { $arguments.ExcludeRule = 'PSUseDeclaredVarsMoreThanAssignments' }

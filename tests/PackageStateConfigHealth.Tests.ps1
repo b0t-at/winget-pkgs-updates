@@ -21,11 +21,11 @@ Describe 'PackageStateConfigHealth' {
             }
         }
 
-        $stateFile = Join-Path ([System.IO.Path]::GetTempPath()) "packagestate-config-health-$([guid]::NewGuid()).json"
+        $statePath = Join-Path ([System.IO.Path]::GetTempPath()) "packagestate-config-health-$([guid]::NewGuid())"
 
         try {
-            Set-PackageState -StateFilePath $stateFile -PackageIdentifier 'Vendor.Validated' -Version '1.0.0' -ManifestHash 'hash1' -InstallerHashes @('abc') -State 'VALIDATION_PASSED'
-            Set-PackageStateOpenPr -StateFilePath $stateFile -PackageIdentifier 'Vendor.Validated' -Version '2.0.0'
+            Set-PackageState -StatePath $statePath -PackageIdentifier 'Vendor.Validated' -Version '1.0.0' -ManifestHash 'hash1' -InstallerHashes @('abc') -State 'VALIDATION_PASSED'
+            Set-PackageStateOpenPr -StatePath $statePath -PackageIdentifier 'Vendor.Validated' -Version '2.0.0'
 
             $results = @(
                 [PSCustomObject]@{ PackageId = 'Vendor.Validated'; Status = 'AssetMissing'; Detail = 'Expected setup.exe is absent.'; Tag = 'v2.0.0' },
@@ -33,9 +33,9 @@ Describe 'PackageStateConfigHealth' {
                 [PSCustomObject]@{ PackageId = 'Vendor.Unknown'; Status = 'Inconclusive'; Detail = 'Asset list is truncated.'; Tag = 'v3.0.0' }
             )
 
-            $sync = Update-PackageStateConfigHealth -StateFilePath $stateFile -Results $results -CheckedAt ([datetime]'2026-08-18T00:00:00Z')
-            $blocks = Get-PackageStateConfigHealthBlocks -StateFilePath $stateFile
-            $validated = Get-PackageState -StateFilePath $stateFile -PackageIdentifier 'Vendor.Validated'
+            $sync = Update-PackageStateConfigHealth -StatePath $statePath -Results $results -CheckedAt ([datetime]'2026-08-18T00:00:00Z')
+            $blocks = Get-PackageStateConfigHealthBlocks -StatePath $statePath
+            $validated = Get-PackageState -StatePath $statePath -PackageIdentifier 'Vendor.Validated'
 
             Assert-Equal 2 $sync.Blocked 'definitive Config Health results are counted as blocks'
             Assert-Equal 2 $sync.Updated 'new Config Health blocks are persisted'
@@ -46,25 +46,25 @@ Describe 'PackageStateConfigHealth' {
             Assert-Equal 'VALIDATION_PASSED' $validated['state'] 'validation state survives Config Health block'
             Assert-Equal '2.0.0' $validated['openPr']['version'] 'open PR state survives Config Health block'
 
-            $unchanged = Update-PackageStateConfigHealth -StateFilePath $stateFile -Results $results -CheckedAt ([datetime]'2026-08-19T00:00:00Z')
+            $unchanged = Update-PackageStateConfigHealth -StatePath $statePath -Results $results -CheckedAt ([datetime]'2026-08-19T00:00:00Z')
             Assert-Equal $false $unchanged.Changed 'identical Config Health findings do not churn state'
 
-            $recovery = Update-PackageStateConfigHealth -StateFilePath $stateFile -Results @(
+            $recovery = Update-PackageStateConfigHealth -StatePath $statePath -Results @(
                 [PSCustomObject]@{ PackageId = 'Vendor.Validated'; Status = 'OK'; Detail = 'Asset now resolves.'; Tag = 'v2.0.1' },
                 [PSCustomObject]@{ PackageId = 'Vendor.Missing'; Status = 'Inconclusive'; Detail = 'Asset list is truncated.'; Tag = $null }
             )
-            $blocks = Get-PackageStateConfigHealthBlocks -StateFilePath $stateFile
-            $validated = Get-PackageState -StateFilePath $stateFile -PackageIdentifier 'Vendor.Validated'
+            $blocks = Get-PackageStateConfigHealthBlocks -StatePath $statePath
+            $validated = Get-PackageState -StatePath $statePath -PackageIdentifier 'Vendor.Validated'
 
             Assert-Equal 2 $recovery.Cleared 'non-blocking health results clear prior blocks'
             Assert-Equal $false $blocks.Contains('Vendor.Validated') 'recovered package is unblocked'
             Assert-Equal $false $blocks.Contains('Vendor.Missing') 'inconclusive package is unblocked'
             Assert-Equal 'VALIDATION_PASSED' $validated['state'] 'clearing health state preserves validation state'
             Assert-Equal '2.0.0' $validated['openPr']['version'] 'clearing health state preserves open PR state'
-            Assert-Equal '' "$(Get-PackageState -StateFilePath $stateFile -PackageIdentifier 'Vendor.Missing')" 'marker-only entry is removed after recovery'
+            Assert-Equal '' "$(Get-PackageState -StatePath $statePath -PackageIdentifier 'Vendor.Missing')" 'marker-only entry is removed after recovery'
         }
         finally {
-            Remove-Item -Path $stateFile -Force -ErrorAction SilentlyContinue
+            Remove-Item -Path $statePath -Recurse -Force -ErrorAction SilentlyContinue
         }
 
         if ($script:failures.Count -gt 0) {

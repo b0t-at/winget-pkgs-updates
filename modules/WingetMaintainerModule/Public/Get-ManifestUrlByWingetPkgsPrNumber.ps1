@@ -9,8 +9,7 @@ function Get-ManifestUrlByWingetPkgsPrNumber {
     # take first path that starts with "manifests/" and remove filename at the end
     $manifestPath = $changedFiles | Where-Object { $_ -like "manifests/*" } | Select-Object -First 1
     if ($null -eq $manifestPath) {
-        Write-Host "No manifest path found"
-        exit 1
+        throw "Pull request $PRNumber contains no manifest."
     }
     # remove filename at the end
     $manifestPath = $manifestPath.Substring(0, $manifestPath.LastIndexOf("/"))

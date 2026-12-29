@@ -2,7 +2,7 @@
 .SYNOPSIS
     Fails an update run only when the pipeline itself is broken.
 .DESCRIPTION
-    Runs as the last job of both update workflows. Needs GH_TOKEN with
+    Runs as the last job of the update workflow. Needs GH_TOKEN with
     actions: read and the `needs` context as JSON in NEEDS.
 #>
 $ErrorActionPreference = 'Stop'

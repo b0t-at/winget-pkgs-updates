@@ -7,8 +7,6 @@
 # upstream URL-Validation-Error pull requests.
 #
 # Inputs (environment):
-#   MONITORED_PACKAGES_FILE  Path to the generated packages JSON sidecar
-#                            (defaults to the 1-z sidecar).
 #   GITHUB_STEP_SUMMARY      Markdown summary target (optional).
 #   GITHUB_OUTPUT            Receives broken_count / checked_count (optional).
 #
@@ -18,19 +16,7 @@ $ErrorActionPreference = 'Stop'
 
 Import-Module (Join-Path $PSScriptRoot '..' 'modules' 'WingetMaintainerModule' 'WingetMaintainerModule.psd1') -Force
 
-$packagesPath = $env:MONITORED_PACKAGES_FILE
-if ([string]::IsNullOrWhiteSpace($packagesPath)) {
-    $packagesPath = Join-Path $PSScriptRoot '..' '.github' 'workflows-data' 'update-github-packages-1-z.packages.json'
-}
-elseif (-not [System.IO.Path]::IsPathRooted($packagesPath)) {
-    $packagesPath = Join-Path $PSScriptRoot '..' $packagesPath
-}
-
-if (-not (Test-Path -LiteralPath $packagesPath)) {
-    throw "Monitored packages file not found: $packagesPath"
-}
-
-$packages = @(Get-Content -LiteralPath $packagesPath -Raw | ConvertFrom-Json)
+$packages = @(Get-MonitoredPackage -Path (Join-Path $PSScriptRoot '..' 'github-releases-monitored.yml'))
 Write-Host "Checking release-asset URL templates for $($packages.Count) monitored package(s)."
 
 $results = @(Test-MonitoredPackageAssets -Packages $packages)

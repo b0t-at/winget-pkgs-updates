@@ -383,8 +383,7 @@ Describe 'Submit-WingetPackage ForkBranch' {
                 -ManifestPath $global:ForkBranchSubmissionManifestPath `
                 -PackageId 'Test.Package' `
                 -Version '1.0.0' `
-                -Token 'test-token' `
-                -With ForkBranch
+                -Token 'test-token'
 
             if ($result.Success -ne $false -or $result.Error -notmatch 'changed during submission') {
                 throw "ForkBranch did not fail closed after manifest mutation: $($result | ConvertTo-Json -Compress)"
@@ -393,33 +392,12 @@ Describe 'Submit-WingetPackage ForkBranch' {
         }
     }
 
-    It 'rejects a pull request target in the source fork before querying GitHub' {
-        $result = Submit-WingetPackage `
-            -ManifestPath $global:ForkBranchSubmissionManifestPath `
-            -PackageId 'Test.Package' `
-            -Version '1.0.0' `
-            -Token 'test-token' `
-            -With ForkBranch `
-            -SubmissionTarget Fork
-
-        if ($result.Success -ne $false) {
-            throw "Expected a source-fork PR target to fail, got: $($result | ConvertTo-Json -Compress)"
-        }
-        if ($result.Error -notmatch 'restricted to the Upstream target') {
-            throw "The fork-only rejection was not explained clearly: $($result.Error)"
-        }
-        if ($global:ForkBranchSubmissionRequests.Count -ne 0) {
-            throw 'A source-fork PR target queried or wrote a GitHub repository.'
-        }
-    }
-
     It 'creates cross-repository PRs from the configured verified fork' {
         $result = Submit-WingetPackage `
             -ManifestPath $global:ForkBranchSubmissionManifestPath `
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
-            -Token 'test-token' `
-            -With ForkBranch
+            -Token 'test-token'
 
         if ($result.Success -ne $true) {
             throw "Expected a successful cross-repository ForkBranch submission, got: $($result.Error)"
@@ -496,7 +474,6 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
             -Token 'test-token' `
-            -With ForkBranch `
             -Repository 'damn-good-b0t/winget-pkgs'
 
         if ($result.Success -ne $true -or $result.PrUrl -cne 'https://github.com/damn-good-b0t/winget-pkgs/pull/12345') {
@@ -529,7 +506,6 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
             -Token 'test-token' `
-            -With ForkBranch `
             -Repository 'untrusted/example'
 
         if ($result.Success -ne $false) {
@@ -550,8 +526,7 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -ManifestPath $global:ForkBranchSubmissionManifestPath `
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
-            -Token 'fork-write-token' `
-            -With ForkBranch
+            -Token 'fork-write-token'
 
         if ($result.Success -ne $true) {
             throw "Expected a successful ForkBranch submission, got: $($result.Error)"
@@ -588,8 +563,7 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -ManifestPath $global:ForkBranchSubmissionManifestPath `
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
-            -Token 'fork-write-token' `
-            -With ForkBranch
+            -Token 'fork-write-token'
 
         if ($result.Success -ne $true) {
             throw "Expected the submission to succeed via the fallback read token, got: $($result.Error)"
@@ -648,8 +622,7 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -ManifestPath $global:ForkBranchSubmissionManifestPath `
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
-            -Token 'test-token' `
-            -With ForkBranch
+            -Token 'test-token'
 
         if ($result.Success -ne $true -or $result.PrUrl -cne 'https://github.com/microsoft/winget-pkgs/pull/54321') {
             throw "Existing submission PR was not returned: $($result | ConvertTo-Json -Compress)"
@@ -817,8 +790,7 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -ManifestPath $global:ForkBranchSubmissionManifestPath `
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
-            -Token 'test-token' `
-            -With ForkBranch
+            -Token 'test-token'
 
         if ($result.Success -ne $false) {
             throw 'A repository that is not a fork unexpectedly succeeded.'
@@ -838,8 +810,7 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -ManifestPath $global:ForkBranchSubmissionManifestPath `
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
-            -Token 'test-token' `
-            -With ForkBranch
+            -Token 'test-token'
 
         if ($result.Success -ne $false) {
             throw 'The Microsoft repository configuration unexpectedly succeeded.'
@@ -862,8 +833,7 @@ Describe 'Submit-WingetPackage ForkBranch' {
             -ManifestPath $global:ForkBranchSubmissionManifestPath `
             -PackageId 'Test.Package' `
             -Version '1.0.0' `
-            -Token 'test-token' `
-            -With ForkBranch
+            -Token 'test-token'
 
         if ($result.Success -ne $false) {
             throw 'A missing fork configuration unexpectedly succeeded.'

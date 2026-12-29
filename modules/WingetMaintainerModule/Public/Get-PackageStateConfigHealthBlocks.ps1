@@ -12,14 +12,11 @@ function Get-PackageStateConfigHealthBlocks {
     [OutputType([System.Collections.IDictionary])]
     param(
         [Parameter(Mandatory = $true)]
-        [string] $StateFilePath
+        [string] $StatePath
     )
 
-    $stateData = Get-PackageState -StateFilePath $StateFilePath
+    $stateData = Get-PackageState -StatePath $StatePath
     $blocks = [ordered]@{}
-    if ($null -eq $stateData) {
-        return $blocks
-    }
 
     foreach ($packageId in @($stateData.Keys)) {
         $entry = $stateData[$packageId]

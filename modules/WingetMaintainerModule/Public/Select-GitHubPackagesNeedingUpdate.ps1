@@ -277,11 +277,11 @@ function Select-GitHubPackagesNeedingUpdate {
         [ValidateRange(1, 200)]
         [int] $BatchSize = 100,
 
-        # Optional path to package-state.json. When provided, packages whose new
+        # Optional path to the state checkout. When provided, packages whose new
         # version already has an open upstream PR are skipped, using a cached
         # marker in the state file (TTL-bound) to avoid repeated live searches.
         [Parameter()]
-        [string] $StateFilePath,
+        [string] $StatePath,
 
         # Optional preloaded Config Health blocks. Supplying this lets callers
         # retain definitive URL blocks even when the GraphQL precheck fails open.
@@ -329,13 +329,13 @@ function Select-GitHubPackagesNeedingUpdate {
         $SourceIndexProvider = { Get-WingetSourceIndexPackage }
     }
 
-    $openPrCheckEnabled = -not [string]::IsNullOrWhiteSpace($StateFilePath)
+    $openPrCheckEnabled = -not [string]::IsNullOrWhiteSpace($StatePath)
     if ($openPrCheckEnabled -and $null -eq $OpenPrTester) {
         $OpenPrTester = { param([string] $PackageIdentifier, [string] $Version) Test-ExistingPRs -Version $Version -PackageIdentifier $PackageIdentifier -OnlyOpen }
     }
     if ($null -eq $ConfigHealthBlocks) {
         $ConfigHealthBlocks = if ($openPrCheckEnabled) {
-            Get-PackageStateConfigHealthBlocks -StateFilePath $StateFilePath
+            Get-PackageStateConfigHealthBlocks -StatePath $StatePath
         }
         else {
             @{}
@@ -343,7 +343,7 @@ function Select-GitHubPackagesNeedingUpdate {
     }
     if ($null -eq $ChannelCooldownBlocks) {
         $ChannelCooldownBlocks = if ($openPrCheckEnabled) {
-            Get-PackageStateChannelCooldownBlocks -StateFilePath $StateFilePath -CooldownDays $ChannelCooldownDays
+            Get-PackageStateChannelCooldownBlocks -StatePath $StatePath -CooldownDays $ChannelCooldownDays
         }
         else {
             @{}
@@ -703,7 +703,7 @@ function Select-GitHubPackagesNeedingUpdate {
         elseif (-not $openPrCheckEnabled) {
             $include.Add([PSCustomObject]@{ Package = $package; Reason = 'NewVersion'; Version = $version })
         }
-        elseif (Test-PackageStateOpenPrFresh -StateFilePath $StateFilePath -PackageIdentifier $packageId -Version $version -TtlHours $OpenPrTtlHours) {
+        elseif (Test-PackageStateOpenPrFresh -StatePath $StatePath -PackageIdentifier $packageId -Version $version -TtlHours $OpenPrTtlHours) {
             # Cached marker is fresh — an open upstream PR for this version was
             # seen recently, so skip without spending a live search.
             $skipped.Add([PSCustomObject]@{ Package = $package; Reason = 'OpenPrExists'; Version = $version })
@@ -730,7 +730,7 @@ function Select-GitHubPackagesNeedingUpdate {
             elseif ($hasOpenPr) {
                 $skipped.Add([PSCustomObject]@{ Package = $package; Reason = 'OpenPrExists'; Version = $version })
                 try {
-                    Set-PackageStateOpenPr -StateFilePath $StateFilePath -PackageIdentifier $packageId -Version $version
+                    Set-PackageStateOpenPr -StatePath $StatePath -PackageIdentifier $packageId -Version $version
                 }
                 catch {
                     Write-Warning "Could not record open-PR marker for $packageId : $($_.Exception.Message)"
@@ -740,7 +740,7 @@ function Select-GitHubPackagesNeedingUpdate {
                 $include.Add([PSCustomObject]@{ Package = $package; Reason = 'NewVersion'; Version = $version })
                 try {
                     # Drop any stale marker so future runs don't trust it.
-                    Set-PackageStateOpenPr -StateFilePath $StateFilePath -PackageIdentifier $packageId -Clear
+                    Set-PackageStateOpenPr -StatePath $StatePath -PackageIdentifier $packageId -Clear
                 }
                 catch {
                     Write-Warning "Could not clear open-PR marker for $packageId : $($_.Exception.Message)"
