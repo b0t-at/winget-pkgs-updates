@@ -23,6 +23,7 @@ jobs:
   # Job 1: Generate manifests for all packages
   generate-manifest:
     name: Generate ${{ matrix.PackageName }}
+    continue-on-error: true # judged by run-health
     runs-on: windows-2025
     environment: ${{ github.ref == 'refs/heads/main' && 'Production' || 'Test' }}
     
@@ -463,6 +464,7 @@ jobs:
   # Uses dynamic matrix - only runs for packages that generated manifests
   validate-and-test:
     name: Validate ${{ matrix.PackageName }}
+    continue-on-error: true # judged by run-health
     needs: collect-generated
     runs-on: [self-hosted, Windows, X64]
     if: always() && needs.collect-generated.result == 'success' && needs.collect-generated.outputs.has_packages == 'true' && vars.SKIP_VALIDATION != 'true'
@@ -859,6 +861,7 @@ jobs:
   # Uses dynamic matrix from collect-validated - only runs for packages that passed validation
   submit-pr:
     name: Submit ${{ matrix.PackageName }}
+    continue-on-error: true # judged by run-health
     needs: [collect-validated]
     runs-on: windows-2025
     if: always() && needs.collect-validated.result == 'success' && needs.collect-validated.outputs.has_packages == 'true'
@@ -964,51 +967,34 @@ jobs:
             exit 1
           }
 
-  # Job 6: Notify on failure
-  notify-failure:
-    name: Notify Failure
-    needs: [generate-manifest, collect-generated, validate-and-test, collect-validated, submit-pr]
+  # Job 6: Package jobs use continue-on-error, so this job alone decides whether
+  # the run is red: only when the pipeline is broken, not for a single package.
+  # pipeline-alerts.yml watches the result.
+  run-health:
+    name: Run health
+    needs:
+      [
+        generate-manifest,
+        collect-generated,
+        validate-and-test,
+        collect-validated,
+        submit-pr,
+      ]
     runs-on: ubuntu-latest
-    # Run on every failure - even without NTFY_URL - so the missing-variable
-    # warning below is visible instead of the job being silently skipped.
-    if: always() && failure()
-    
+    if: always()
+    permissions:
+      actions: read
+      contents: read
+
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      
-      - name: Warn when NTFY_URL is not configured
-        if: vars.NTFY_URL == ''
-        shell: pwsh
-        run: |
-          Write-Host "::warning::NTFY_URL not configured — failure notifications disabled"
 
-      - name: Send failure notification
-        if: vars.NTFY_URL != ''
+      - name: Check run health
         shell: pwsh
-        run: |
-          $runUrl = "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          
-          $body = @{
-            topic    = "$env:VARS_NTFY_TOPIC"
-            title    = "Winget Package Update Failed"
-            message  = "Workflow: $env:GITHUB_WORKFLOW`nRun: $runUrl`n`nOne or more packages failed validation or submission."
-            priority = 4
-            tags     = @("x", "package", "warning")
-            click    = $runUrl
-          } | ConvertTo-Json
-          
-          try {
-            Invoke-RestMethod -Uri "$env:VARS_NTFY_URL/$env:VARS_NTFY_TOPIC" `
-              -Method Post `
-              -ContentType 'application/json' `
-              -Body $body
-            Write-Host "Notification sent successfully"
-          } catch {
-            Write-Warning "Failed to send notification: $_"
-          }
         env:
-          VARS_NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
-          VARS_NTFY_URL: ${{ vars.NTFY_URL }}
+          GH_TOKEN: ${{ github.token }}
+          NEEDS: ${{ toJSON(needs) }}
+        run: ./scripts/monitoring/Test-UpdateRun.ps1

@@ -73,7 +73,9 @@ function Get-LatestGHVersionTag {
                 $latestVersionTag = $latestApi.tag_name
             }
         }
-        catch { }
+        catch {
+            Write-Verbose "releases/latest lookup for $Repo failed: $($_.Exception.Message)"
+        }
     }
 
     if ($latestVersionTag) {

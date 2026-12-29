@@ -28,8 +28,8 @@ jobs:
             - name: Count packages
               id: count
               run: |
-                echo "countgithub=$(python3 scripts/package_count_raw.py github-releases-monitored.yml)" >> $GITHUB_OUTPUT
-                echo "countscript=$(python3 scripts/package_count_matrix.py .github/workflows/update-script-packages.yml)" >> $GITHUB_OUTPUT
+                echo "countgithub=$(python3 scripts/package_count_raw.py github-releases-monitored.yml)" >> "$GITHUB_OUTPUT"
+                echo "countscript=$(python3 scripts/package_count_matrix.py .github/workflows/update-script-packages.yml)" >> "$GITHUB_OUTPUT"
             - name: Update README
               run: |
                 countgithub=${STEPS_COUNT_OUTPUTS_COUNTGITHUB}

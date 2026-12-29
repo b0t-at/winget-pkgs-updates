@@ -1,0 +1,36 @@
+name: Pipeline alerts
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "33 * * * *" # hourly
+
+permissions: {}
+
+concurrency:
+  group: pipeline-alerts
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    name: Watch workflows
+    runs-on: ubuntu-latest
+    # A dispatch from a branch must not open or close the alert for main.
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      actions: read
+      contents: read
+      issues: write # opens and closes the alert issue
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check workflows and update the alert issue
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_URL: ${{ vars.NTFY_URL }}
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+        run: ./scripts/monitoring/Watch-Workflows.ps1

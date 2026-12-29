@@ -40,9 +40,9 @@ if ($versionUrlPairs.Count -eq 0) {
 
     $allVersions = @()
     foreach ($pattern in $versionPatterns) {
-        $matches = $WebsiteContent | Select-String -Pattern $pattern -AllMatches
-        if ($matches) {
-            $allVersions += $matches.Matches | ForEach-Object { $_.Groups[1].Value }
+        $versionMatches = $WebsiteContent | Select-String -Pattern $pattern -AllMatches
+        if ($versionMatches) {
+            $allVersions += $versionMatches.Matches | ForEach-Object { $_.Groups[1].Value }
         }
     }
     

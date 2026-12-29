@@ -20,7 +20,6 @@ function Test-WingetManifestContent {
         [switch] $SkipPublishedComparison
     )
 
-    $repositoryRoot = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 
     function Write-ValidationResult {
         param(

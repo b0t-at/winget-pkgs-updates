@@ -10,7 +10,6 @@ $website = Invoke-WebRequest -Uri $WebsiteURL -UseBasicParsing
 
 # Extract the content of the webpage
 $WebsiteLinks = $website.Links
-$WebsiteContent = $website.Content
 
 $FilteredLinks = $WebsiteLinks | Where-Object { $_.href -match $URLFilter }
 $latestVersion = $FilteredLinks | ForEach-Object { $_.href -replace '.*-(\d+\.\d+\.\d+).*', '$1' } | Get-STNumericalSorted -Descending | Select-Object -First 1

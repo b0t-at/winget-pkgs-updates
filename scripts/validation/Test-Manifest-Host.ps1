@@ -16,11 +16,9 @@ $regex = '(?i)/manifests/[0-9a-z]/((?:[^/]+/)*[^/]+)/([^/]+)$'
 
 if ($ManifestURL -match $regex) {
     $packageIdentifier = $Matches[1] -replace '/', '.'
-    $packageVersion = $Matches[2]
 }
 else {
     $packageIdentifier = "$($SplittedURL[-2]).$($SplittedURL[-3])"
-    $packageVersion = $SplittedURL[-1]
 }
 
 $package = $packageIdentifier

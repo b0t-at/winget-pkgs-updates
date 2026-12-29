@@ -189,7 +189,7 @@ if (-not $SkipManifest) {
     $newOutput | Set-Content -LiteralPath (Join-Path $OutputDir 'manifest-new.log') -Encoding utf8
 
     $newParsed = $null
-    try { $newParsed = $newOutput | ConvertFrom-Json } catch { }
+    try { $newParsed = $newOutput | ConvertFrom-Json } catch { Write-Verbose 'winmatsch new did not return JSON.' }
     $newResultCode = if ($newParsed -and $newParsed.PSObject.Properties['resultCode']) { $newParsed.resultCode } else { "exit$newExit" }
 
     $generatedFiles = @()

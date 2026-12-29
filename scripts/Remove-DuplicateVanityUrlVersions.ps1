@@ -177,8 +177,6 @@ function Remove-DuplicateVanityUrlVersions {
                 #Write-Host "Removing $($item.PackageId) version $($item.Version) (URL: $($item.InstallerUrl)) - newer version with same URL: $latestVersion" -ForegroundColor Yellow
                 $item | Select-Object version, latestversion, InstallerUrl, PackageId 
                 $ItemsToProceed += $item
-                $reason = "Removing $($item.PackageId) version $($item.Version) (URL: $($item.InstallerUrl)) - newer version with same URL: $latestVersion"
-                #komac remove $item.PackageId --version $item.Version --reason "$reason" --submit
             }
         }
     }
