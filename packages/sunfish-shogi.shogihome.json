@@ -6,5 +6,12 @@
   "installerHashes": [
     "F306932F4061561A0EE93372B6C12AE3CEE770909AB07A8CB27E2039FDA0067A"
   ],
-  "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336"
+  "manifestHash": "B1B716023C04A31ACC5074A77A2D997B0021E9F195EA648CF6ECECEA7F5F1336",
+  "hold": {
+    "reason": "BlockedByUpstreamValidation",
+    "version": "1.30.0",
+    "detail": "upstream closed the bot's PR #484996 for sunfish-shogi.shogihome 1.30.0 with Validation-Unattended-Failed; the unchanged version is not resubmitted (https://github.com/microsoft/winget-pkgs/pull/484996)",
+    "entryHash": "196FD926FA33AB55",
+    "heldAt": "2026-12-29T23:40:38.6925942Z"
+  }
 }

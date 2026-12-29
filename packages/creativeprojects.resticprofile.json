@@ -8,5 +8,12 @@
   "validationCount": 1,
   "version": "0.35.0",
   "lastUpdated": "2026-11-20T20:06:18.5320671Z",
-  "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB"
+  "manifestHash": "3C48DC295A758FAB6722DE26E7B62D54C5F3076191A04E2CB95FAA60134CDFDB",
+  "hold": {
+    "reason": "BlockedByUpstreamValidation",
+    "version": "0.35.0",
+    "detail": "upstream closed the bot's PR #485231 for creativeprojects.resticprofile 0.35.0 with URL-Validation-Error; the unchanged version is not resubmitted (https://github.com/microsoft/winget-pkgs/pull/485231)",
+    "entryHash": "2F04BE101C518EE9",
+    "heldAt": "2026-12-29T23:40:38.6396085Z"
+  }
 }

@@ -1,0 +1,9 @@
+{
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "4.11.12",
+    "detail": "ARCH_CONFLICT : Select an architecture for this asset.",
+    "entryHash": "0D615E6B75666CC8",
+    "heldAt": "2026-12-29T23:40:38.6367733Z"
+  }
+}

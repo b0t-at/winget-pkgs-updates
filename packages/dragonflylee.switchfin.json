@@ -8,5 +8,12 @@
     "F80C8B0EC79BBE58A4AC2C039B48F2F2A2B5DB17A768C4FEDFDAFD7C571E68B4",
     "E98B332E8CBDF9D417E2AD4B86B0AB0A59B190FCD9D74158DE14F27F743F9195"
   ],
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "hold": {
+    "reason": "BlockedByUpstreamVerdict",
+    "version": "1.0.1",
+    "detail": "WF_UPSTREAM_VERDICT : winget-pkgs PR #506676 blocked dragonflylee.switchfin with ScannerBlocked: version 1.0.1 is the version that was rejected. Fix the cause, then pass --ignore-upstream-verdict to resubmit.",
+    "entryHash": "A6B69D6A65B288BC",
+    "heldAt": "2026-12-29T23:40:38.6872519Z"
+  }
 }

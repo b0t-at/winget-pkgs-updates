@@ -1,0 +1,9 @@
+{
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "0.15.0",
+    "detail": "MAP_DUPLICATE_INSTALLER_KEY : Remove or explicitly differentiate duplicate architecture/type/scope/locale entries.",
+    "entryHash": "958CF88B8AD8AB1B",
+    "heldAt": "2026-12-29T23:40:38.6358061Z"
+  }
+}

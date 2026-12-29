@@ -6,5 +6,12 @@
   ],
   "manifestHash": "BB96F81279125CE230147F73F556FC61280D96724ADB8F3A24939F977A7408EA",
   "lastUpdated": "2026-12-14T16:45:32.508712Z",
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "hold": {
+    "reason": "BlockedByUpstreamVerdict",
+    "version": "3.1.0",
+    "detail": "WF_UPSTREAM_VERDICT : winget-pkgs PR #506367 blocked TamKungZ.ImageMerge with InstallationFailure: the installer type, scope and switches are unchanged since the rejected version. Fix the cause, then pass --ignore-upstream-verdict to resubmit.",
+    "entryHash": "2433C4E16664C342",
+    "heldAt": "2026-12-29T23:40:38.6809494Z"
+  }
 }
