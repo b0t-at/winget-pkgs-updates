@@ -2596,14 +2596,16 @@
 #            repo: "electron/electron"
 #            url: "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
 #            tagPattern: '^v40\.'
-          - id: "OpenJS.Electron.41"
-            repo: "electron/electron"
-            url: "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
-            tagPattern: '^v41\.'
-          - id: "OpenJS.Electron.42"
-            repo: "electron/electron"
-            url: "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
-            tagPattern: '^v42\.'
+#          OpenJS.Electron.41 is excluded: v41 is end-of-life upstream and its final patch 41.10.7 (2026-08-25) is already published in winget; none of the newest 100 Electron releases matches the stream anymore, so every run would fail to resolve it.
+#          - id: "OpenJS.Electron.41"
+#            repo: "electron/electron"
+#            url: "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
+#            tagPattern: '^v41\.'
+#          OpenJS.Electron.42 is excluded: v42 is end-of-life upstream and its final patch 42.11.18 (2026-10-21) is already published in winget; none of the newest 100 Electron releases matches the stream anymore, so every run would fail to resolve it.
+#          - id: "OpenJS.Electron.42"
+#            repo: "electron/electron"
+#            url: "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
+#            tagPattern: '^v42\.'
           - id: "OpenJS.Electron.43"
             repo: "electron/electron"
             url: "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
