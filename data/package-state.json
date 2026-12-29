@@ -4639,7 +4639,11 @@
     "manifestHash": "1B7D562145110A2AB4483E50909945476B8ED7491B1F57E8408A373E465946E7",
     "state": "VALIDATION_PASSED",
     "validationCount": 1,
-    "version": "18.1.1"
+    "version": "18.1.1",
+    "openPr": {
+      "checkedAt": "2026-12-29T08:17:42.5830646Z",
+      "version": "18.2.2"
+    }
   },
   "KellyBrazil.jc": {
     "manifestHash": "FF4A7274DF2334A1F2F9B6CC4BA45E88429121EAC6E6D36603991CCE5B40D336",
