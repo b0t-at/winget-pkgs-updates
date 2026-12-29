@@ -147,6 +147,7 @@ function Update-WingetPackage {
 
     $gitToken = Test-GitHubToken
     $resolvedGHTag = $null
+    $versionFromScript = $false
 
     if ($latestVersion -and $latestVersionURL) {
         $Latest = @{
@@ -177,6 +178,7 @@ function Update-WingetPackage {
     else {
         Write-Host "Getting latest version and URL for $wingetPackage from $WebsiteURL"
         $Latest = Get-VersionAndUrl -wingetPackage $wingetPackage -WebsiteURL $WebsiteURL
+        $versionFromScript = $true
     }
 
     if ($null -eq $Latest) {
@@ -268,6 +270,22 @@ function Update-WingetPackage {
         Write-StepOutput ([ordered]@{
             generated = 'false'
             reason    = 'PackageMissing'
+        })
+        return $result
+    }
+
+    # A website can show an old version again. GitHub packages are left out,
+    # because a repository can still publish releases for an older line.
+    if ($versionFromScript -and $PackageAndVersionInWinget.ShouldGenerate -and
+        (Test-WingetVersionOlder -Version $Latest.Version -PublishedVersion $latestPublishedVersion)) {
+        $detail = "The package script found $($Latest.Version), but $latestPublishedVersion is already published."
+        Write-Host "::warning::Not generating ${wingetPackage}: $detail"
+        $result.Reason = 'OlderThanPublished'
+        Write-StepOutput ([ordered]@{
+            generated = 'false'
+            reason    = 'OlderThanPublished'
+            version   = $Latest.Version
+            detail    = $detail
         })
         return $result
     }

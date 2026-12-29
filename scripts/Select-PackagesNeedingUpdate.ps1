@@ -4,13 +4,16 @@
 # Environment:
 #   MONITORED_PACKAGES_FILE  Packages with GitHub releases. Only those with an
 #                            unpublished release are included (batched GraphQL).
-#   SCRIPT_PACKAGES_FILE     Packages with an update script (optional). They
-#                            have no cheap check, so every run includes them.
+#   SCRIPT_PACKAGES_FILE     Packages with an update script (optional). The
+#                            scripts run here, and only packages with a new
+#                            version are included. They do not count towards
+#                            UPDATE_BATCH_SIZE.
 #   STATE_PATH               Checkout of the state branch. Default: ./.state
 #   UPDATE_BATCH_SIZE        Limit for GitHub packages per run. Default: 30
 #
 # Fail-open: if the precheck itself fails, all packages are candidates, so that
-# a broken precheck can never suppress real updates.
+# a broken precheck can never suppress real updates. The same goes for a single
+# script that fails or needs Windows.
 $ErrorActionPreference = 'Stop'
 
 Import-Module (Join-Path $PSScriptRoot '..' 'modules' 'WingetMaintainerModule' 'WingetMaintainerModule.psd1') -Force
@@ -45,6 +48,30 @@ function New-ConfigHealthSkippedEntry {
     }
 }
 
+function Write-PrecheckResult {
+    param([Parameter(Mandatory = $true)] $Result)
+
+    foreach ($group in @($Result.Skipped | Group-Object -Property Reason)) {
+        Write-Host "Skipping $($group.Count) package(s) [$($group.Name)]: $(@($group.Group | ForEach-Object { $_.Package.id }) -join ', ')"
+    }
+    foreach ($group in @($Result.Include | Group-Object -Property Reason)) {
+        Write-Host "Including $($group.Count) package(s) [$($group.Name)]: $(@($group.Group | ForEach-Object { $_.Package.id }) -join ', ')"
+    }
+}
+
+function ConvertTo-MatrixPackage {
+    param([Parameter(Mandatory = $true)] $Entry)
+
+    $package = $Entry.Package
+    if ($Entry.PSObject.Properties['Version']) {
+        # If the package stops for a known reason, Save-GenerationHold.ps1
+        # stores these values, so that the next runs can recognize the case.
+        $precheck = [ordered]@{ version = [string]$Entry.Version; entryHash = Get-PackageEntryHash $package }
+        $package = $package | Select-Object -Property *, @{ Name = 'precheck'; Expression = { $precheck } }
+    }
+    return $package
+}
+
 $include = $packages
 $skipped = @()
 
@@ -53,27 +80,9 @@ try {
         -Packages $packages `
         -StatePath $statePath `
         -ConfigHealthBlocks $configHealthBlocks
-    $include = @(foreach ($entry in $result.Include) {
-        $package = $entry.Package
-        if ($entry.PSObject.Properties['Version']) {
-            # If the package stops for a known reason, Save-GenerationHold.ps1
-            # stores these values, so that the next runs can recognize the case.
-            $precheck = [ordered]@{ version = [string]$entry.Version; entryHash = Get-PackageEntryHash $package }
-            $package = $package | Select-Object -Property *, @{ Name = 'precheck'; Expression = { $precheck } }
-        }
-        $package
-    })
+    $include = @(foreach ($entry in $result.Include) { ConvertTo-MatrixPackage $entry })
     $skipped = @($result.Skipped)
-
-    $skippedGroups = @($skipped | Group-Object -Property Reason)
-    foreach ($group in $skippedGroups) {
-        Write-Host "Skipping $($group.Count) package(s) [$($group.Name)]: $(@($group.Group | ForEach-Object { $_.Package.id }) -join ', ')"
-    }
-
-    $includeGroups = @($result.Include | Group-Object -Property Reason)
-    foreach ($group in $includeGroups) {
-        Write-Host "Including $($group.Count) package(s) [$($group.Name)]: $(@($group.Group | ForEach-Object { $_.Package.id }) -join ', ')"
-    }
+    Write-PrecheckResult $result
 }
 catch {
     Write-Warning "Update precheck failed: $($_.Exception.Message). Falling back to all packages except known Config Health blocks."
@@ -89,6 +98,26 @@ catch {
     }
     $include = @($fallbackInclude)
     $skipped = @($fallbackSkipped)
+}
+
+$scriptInclude = $scriptPackages
+if ($scriptPackages.Count -gt 0) {
+    try {
+        $scriptVersions = Get-ScriptPackageVersion -Packages $scriptPackages
+        $result = Select-GitHubPackagesNeedingUpdate `
+            -Packages @($scriptPackages | Where-Object { $scriptVersions.ContainsKey($_.id) }) `
+            -KnownVersions $scriptVersions `
+            -StatePath $statePath `
+            -ConfigHealthBlocks $configHealthBlocks
+        $scriptInclude = @($scriptPackages | Where-Object { -not $scriptVersions.ContainsKey($_.id) }) +
+            @(foreach ($entry in $result.Include) { ConvertTo-MatrixPackage $entry })
+        $skipped += @($result.Skipped)
+        Write-PrecheckResult $result
+    }
+    catch {
+        Write-Warning "Precheck of the script packages failed: $($_.Exception.Message). Including all of them."
+        $scriptInclude = $scriptPackages
+    }
 }
 
 $healthBlocked = @($skipped | Where-Object { $_.Reason -eq 'ConfigHealthBlocked' })
@@ -119,7 +148,7 @@ if ($held.Count -gt 0 -and $env:GITHUB_STEP_SUMMARY) {
     $summary = @(
         "## Held packages ($($held.Count))"
         ''
-        'The last attempt at this version stopped for a known reason. Each package is tried again after 7 days, for a new version, or when its entry in the package list changes.'
+        'The last attempt at this version stopped for a known reason. Each package is tried again after 7 days, for a new version, or when its entry in the package list or its script changes.'
         ''
         '| Package | Version | Reason | Detail | Since (UTC) |'
         '| --- | --- | --- | --- | --- |'
@@ -134,10 +163,15 @@ if ($held.Count -gt 0 -and $env:GITHUB_STEP_SUMMARY) {
     $summary -join "`n" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append
 }
 
+$older = @($skipped | Where-Object { $_.Reason -eq 'OlderThanPublished' })
+foreach ($entry in $older) {
+    Write-Host "::warning::Not updating $($entry.Package.id): its script found $($entry.Version), but $($entry.PublishedVersion) is already published. Check the website and the script in scripts/Packages."
+}
+
 # GitHub rejects matrices with more than 256 jobs, and a scheduled run should stay
 # short. The pick is random, so that consecutive runs rotate through all packages
 # instead of starving the end of the alphabet.
-$maxBatchSize = 256 - $scriptPackages.Count
+$maxBatchSize = 256 - $scriptInclude.Count
 $defaultBatchSize = 30
 $batchSize = $defaultBatchSize
 
@@ -162,8 +196,8 @@ if (@($include).Count -gt $batchSize) {
     $include = @($include | Get-Random -Count $batchSize)
 }
 
-Write-Host "Selected $(@($include).Count) of $($packages.Count) GitHub packages and all $($scriptPackages.Count) script packages."
-$include = @($include) + $scriptPackages
+Write-Host "Selected $(@($include).Count) of $($packages.Count) GitHub packages and $($scriptInclude.Count) of $($scriptPackages.Count) script packages."
+$include = @($include) + $scriptInclude
 
 Write-StepOutput @{
     include              = ConvertTo-Json -InputObject $include -Depth 10 -Compress

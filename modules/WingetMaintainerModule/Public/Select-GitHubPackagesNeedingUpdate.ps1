@@ -280,6 +280,12 @@ function Select-GitHubPackagesNeedingUpdate {
         [AllowEmptyCollection()]
         [object[]] $Packages,
 
+        # Versions of packages that do not come from a GitHub release, by package
+        # identifier (see Get-ScriptPackageVersion). An empty version means that
+        # there is no usable release.
+        [Parameter()]
+        [System.Collections.IDictionary] $KnownVersions = @{},
+
         # Injectable for tests: receives the GraphQL query string, returns the parsed response.
         [Parameter()]
         [scriptblock] $GraphQlInvoker,
@@ -384,6 +390,9 @@ function Select-GitHubPackagesNeedingUpdate {
     $skipped = [System.Collections.Generic.List[object]]::new()
     $comparable = [System.Collections.Generic.List[object]]::new()
     $resolvable = [System.Collections.Generic.List[object]]::new()
+    # Candidates carry a package plus its resolved pending version; they feed
+    # the published-version comparison and the open-PR check below.
+    $candidates = [System.Collections.Generic.List[object]]::new()
 
     foreach ($package in $Packages) {
         $packageId = Get-WingetPrecheckPackageField -Package $package -Name 'id'
@@ -414,6 +423,14 @@ function Select-GitHubPackagesNeedingUpdate {
                     LastVersion = [string]$cooldown['lastVersion']
                     Detail      = "last validation run $([string]$cooldown['ageDays']) day(s) ago ($([string]$cooldown['lastVersion']) $([string]$cooldown['lastState'])); channel packages wait $([string]$cooldown['cooldownDays']) day(s) between submissions"
                 })
+        }
+        elseif ($KnownVersions.Contains($packageId)) {
+            if ($KnownVersions[$packageId]) {
+                $candidates.Add([PSCustomObject]@{ Package = $package; Version = $KnownVersions[$packageId] })
+            }
+            else {
+                $skipped.Add([PSCustomObject]@{ Package = $package; Reason = 'NoUsableRelease' })
+            }
         }
         elseif ([string]::IsNullOrWhiteSpace($packageId) -or [string]::IsNullOrWhiteSpace($repo)) {
             $include.Add([PSCustomObject]@{ Package = $package; Reason = 'IncompleteConfiguration' })
@@ -451,7 +468,7 @@ function Select-GitHubPackagesNeedingUpdate {
         }
     }
 
-    if ($comparable.Count -eq 0 -and $resolvable.Count -eq 0) {
+    if ($comparable.Count -eq 0 -and $resolvable.Count -eq 0 -and $candidates.Count -eq 0) {
         return [PSCustomObject]@{ Include = @($include); Skipped = @($skipped) }
     }
 
@@ -504,9 +521,6 @@ function Select-GitHubPackagesNeedingUpdate {
         }
     }
 
-    # Candidates carry a package plus its resolved pending version; they feed
-    # the published-version comparison and the open-PR check below.
-    $candidates = [System.Collections.Generic.List[object]]::new()
     foreach ($package in @($comparable)) {
         $repo = Get-WingetPrecheckPackageField -Package $package -Name 'repo'
 
@@ -736,6 +750,10 @@ function Select-GitHubPackagesNeedingUpdate {
         $match = Find-WingetPublishedVersionMatch -Version $version -PublishedVersions @($publishedState.Versions)
         if ($null -ne $match) {
             $skipped.Add([PSCustomObject]@{ Package = $package; Reason = 'AlreadyPublished'; Version = $version })
+        }
+        elseif ($KnownVersions.Contains($packageId) -and
+            (Test-WingetVersionOlder -Version $version -PublishedVersion ($newestVersion = Get-WingetNewestVersion -Versions $publishedState.Versions))) {
+            $skipped.Add([PSCustomObject]@{ Package = $package; Reason = 'OlderThanPublished'; Version = $version; PublishedVersion = $newestVersion })
         }
         elseif ($held = Get-HeldEntry -Package $package -Version $version) {
             $skipped.Add($held)

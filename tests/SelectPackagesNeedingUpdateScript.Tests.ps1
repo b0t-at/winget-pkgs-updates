@@ -130,7 +130,7 @@ Describe 'SelectPackagesNeedingUpdateScript' {
             $failures += "A list below the batch size must stay intact, got $(@($underResult.Include).Count) of 7."
         }
 
-        # --- Script packages have no precheck: all of them run, on top of the batch ---
+        # --- Script packages whose lookup fails all run, on top of the batch ---
         $scriptList = @(1..3 | ForEach-Object { [PSCustomObject]@{ id = "Script.Package$_"; websiteUrl = "https://example.invalid/$_" } })
         $scriptResult = Invoke-PrecheckScript -Packages $largeList -ScriptPackages $scriptList -BatchSize '1000'
         if (@($scriptResult.Include).Count -ne 256 -or @($scriptResult.Include | Where-Object id -Like 'Script.*').Count -ne 3) {

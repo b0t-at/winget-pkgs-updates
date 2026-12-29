@@ -5,6 +5,10 @@ function Get-MSIFileInformation {
         [string]$WebsiteURL
     ) 
 
+    if (-not $IsWindows) {
+        throw 'Reading an MSI file needs Windows.'
+    }
+
     $latestVersionUrl = $WebsiteURL
     $DownloadFileName = [System.IO.Path]::GetFileName($latestVersionUrl)
 

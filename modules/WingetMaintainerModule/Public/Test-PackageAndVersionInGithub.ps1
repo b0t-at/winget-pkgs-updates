@@ -28,9 +28,7 @@ function Test-PackageAndVersionInGithub {
         -PackageIdentifier $wingetPackage `
         -Repository $Repository
     $publishedVersions = @($publishedVersionInfo.Versions)
-    $latestPublishedVersion = $publishedVersions |
-        Sort-Object { Get-WingetSortableVersionKey -Version $_ } -Descending |
-        Select-Object -First 1
+    $latestPublishedVersion = Get-WingetNewestVersion -Versions $publishedVersions
 
     $result = [PSCustomObject]@{
         PackageExists          = $true

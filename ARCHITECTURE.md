@@ -30,7 +30,7 @@ flowchart LR
 
 | Job | Runs on | What it does |
 | --- | --- | --- |
-| `check-updates` | Ubuntu | Compares `github-releases-monitored.yml` with winget-pkgs and picks up to 30 random packages that need an update. Adds every package from `script-packages.yml`. |
+| `check-updates` | Ubuntu | Compares `github-releases-monitored.yml` with winget-pkgs and picks up to 30 random packages that need an update. Runs the scripts of `script-packages.yml` and adds the packages with a new version. A package whose script fails here, or needs Windows, is added too. |
 | `generate-manifest` | Windows, one job per package | Finds version and installer URLs, applies the [submission policies](README.md#submission-policies) and generates the manifest, by default with [WinMatsch](https://github.com/b0t-at/winmatsch). Uploads it as an artifact. |
 | `record-holds` | Ubuntu | Saves to the `state` branch which packages stopped for a reason that a retry does not change. |
 | `collect-generated` | Ubuntu | Builds the validation matrix. Leaves out manifests that already failed three times. |
@@ -75,7 +75,7 @@ A package file has four independent parts, and each is optional:
 | --- | --- | --- |
 | `version`, `manifestHash`, `installerHashes`, `state`, `validationCount`, `lastUpdated` | Result of the last validation. A different version or manifest starts the count again. | After three failures the same manifest is held for 7 days. Nightly and beta packages run at most every 3 days. |
 | `openPr` | An open pull request seen for a version | The update check skips the package without asking GitHub again for 24 hours. |
-| `hold` | The last attempt at a version stopped at a WinMatsch question, an earlier rejection, an existing pull request or published version, or found no matching release | The update check skips the package for 7 days, unless there is a new version or its list entry changes. |
+| `hold` | The last attempt at a version stopped at a WinMatsch question, an earlier rejection, an existing pull request or published version, or found no matching release | The update check skips the package for 7 days, unless there is a new version or its list entry or script changes. |
 | `configHealth` | The configured download or repository no longer exists | The update check skips the package until the weekly check, or a maintainer, clears it. |
 
 **Writing.** `Save-PackageState` fetches the newest branch, applies only the
