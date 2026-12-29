@@ -1,0 +1,9 @@
+{
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "0.19.3",
+    "detail": "MAP_STRUCTURAL_REWRITE : Approve the structural rewrite or provide an explicit mapping override.",
+    "entryHash": "A69757FF7D842115",
+    "heldAt": "2026-12-29T23:19:54.4534369Z"
+  }
+}

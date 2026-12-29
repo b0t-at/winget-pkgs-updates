@@ -1,0 +1,9 @@
+{
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "26.8.4.3664",
+    "detail": "CONTENT_SHARED_ACROSS_URLS : Confirm that these URLs intentionally mirror the same bytes.",
+    "entryHash": "66D442E7026DEB5F",
+    "heldAt": "2026-12-29T23:19:54.4546724Z"
+  }
+}

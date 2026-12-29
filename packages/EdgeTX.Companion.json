@@ -6,5 +6,12 @@
   "installerHashes": [
     "0F8FF717B7EB88DCAED6D6F78A91A2294C0550F4B0F99741996EE7161917DF5E"
   ],
-  "lastUpdated": "2026-10-29T09:22:10.7111402Z"
+  "lastUpdated": "2026-10-29T09:22:10.7111402Z",
+  "hold": {
+    "reason": "BlockedByUpstreamVerdict",
+    "version": "2.12.6",
+    "detail": "WF_UPSTREAM_VERDICT : winget-pkgs PR #464611 blocked EdgeTX.Companion with InstallationFailure: the installer type, scope and switches are unchanged since the rejected version. Fix the cause, then pass --ignore-upstream-verdict to resubmit.",
+    "entryHash": "874039DEAB7B7F58",
+    "heldAt": "2026-12-29T23:19:54.4798110Z"
+  }
 }

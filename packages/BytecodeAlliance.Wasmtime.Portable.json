@@ -6,5 +6,12 @@
   "lastUpdated": "2026-12-05T00:59:05.9827933Z",
   "version": "48.0.11",
   "state": "VALIDATION_PASSED",
-  "manifestHash": "26FC7A4A6C4446F10CC3E9E9467A30E678900E15CACE5A8FC2394C6E4010541F"
+  "manifestHash": "26FC7A4A6C4446F10CC3E9E9467A30E678900E15CACE5A8FC2394C6E4010541F",
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "52.0.1",
+    "detail": "NESTED_PATH_REMOVED : Select distinct nested installer paths and aliases from the bounded archive contents.",
+    "entryHash": "2C791B8487C18F56",
+    "heldAt": "2026-12-29T23:19:54.4594133Z"
+  }
 }

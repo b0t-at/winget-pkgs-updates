@@ -7,5 +7,12 @@
     "6F70A0BD72DB3C5FF553E571EA446732A364AA97D6EB10FEB5E546E0D28E083D",
     "68BB64F59D3B9F87477527F4E2B7BD5344ED4E9F5622EC896F980E2988A23EA1"
   ],
-  "validationCount": 1
+  "validationCount": 1,
+  "hold": {
+    "reason": "PRExists",
+    "version": "0.30.2",
+    "detail": "",
+    "entryHash": "D7CDC54DA1683BD2",
+    "heldAt": "2026-12-29T23:19:54.4725224Z"
+  }
 }

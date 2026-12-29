@@ -6,5 +6,12 @@
   "installerHashes": [
     "045AD6B4CD80E823C38E5A129B84BFD45E8C70EB01BDC0E821BB6F20552FA2EB"
   ],
-  "manifestHash": "881FF4FD7900B0414BFC170A3E3D1EF661323DEFB413BFFAFE8A8FE48F452B20"
+  "manifestHash": "881FF4FD7900B0414BFC170A3E3D1EF661323DEFB413BFFAFE8A8FE48F452B20",
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "2026.12.07.0d730cb",
+    "detail": "MAPPING_UNRESOLVED : Release asset mapping requires explicit input.",
+    "entryHash": "11898BB57A9FF0BD",
+    "heldAt": "2026-12-29T23:19:54.4663471Z"
+  }
 }

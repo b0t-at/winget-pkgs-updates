@@ -7,5 +7,12 @@
   ],
   "state": "VALIDATION_FAILED",
   "lastUpdated": "2026-08-06T14:13:45.8759329Z",
-  "version": "2.1.12"
+  "version": "2.1.12",
+  "hold": {
+    "reason": "PRExists",
+    "version": "2.1.12",
+    "detail": "",
+    "entryHash": "0087E0D660849ADB",
+    "heldAt": "2026-12-29T23:19:54.4649091Z"
+  }
 }
