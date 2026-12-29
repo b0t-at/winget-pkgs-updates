@@ -6,5 +6,12 @@
   "version": "2.19.0",
   "installerHashes": [
     "38473FFDB2A6B6407398B7855707607AB0CA80BE3DE9C2A057878C7C4A6C572E"
-  ]
+  ],
+  "hold": {
+    "reason": "PRExists",
+    "version": "2.19.0",
+    "detail": "",
+    "entryHash": "87482A21356E1FA2",
+    "heldAt": "2026-12-29T21:08:21.2674020Z"
+  }
 }

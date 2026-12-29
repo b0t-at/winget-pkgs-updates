@@ -6,5 +6,12 @@
   "state": "VALIDATION_PASSED",
   "lastUpdated": "2026-08-20T01:39:37.4401846Z",
   "validationCount": 1,
-  "version": "0.5"
+  "version": "0.5",
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "0.6",
+    "detail": "MAP_STRUCTURAL_REWRITE : Approve the structural rewrite or provide an explicit mapping override.",
+    "entryHash": "BF5230DC52DD46AA",
+    "heldAt": "2026-12-29T21:08:21.2382778Z"
+  }
 }

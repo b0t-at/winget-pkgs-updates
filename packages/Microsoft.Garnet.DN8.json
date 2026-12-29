@@ -7,5 +7,12 @@
   ],
   "manifestHash": "CC30B02D7FED4245EE27E77C75428AD4ECACFB8E080537A228B6E125FB3499EC",
   "state": "VALIDATION_PASSED",
-  "validationCount": 1
+  "validationCount": 1,
+  "hold": {
+    "reason": "PRExists",
+    "version": "2.2.15",
+    "detail": "",
+    "entryHash": "75371D2D041A3826",
+    "heldAt": "2026-12-29T21:08:21.2359895Z"
+  }
 }

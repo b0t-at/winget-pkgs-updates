@@ -7,5 +7,12 @@
   "installerHashes": [
     "E878230E4FA163FC6B29AA0831005440A8E6DB3A16DF79347AE3D633C3C32A78",
     "09B856C76A8B6B1B55A35BC06056E877328C3B8ED9B1ACADD28DFA848B4ADF06"
-  ]
+  ],
+  "hold": {
+    "reason": "PRExists",
+    "version": "1.2.0",
+    "detail": "",
+    "entryHash": "E3B8B678CC35B526",
+    "heldAt": "2026-12-29T21:08:21.2318434Z"
+  }
 }

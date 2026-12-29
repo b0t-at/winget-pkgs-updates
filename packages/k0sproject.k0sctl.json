@@ -6,5 +6,12 @@
   "lastUpdated": "2026-12-09T20:45:06.3651678Z",
   "installerHashes": [
     "6AE26BEF11EDC61932BFD350D8452F8575917A811546BA7983639F77234ABC05"
-  ]
+  ],
+  "hold": {
+    "reason": "BlockedByUpstreamVerdict",
+    "version": "0.35.0",
+    "detail": "WF_UPSTREAM_VERDICT : winget-pkgs PR #501882 blocked k0sproject.k0sctl with ScannerBlocked: version 0.35.0 is the version that was rejected. Fix the cause, then pass --ignore-upstream-verdict to resubmit.",
+    "entryHash": "B24F092A581EE970",
+    "heldAt": "2026-12-29T21:08:21.1646891Z"
+  }
 }

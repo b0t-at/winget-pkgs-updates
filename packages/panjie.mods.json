@@ -7,5 +7,12 @@
   "version": "5.5.0",
   "state": "VALIDATION_PASSED",
   "validationCount": 1,
-  "manifestHash": "F17E2BF5EF21FCB0E1F96B605625B4C191E4BFC665B088F8089D2292CD1F0227"
+  "manifestHash": "F17E2BF5EF21FCB0E1F96B605625B4C191E4BFC665B088F8089D2292CD1F0227",
+  "hold": {
+    "reason": "PRExists",
+    "version": "5.5.0",
+    "detail": "",
+    "entryHash": "CEAE323D7EB0595E",
+    "heldAt": "2026-12-29T21:08:21.2478503Z"
+  }
 }
