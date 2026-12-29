@@ -8,51 +8,54 @@ $URLFilter = "$($ProductName)-(X86|X64|Arm64)-(\d+\.\d+\.\d+\.\d+).Msi"
 # Download the webpage
 $website = Invoke-WebRequest -Uri $WebsiteURL -UseBasicParsing
 
-# Extract the content of the webpage
-$WebsiteLinks = $website.Links
-
-$FilteredLinks = $WebsiteLinks | Where-Object { $_.href -match $URLFilter }
-$latestVersion = $FilteredLinks | ForEach-Object { $_.href -replace '.*-(\d+\.\d+\.\d+).*', '$1' } | Get-STNumericalSorted -Descending | Select-Object -First 1
-$latestVersionUrl = $FilteredLinks.href | Where-Object { ($_ -match $latestVersion) } | Where-Object { $_ -ne '' }
-
 Add-Type -Path (Join-Path $PSScriptRoot '../../libraries/HtmlAgilityPack/HtmlAgilityPack.dll')
 $htmlDocument = New-Object HtmlAgilityPack.HtmlDocument
-$htmlDocument.LoadHtml($Website)
+$htmlDocument.LoadHtml($website.Content)
 
-# Select all h3 elements
-$h3Elements = $htmlDocument.DocumentNode.SelectNodes('//h3')
-$targetElement = $null
-$releaseNotes = ""
-
-foreach ($element in $h3Elements) {
-    if ($element.InnerText -match $latestVersion -or $element.InnerText -match $latestVersion.trim(".0")) {
-        $targetElement = $element
-        break
+# Every version has its own h3, for example "2.11 (Published 2025-05-19)" or
+# "3.0.0 Public beta (Published 2026-11-30)".
+$versionHeadings = @{}
+$prereleaseVersions = @()
+foreach ($heading in $htmlDocument.DocumentNode.SelectNodes('//h3')) {
+    if ($heading.InnerText -notmatch '^\s*(\d+\.\d+)(\.\d+)?') { continue }
+    $headingVersion = $Matches[1] + ($Matches[2] ?? '.0')
+    $versionHeadings[$headingVersion] = $heading
+    if ($heading.InnerText -match '\b(alpha|beta|preview|rc\d*|release candidate)\b') {
+        $prereleaseVersions += $headingVersion
     }
 }
 
-if ($null -ne $targetElement) {
-    # Extract content until the next h3 element
-    $content = ""
-    $currentElement = $targetElement.NextSibling
+$installers = @($website.Links | Where-Object { $_.href -match $URLFilter } | ForEach-Object {
+        [PSCustomObject]@{ Version = $_.href -replace '.*-(\d+\.\d+\.\d+).*', '$1'; Url = $_.href }
+    })
+$stableInstallers = @($installers | Where-Object { $_.Version -notin $prereleaseVersions })
 
-    while ($null -ne $currentElement -and $currentElement.Name -ne "h3") {
-        #$currentElement.InnerText
-        if ($currentElement.InnerText -match "Downloads") {
-            break
-        }
-        if ($currentElement.InnerText -match "Add" -or $currentElement.InnerText -match "Fix") {
-            $content += "* " + $currentElement.InnerText + "`n"
-            foreach ($listItem in $currentElement.NextSibling.ChildNodes) {
-                $content += "  - " + $listItem.InnerText + "`n"
+if ($installers.Count -gt 0 -and $stableInstallers.Count -eq 0) {
+    Write-Host "The changelog only links prereleases: $($prereleaseVersions -join ', ')"
+    return [PSCustomObject]@{ SilentFail = $true }
+}
+
+$latestVersion = $stableInstallers.Version | Get-STNumericalSorted -Descending | Select-Object -First 1
+$latestVersionUrl = ($stableInstallers | Where-Object { $_.Version -eq $latestVersion }).Url
+
+$releaseNotes = ""
+if ($latestVersion -and $versionHeadings.ContainsKey($latestVersion)) {
+    # A section is a label, such as "Add:" or "Breaking changes:", and a list.
+    $content = ""
+    $element = $versionHeadings[$latestVersion].NextSibling
+    while ($null -ne $element -and $element.Name -ne "h3" -and $element.InnerText -notmatch '^\s*Downloads') {
+        $list = $element.NextSibling
+        if ($element.Name -ne "ul" -and $null -ne $list -and $list.Name -eq "ul") {
+            $content += "* " + $element.InnerText.Trim() + "`n"
+            foreach ($listItem in $list.ChildNodes) {
+                $content += "  - " + $listItem.InnerText.Trim() + "`n"
             }
         }
-        #$content += $currentElement.InnerText + "`n"
-        $currentElement = $currentElement.NextSibling
+        $element = $element.NextSibling
     }
 
     # Plain text: Update-WingetPackage builds the YAML.
-    $releaseNotes = $content.Trim()
+    $releaseNotes = [System.Net.WebUtility]::HtmlDecode($content).Trim()
 }
 else {
     Write-Host "Version not found in the content."
