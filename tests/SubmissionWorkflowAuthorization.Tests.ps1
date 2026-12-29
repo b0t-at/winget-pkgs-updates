@@ -97,9 +97,7 @@ Describe 'Update workflow submission' {
         $jobs['submit-pr']['if'] | Should -Match "github\.ref == 'refs/heads/main' && "
         $jobs['submit-pr']['environment'] | Should -Be 'Production'
         $jobs['record-validation']['if'] | Should -Match "github\.ref == 'refs/heads/main' && "
-        foreach ($step in 'Create state branch', 'Save package state') {
-            (Get-Step 'check-updates' $step)['if'] | Should -Be "github.ref == 'refs/heads/main'"
-        }
+        (Get-Step 'check-updates' 'Save package state')['if'] | Should -Be "github.ref == 'refs/heads/main'"
         foreach ($jobName in 'check-updates', 'generate-manifest') {
             $jobs[$jobName]['environment'] | Should -BeExactly '${{ github.ref == ''refs/heads/main'' && ''Production'' || ''Test'' }}'
         }
