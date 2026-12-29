@@ -79,16 +79,42 @@ function Get-WingetPublishedVersionsFromGitHub {
 }
 
 function Get-WingetSortableVersionKey {
+    <#
+    .SYNOPSIS
+        Turns a version into a text key that sorts in release order.
+
+    .DESCRIPTION
+        A prerelease sorts below its release: 1.2.0-rc1 < 1.2.0 < 1.2.0.1.
+        Only the words listed here count as a prerelease. Any other suffix is a
+        later build of the same version: 3.9 < 3.9a, 8.1.4 < 8.1.4-1. That
+        includes a bare a1 or b2, which can mean either.
+
+        Each part of the key starts with a digit for its kind, because the
+        order of punctuation depends on the culture:
+        0 prerelease, 1 end, 2 other separator, 3 dot, 4 number, then letters.
+    #>
     param([AllowNull()] [string] $Version)
 
     if ([string]::IsNullOrWhiteSpace($Version)) {
         return ''
     }
 
-    return [regex]::Replace($Version, '(\d+)', {
+    # The .0 segments before a prerelease are dropped, so that 1.2.0-rc1 also
+    # sorts below 1.2.
+    $pattern = '(?:(?<=[0-9])(?:\.0+)+)?[^0-9a-z]*(?<![a-z])' +
+        '(?<prerelease>alpha|beta|canary|dev|eap?|insiders?|nightly|pre-?release|preview|pre|rc|snapshot|unstable)' +
+        '(?![a-z])[^0-9a-z]*' +
+        '|(?<number>[0-9]+)|(?<dot>\.)|(?<separator>[^0-9a-z.]+)'
+
+    $key = [regex]::Replace($Version.Trim(), $pattern, {
             param($Match)
-            $Match.Value.PadLeft(20, '0')
-        })
+            if ($Match.Groups['prerelease'].Success) { return '0' + $Match.Groups['prerelease'].Value.Replace('-', '') }
+            if ($Match.Groups['number'].Success) { return '4' + $Match.Value.PadLeft(20, '0') }
+            if ($Match.Groups['dot'].Success) { return '3' }
+            return '2'
+        }, [System.Text.RegularExpressions.RegexOptions]'IgnoreCase, CultureInvariant')
+
+    return $key + '1'
 }
 
 function Get-WingetNumericVersionAlias {

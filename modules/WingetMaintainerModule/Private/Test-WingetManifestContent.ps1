@@ -427,19 +427,6 @@ function Test-WingetManifestContent {
         }
     }
 
-    function Get-SortableVersionKey {
-        param([AllowNull()] [string] $Version)
-
-        if ([string]::IsNullOrWhiteSpace($Version)) {
-            return ''
-        }
-
-        return [regex]::Replace($Version, '(\d+)', {
-                param($Match)
-                $Match.Value.PadLeft(20, '0')
-            })
-    }
-
     function Get-NumericVersionAlias {
         param([AllowNull()] [string] $Version)
 
@@ -1203,7 +1190,7 @@ $($queryFields -join [Environment]::NewLine)
 
                     $baselinePublishedManifest = $publishedManifestSets |
                         Where-Object { $_.PackageVersion -ne $localManifestSet.PackageVersion } |
-                        Sort-Object { Get-SortableVersionKey -Version $_.PackageVersion } -Descending |
+                        Sort-Object { Get-WingetSortableVersionKey -Version $_.PackageVersion } -Descending |
                         Select-Object -First 1
 
                     if ($baselinePublishedManifest) {
