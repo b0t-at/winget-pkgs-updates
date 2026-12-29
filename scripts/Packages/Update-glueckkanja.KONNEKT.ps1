@@ -22,6 +22,7 @@ $htmlDocument.LoadHtml($Website)
 # Select all h3 elements
 $h3Elements = $htmlDocument.DocumentNode.SelectNodes('//h3')
 $targetElement = $null
+$releaseNotes = ""
 
 foreach ($element in $h3Elements) {
     if ($element.InnerText -match $latestVersion -or $element.InnerText -match $latestVersion.trim(".0")) {
@@ -33,7 +34,6 @@ foreach ($element in $h3Elements) {
 if ($null -ne $targetElement) {
     # Extract content until the next h3 element
     $content = ""
-    $releaseNotes = ""
     $currentElement = $targetElement.NextSibling
 
     while ($null -ne $currentElement -and $currentElement.Name -ne "h3") {
@@ -51,24 +51,12 @@ if ($null -ne $targetElement) {
         $currentElement = $currentElement.NextSibling
     }
 
-    # Convert the extracted content to YAML format
-    $yamlContent = "ReleaseNotes: |-`n"
-    $lines = $content -split "`n"
-    foreach ($line in $lines) {
-        $yamlContent += "  $line`n"
-    }
-
-    #Write-Host "YAML Content:"
-    #Write-Host $yamlContent
-
-    $releaseNotes = $yamlContent
-
+    # Plain text: Update-WingetPackage builds the YAML.
+    $releaseNotes = $content.Trim()
 }
 else {
     Write-Host "Version not found in the content."
 }
-
-$releaseNotes = $releaseNotes.trim() + "`nReleaseNotesUrl: $WebsiteUrl"
 
 return [PSCustomObject]@{
     Version = $latestVersion
