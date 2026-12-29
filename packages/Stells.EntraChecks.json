@@ -1,0 +1,16 @@
+{
+  "version": "1.9.0",
+  "installerHashes": [
+    "023A2B6933E0A2F557892442929DA429EB032882FC414FAB1A8C6FF9A25D8845"
+  ],
+  "manifestHash": "2DD4C7B6B3A9C2A4F1474C7AF2F700F32160DB573FA35E58EADEDE95507D21F4",
+  "state": "VALIDATION_PASSED",
+  "validationCount": 1,
+  "lastUpdated": "2026-08-16T17:10:10.7401725Z",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/f8l124/AzurePAM/releases/download/v1.9.0/EntraChecks_1.9.0_x64-setup.exe",
+    "tag": "v1.9.0",
+    "checkedAt": "2026-08-18T08:42:19.3437599Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "validationCount": 1,
+  "manifestHash": "6FF9C590E7C8EF5872D0524E54DEA8735448E83C37AA1F997B16A792197C0796",
+  "installerHashes": [
+    "5C28C53417F03C2C199F06924D1C99E36A04F7BFADAE61FEB7919D288260B8F4"
+  ],
+  "lastUpdated": "2026-10-25T08:58:49.6419181Z",
+  "state": "VALIDATION_PASSED",
+  "version": "2.32.1",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/Artexis10/endstate/releases/download/v2.41.0/endstate.exe",
+    "tag": "v2.41.0",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

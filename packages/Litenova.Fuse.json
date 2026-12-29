@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/Litenova-Solutions/Fuse/releases/download/v8.1.0/fuse-8.1.0-setup.exe",
+    "tag": "v8.1.0",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

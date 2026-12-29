@@ -1,0 +1,17 @@
+{
+  "version": "0.34.9",
+  "validationCount": 1,
+  "state": "VALIDATION_PASSED",
+  "manifestHash": "2ABCB15CEAAF9F02A499F51FA12C6BFC496AA0DDB3DEFBFC4671F1AF8FF568DA",
+  "lastUpdated": "2026-10-11T17:26:31.6341002Z",
+  "installerHashes": [
+    "090B69A5F0F9CA03049E7A78D0C486B6D2BDB35002CD8DD77BEBE5C8C6072D3D",
+    "A38F0ECE59648EAC471F29F576181299F84289123FAF054D3E50C5C984A87833"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/futrime/lip/releases/download/v0.50.0/lip-0.50.0-win-arm64.zip https://github.com/futrime/lip/releases/download/v0.50.0/lip-0.50.0-win-x64.zip",
+    "tag": "v0.50.0",
+    "checkedAt": "2026-12-21T05:25:30.693313Z"
+  }
+}

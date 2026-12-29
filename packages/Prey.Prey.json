@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/prey/prey-node-client/releases/download/v1.13.45/prey-windows-1.13.45-x86.msi",
+    "tag": "v1.13.45",
+    "checkedAt": "2026-12-14T05:29:20.6752601Z"
+  }
+}

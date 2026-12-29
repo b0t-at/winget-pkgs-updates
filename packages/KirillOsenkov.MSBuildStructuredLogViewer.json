@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/KirillOsenkov/MSBuildStructuredLog/releases/download/v2.3.285/Setup.msi",
+    "tag": "v2.3.285",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

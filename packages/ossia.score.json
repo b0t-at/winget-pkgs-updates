@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/ossia/score/releases/download/v3.9.1/ossia.score-3.9.1-win64.exe",
+    "tag": "v3.9.1",
+    "checkedAt": "2026-12-21T05:25:30.693313Z"
+  }
+}

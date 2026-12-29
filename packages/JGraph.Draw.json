@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-ia32-33.0.9-windows-32bit-installer.exe https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-ia32-33.0.9-windows-32bit-no-installer.exe https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows-no-installer.exe",
+    "tag": "v33.0.9",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

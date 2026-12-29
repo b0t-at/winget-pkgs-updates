@@ -1,0 +1,16 @@
+{
+  "version": "1.72.2",
+  "manifestHash": "C1AD6224E18DCFCF68A69892D3CA1DADA906C80F03C2FDF1C3EDC931EB66EC52",
+  "installerHashes": [
+    "FDEE87822677991B37A61F7D6FB1ADE9A8F096162D08142FEC482FDDAF9172CD"
+  ],
+  "lastUpdated": "2026-12-28T04:50:59.2656294Z",
+  "state": "VALIDATION_PASSED",
+  "validationCount": 1,
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/carthage-software/mago/releases/download/1.72.3/mago-1.72.3-x86_64-pc-windows-msvc.zip",
+    "tag": "1.72.3",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

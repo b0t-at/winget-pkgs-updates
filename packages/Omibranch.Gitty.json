@@ -1,0 +1,16 @@
+{
+  "manifestHash": "19939DE2BFC232ABEE1C716C35FC828BD9178161BBCB7E54CCC32294FC1EC2E3",
+  "installerHashes": [
+    "869FF1E2BDBE8608B42BA6A249B6B964E03E55315E591A8D13928B3A4A550D74"
+  ],
+  "validationCount": 1,
+  "version": "2.3.0",
+  "lastUpdated": "2026-08-16T12:25:11.4508136Z",
+  "state": "VALIDATION_PASSED",
+  "configHealth": {
+    "status": "RepoMissing",
+    "detail": "The GitHub repository does not exist or is not readable.",
+    "tag": "",
+    "checkedAt": "2026-10-19T05:31:20.3528594Z"
+  }
+}

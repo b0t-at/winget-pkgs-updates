@@ -1,0 +1,14 @@
+{
+  "version": "1.43.5",
+  "installerHashes": [
+    "E141D074522F3BE11841CBCCBE297693909F48EDC12B76D8768B3496E0D1673C"
+  ],
+  "lastUpdated": "2026-07-02T01:21:45.9887902Z",
+  "state": "VALIDATION_FAILED",
+  "validationCount": 1,
+  "manifestHash": "2FC17D10387329E5E73DBDDCBE45541A670D1711C99B916B986BBD747577DEC7",
+  "openPr": {
+    "checkedAt": "2026-12-18T00:32:08.5283453Z",
+    "version": "1.57.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "manifestHash": "CA986171E89464C69CFAE53CB84CB144103EEDA933D64A54B53440D9403D5CE7",
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-12-11T12:48:12.0459291Z",
+  "validationCount": 1,
+  "version": "1.0.2",
+  "installerHashes": [
+    "BD02CF8C8F39936E2164C1504D85F4138A6CBD5470A845E4BA5E37DF6D6B8C43"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/markCCGnomes/vault-flasher-releases/releases/download/v1.0.3/VaultFlasher-x64-setup.exe",
+    "tag": "v1.0.3",
+    "checkedAt": "2026-12-21T05:25:30.693313Z"
+  }
+}

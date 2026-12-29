@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/Ancilla-Company/Subconscious/releases/download/v0.2.2/subconscious-setup-x64.exe",
+    "tag": "v0.2.2",
+    "checkedAt": "2026-12-21T05:25:30.693313Z"
+  }
+}

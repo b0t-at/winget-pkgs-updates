@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba.2.1.0.msi",
+    "tag": "v2.1.0",
+    "checkedAt": "2026-12-14T05:29:20.6752601Z"
+  }
+}

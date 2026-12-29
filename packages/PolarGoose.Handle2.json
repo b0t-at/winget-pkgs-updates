@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/PolarGoose/Handle2/releases/download/v8.0/Handle2.zip",
+    "tag": "v8.0",
+    "checkedAt": "2026-11-16T05:23:59.2730538Z"
+  }
+}

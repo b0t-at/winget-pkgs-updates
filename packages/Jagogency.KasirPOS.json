@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "RepoMissing",
+    "detail": "The GitHub repository does not exist or is not readable.",
+    "tag": "",
+    "checkedAt": "2026-11-16T05:23:59.2730538Z"
+  }
+}

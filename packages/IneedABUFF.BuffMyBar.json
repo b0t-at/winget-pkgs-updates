@@ -1,0 +1,16 @@
+{
+  "installerHashes": [
+    "B8FC866FECC9C903B7429063B6989DEB12E901A5BCEDF74F435FF3AEB4D44CCF"
+  ],
+  "manifestHash": "C4EB9BA41A64E123D011C3EE2F26464316C5D4FF4483A27B4CE7A17FB3E23794",
+  "version": "0.9.2",
+  "lastUpdated": "2026-08-23T05:10:59.6738815Z",
+  "validationCount": 1,
+  "state": "VALIDATION_PASSED",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/ineedabuff/BuffMyBar-W26/releases/download/v0.9.2/Buffmybar-W26.exe",
+    "tag": "v0.9.2",
+    "checkedAt": "2026-10-05T05:43:26.8532582Z"
+  }
+}

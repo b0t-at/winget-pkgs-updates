@@ -1,0 +1,17 @@
+{
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-09-14T16:49:58.4317139Z",
+  "validationCount": 1,
+  "manifestHash": "6767291C32B13702F9F15FDFF18747462CF2DBCD3B1E2114145FEA5A185D9EB1",
+  "version": "5.51.1",
+  "installerHashes": [
+    "BCC4A89F36ACC7A2ABA992E377DE764365DB05B7D8E18181983AB96276850705",
+    "21787FF78BB14E1217DCCFEF15F2AA238C547F940E05C06D87366F1EA6EF7202"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-win-ia32.zip",
+    "tag": "v5.55.0",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

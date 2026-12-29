@@ -1,0 +1,16 @@
+{
+  "lastUpdated": "2026-08-25T08:46:33.3050689Z",
+  "state": "VALIDATION_PASSED",
+  "validationCount": 1,
+  "version": "3.0.16",
+  "manifestHash": "3BE64D8BFE4CF26BE5C6ECC019BAE1D4C6F807F52B6A4C575B1318CD9D4E1CDD",
+  "installerHashes": [
+    "37886C8E20F030583636EAB538608124370DAC8F8849EE2BD799C7094DC026F1"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/yoogie27/largecopy/releases/download/v3.0.16/largecopy.exe",
+    "tag": "v3.0.16",
+    "checkedAt": "2026-11-02T05:23:42.730629Z"
+  }
+}

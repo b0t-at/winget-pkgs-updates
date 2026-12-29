@@ -1,0 +1,14 @@
+{
+  "manifestHash": "1FAB5D48DEDD9DD791C3D27BA465513E6033FFAB3E43BB9D3E0D9078F817A8B4",
+  "version": "2026.11",
+  "state": "VALIDATION_PASSED",
+  "installerHashes": [
+    "7B7667E4FAB1D93CBDCC3C8BBDFD096096B805BE7B8B550B88247E4B3D59F158"
+  ],
+  "validationCount": 2,
+  "lastUpdated": "2026-11-20T20:06:18.5077395Z",
+  "openPr": {
+    "checkedAt": "2026-11-21T00:36:25.1471589Z",
+    "version": "2026.11"
+  }
+}

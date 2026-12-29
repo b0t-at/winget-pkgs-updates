@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/bloxstraplabs/bloxstrap/releases/download/v2.12.0/Bloxstrap-v2.12.0.exe",
+    "tag": "v2.12.0",
+    "checkedAt": "2026-12-07T05:28:34.6789865Z"
+  }
+}

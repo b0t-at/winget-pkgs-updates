@@ -1,0 +1,16 @@
+{
+  "validationCount": 1,
+  "lastUpdated": "2026-08-26T21:23:48.2380739Z",
+  "installerHashes": [
+    "B5BB4BD9079B9332F3A0C715830793EB49782AC316FEB2B3FB1274F40665D88E"
+  ],
+  "manifestHash": "486AFEE4C65B4249E0C7BD2E49770871DFDF046CBD741CAB822D93C2076B0BAD",
+  "version": "1.4.3",
+  "state": "VALIDATION_PASSED",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/archisvaze/arcdlp/releases/download/v1.5.4/ArcDLP.Setup.1.5.4.exe",
+    "tag": "v1.5.4",
+    "checkedAt": "2026-12-07T05:28:34.6789865Z"
+  }
+}

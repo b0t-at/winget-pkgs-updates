@@ -1,0 +1,16 @@
+{
+  "installerHashes": [
+    "9C16C0DFA5AA97D485944F01120366283B89167BEE731B7530CAD52C4BA38F63"
+  ],
+  "state": "VALIDATION_PASSED",
+  "manifestHash": "7F26CE4C70A47ADE979127F2B8B355ADA9AB4377E525BF9FFE6AB59D89ABC860",
+  "validationCount": 1,
+  "version": "0.2.2",
+  "lastUpdated": "2026-08-21T17:17:40.0995696Z",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/elguala9/Speedy/releases/download/v0.1.0/speedy-setup-0.1.0.exe",
+    "tag": "v0.1.0",
+    "checkedAt": "2026-10-19T05:31:20.3528594Z"
+  }
+}

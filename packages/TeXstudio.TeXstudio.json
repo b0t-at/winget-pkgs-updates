@@ -1,0 +1,14 @@
+{
+  "state": "VALIDATION_FAILED",
+  "installerHashes": [
+    "77AABE169B366B7EDA73F98EAFDA9236D078A5F184C010F618A00CA5D3DD049E"
+  ],
+  "validationCount": 1,
+  "version": "4.9.10",
+  "lastUpdated": "2026-11-20T20:06:18.2280726Z",
+  "manifestHash": "0B9D762B473B847DC1A31F3FCFF7B844D9212EB7E44127F1B39104414EBBAE17",
+  "openPr": {
+    "checkedAt": "2026-11-21T08:18:33.4326555Z",
+    "version": "4.9.10"
+  }
+}

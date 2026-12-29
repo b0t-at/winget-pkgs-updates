@@ -1,0 +1,16 @@
+{
+  "state": "VALIDATION_PASSED",
+  "manifestHash": "2CEC6AAADFBAF472B5E75234C0FA8BA082F4787B107392C3C3DFFA76DADF6D4C",
+  "lastUpdated": "2026-10-29T09:22:10.684579Z",
+  "installerHashes": [
+    "F106595577516164F6C6CC339839CB314CD53D93B36F78067EE3C135A78F4E53"
+  ],
+  "validationCount": 2,
+  "version": "2.6.2",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/Governikus/AusweisApp/releases/download/2.6.3/AusweisApp-2.6.3.msi",
+    "tag": "2.6.3",
+    "checkedAt": "2026-11-23T05:25:09.1687664Z"
+  }
+}

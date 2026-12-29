@@ -1,0 +1,14 @@
+{
+  "version": "3.61.1",
+  "lastUpdated": "2026-12-22T20:36:52.0182879Z",
+  "validationCount": 2,
+  "manifestHash": "0A7C2B2E25F0AD8F0A7B9E56C129A9923A6A18DFFF51749B85537A4072B4CB19",
+  "installerHashes": [
+    "5A88A90718996711D26E20CE934D43EEA665A6D68CD19437B5B4DFCB8E850547"
+  ],
+  "state": "VALIDATION_FAILED",
+  "openPr": {
+    "checkedAt": "2026-12-29T12:19:56.9930916Z",
+    "version": "3.61.1"
+  }
+}

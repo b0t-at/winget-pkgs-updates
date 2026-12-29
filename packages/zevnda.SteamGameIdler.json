@@ -1,0 +1,16 @@
+{
+  "validationCount": 1,
+  "installerHashes": [
+    "943641A0E7616EB376F0FD4D343C5510CA186876B5DF76D291840DEED9C16BD1"
+  ],
+  "version": "6.6.0",
+  "state": "VALIDATION_PASSED",
+  "manifestHash": "F6F755C222F52FEA1C3F4DA8844EE9D6EC7088361289C578A16227608C3FB856",
+  "lastUpdated": "2026-11-29T20:43:15.0797821Z",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/zevnda/steam-game-idler/releases/download/6.6.2/Steam.Game.Idler_6.6.2_x64-setup.exe",
+    "tag": "6.6.2",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

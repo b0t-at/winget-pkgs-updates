@@ -1,0 +1,17 @@
+{
+  "lastUpdated": "2026-09-17T13:04:52.0988025Z",
+  "version": "1.1.9",
+  "validationCount": 1,
+  "state": "VALIDATION_PASSED",
+  "manifestHash": "EA47D4822797287C3DE383F3375A93463DEE0B983069FF27DF7C638A729A4BAC",
+  "installerHashes": [
+    "3E19326A6C540E7BE4CA91DBDB6C6459C45F72B744BE1EC7D3E050AE8D4F0F70",
+    "EA13D58643F99646F4AFEF7B0D7DA863B22F6F6B271A12592B1B3EAF927D0A49"
+  ],
+  "configHealth": {
+    "status": "RepoMissing",
+    "detail": "The GitHub repository does not exist or is not readable.",
+    "tag": "",
+    "checkedAt": "2026-10-12T05:41:42.3291496Z"
+  }
+}

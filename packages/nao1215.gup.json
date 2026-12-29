@@ -1,0 +1,22 @@
+{
+  "lastUpdated": "2026-08-14T10:42:15.0129361Z",
+  "manifestHash": "2DDBF37E42DE8F055558ED32D7DFB00BAF8BB79827998D8CC309F7CFFCABD3E6",
+  "version": "1.8.0",
+  "validationCount": 1,
+  "state": "VALIDATION_PASSED",
+  "installerHashes": [
+    "4DDC69C9E2BA987E9F20E12561E0E39801EDB971A1C065032C58DE8FE17D20DD",
+    "C1D12C0C6A9B2A438DEB6661FF27D6224D1FED908714F1B94D0A4F52AC34B1AE",
+    "6F82338F77AF50E6B0B5300C01F41369EBF34E629FC9896BDD558E14166D1F73"
+  ],
+  "openPr": {
+    "checkedAt": "2026-08-31T04:28:01.5156781Z",
+    "version": "1.9.1"
+  },
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/nao1215/gup/releases/download/v1.12.3/gup_1.12.3_windows_386.zip",
+    "tag": "v1.12.3",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

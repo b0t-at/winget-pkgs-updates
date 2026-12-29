@@ -1,0 +1,16 @@
+{
+  "validationCount": 1,
+  "manifestHash": "1968AEE73180F7F326FB34D84F354CCE715B519D618F13CAC295BEB8C0DACD1E",
+  "version": "3.3.3",
+  "lastUpdated": "2026-09-20T20:52:04.8506622Z",
+  "state": "VALIDATION_PASSED",
+  "installerHashes": [
+    "4390866C7E8895A648EDB4470CACE0950CC618449C580C6BF8FA83390825920F"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/siddharth-1118/vss-language/releases/download/v3.5.0/VSS-3.5.0-Setup.exe",
+    "tag": "v3.5.0",
+    "checkedAt": "2026-12-07T05:28:34.6789865Z"
+  }
+}

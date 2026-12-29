@@ -1,0 +1,16 @@
+{
+  "lastUpdated": "2026-10-09T05:25:50.4730895Z",
+  "validationCount": 3,
+  "manifestHash": "E688AFDD2CF454E819254EE6D66B02AC7B69B06B9E9A4B42CB926264E240D604",
+  "state": "VALIDATION_PASSED",
+  "version": "1.7.9",
+  "installerHashes": [
+    "CCC021431002FAE90994EAD6075B0E487BA33B5AC3351E67B8519167E3E9043F"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/fidpa/hablara-releases/releases/download/v1.7.0/Hablara_1.7.0_x64-setup.exe",
+    "tag": "v1.7.0",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

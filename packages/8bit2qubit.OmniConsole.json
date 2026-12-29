@@ -1,0 +1,12 @@
+{
+  "installerHashes": "F3CCC7F44E6BD69079AF4F876DC32BB27106398BD9B3A6268C58C1372AF54F18",
+  "lastUpdated": "2026-09-03T08:48:05.1561603Z",
+  "manifestHash": "245DEF5FECA8FD0085E88401021DE830BFF3F47347220636C85FD0FB2C99E5E8",
+  "state": "VALIDATION_PASSED",
+  "validationCount": 1,
+  "version": "4.5.0.0",
+  "openPr": {
+    "checkedAt": "2026-09-03T12:34:59.778129Z",
+    "version": "4.5.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 502629,
+  "classification": "Unknown",
+  "state": "Escalated",
+  "recordedAt": "2026-12-14T07:09:42.7469895+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Unknown feedback reached the stale escalation window.",
+  "packageIdentifier": "ByteNess.AWSVault",
+  "packageVersion": "7.19.5",
+  "evidence": [],
+  "installerTraits": null
+}

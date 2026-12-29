@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 496844,
+  "classification": "ScannerBlocked",
+  "state": "Escalated",
+  "recordedAt": "2026-12-05T06:48:46.035151+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Defender or the ESRP installer scan blocked the binaries; resubmitting the same files fails again. Quarantine the package until the scanner verdict changes or upstream ships new binaries.",
+  "packageIdentifier": "KellyElton.Max.Backup",
+  "packageVersion": "0.2.35",
+  "evidence": [],
+  "installerTraits": null
+}

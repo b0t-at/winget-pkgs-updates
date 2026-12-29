@@ -1,0 +1,16 @@
+{
+  "lastUpdated": "2026-12-07T12:44:09.9834197Z",
+  "validationCount": 1,
+  "state": "VALIDATION_PASSED",
+  "version": "1.0.54",
+  "manifestHash": "BE2FB694A32AE599475D25835EADE0521BBCA9DDA6275B7AF168477E35E1C058",
+  "installerHashes": [
+    "3B5355E69719C743F5D80D2A6D9866EC0F0A1836A04F3393690C46D4EDF09DA2"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/Azure/GuestProxyAgent/releases/download/1.0.55/allowListTool.exe",
+    "tag": "1.0.55",
+    "checkedAt": "2026-12-14T05:29:20.6752601Z"
+  }
+}

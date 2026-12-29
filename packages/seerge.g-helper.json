@@ -1,0 +1,14 @@
+{
+  "lastUpdated": "2026-07-15T18:35:40.1209915Z",
+  "validationCount": 0,
+  "installerHashes": [
+    "D66052610F3CDAD4C10DFD969EF76F3A22329ECC5FA33B6F85852CECF802333C"
+  ],
+  "version": "0.264",
+  "state": "VALIDATION_FAILED",
+  "manifestHash": "5C9C2B5C8944C616B955A76C17C4544046FB50FED06CE2831032B7D798380292",
+  "openPr": {
+    "checkedAt": "2026-11-07T04:17:02.8570046Z",
+    "version": "0.291"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "manifestHash": "76FC0B1D8A49A6502E16C268DE05C576DF920EB272CF9CA2533B8BD5D5CF88A2",
+  "version": "1.2.7",
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-09-07T20:46:36.6759549Z",
+  "installerHashes": [
+    "F9058E954E1473447F5ECE1A414D3CDB3FEEFCDF2D1313B6475F35B7F0BCBF74"
+  ],
+  "validationCount": 1,
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.2.0/Frpc-Desktop-Setup-2.2.0.exe",
+    "tag": "v2.2.0",
+    "checkedAt": "2026-12-21T05:25:30.693313Z"
+  }
+}

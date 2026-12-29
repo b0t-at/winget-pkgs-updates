@@ -1,0 +1,16 @@
+{
+  "version": "1.7.2",
+  "lastUpdated": "2026-09-07T01:32:21.9262962Z",
+  "state": "VALIDATION_PASSED",
+  "installerHashes": [
+    "E27245A05247D4498C02600C1AF076FB24B8079F9473C99B9E490ED5DDEE3C93"
+  ],
+  "validationCount": 1,
+  "manifestHash": "00FD78B3600C742FE42B9E6617BC358AA41CF83AD1FA82E9274CD798BFA7447D",
+  "configHealth": {
+    "status": "RepoMissing",
+    "detail": "The GitHub repository does not exist or is not readable.",
+    "tag": "",
+    "checkedAt": "2026-09-21T05:31:43.6745585Z"
+  }
+}

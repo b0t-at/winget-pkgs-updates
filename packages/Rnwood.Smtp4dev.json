@@ -1,0 +1,17 @@
+{
+  "validationCount": 1,
+  "lastUpdated": "2026-12-27T20:29:30.624921Z",
+  "version": "3.21.2",
+  "state": "VALIDATION_PASSED",
+  "installerHashes": [
+    "B85631199F5014BA228882C16C4810B74CE128835844E3F8A716343B6B3999A8",
+    "146633F8B058D1D8DF075FCE22554B4DAADCCC14E08ADEAA6AC6F59A52108E4D"
+  ],
+  "manifestHash": "FB899FFF3CF5966356A85651C4245FA30A5AB1AEFF4D860711B0D1464E8A64CA",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/rnwood/smtp4dev/releases/download/3.21.2/Rnwood.Smtp4dev-win-x64-3.21.2.zip https://github.com/rnwood/smtp4dev/releases/download/3.21.2/Rnwood.Smtp4dev-win-arm64-3.21.2.zip",
+    "tag": "3.21.2",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

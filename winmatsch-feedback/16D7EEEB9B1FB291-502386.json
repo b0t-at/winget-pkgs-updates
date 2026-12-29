@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 502386,
+  "classification": "Unknown",
+  "state": "Escalated",
+  "recordedAt": "2026-12-14T07:09:42.760498+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "Unknown feedback reached the stale escalation window.",
+  "packageIdentifier": "argoproj.argocd",
+  "packageVersion": "3.6.6",
+  "evidence": [],
+  "installerTraits": null
+}

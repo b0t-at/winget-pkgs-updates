@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/xaos-project/XaoS/releases/download/release-release-4.3.8/xaos-setup-release-4.3.8.exe",
+    "tag": "release-4.3.8",
+    "checkedAt": "2026-09-14T05:31:06.7693921Z"
+  }
+}

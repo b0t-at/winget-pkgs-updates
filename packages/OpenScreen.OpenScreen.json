@@ -1,0 +1,16 @@
+{
+  "validationCount": 1,
+  "manifestHash": "744DA8FF97998272DA127F9D8BDE9CE542927073777984443D5FAAF4BA5C8D25",
+  "state": "VALIDATION_PASSED",
+  "installerHashes": [
+    "FF7F248664F1F43B32FBB4D1F136A9E204C0889CC60E59883A6FAC213355E0C1"
+  ],
+  "version": "1.13.0",
+  "lastUpdated": "2026-09-25T16:53:52.6738769Z",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/getopenscreen/openscreen/releases/download/v2.5.0/Openscreen.Setup.2.5.0.exe",
+    "tag": "v2.5.0",
+    "checkedAt": "2026-12-14T05:29:20.6752601Z"
+  }
+}

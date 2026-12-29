@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/metanorma/packed-mn/releases/download/v1.19.2-2/metanorma-windows-x86_64.zip",
+    "tag": "v1.19.2-2",
+    "checkedAt": "2026-12-14T05:29:20.6752601Z"
+  }
+}

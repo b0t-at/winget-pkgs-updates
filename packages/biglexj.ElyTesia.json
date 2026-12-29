@@ -1,0 +1,16 @@
+{
+  "validationCount": 1,
+  "lastUpdated": "2026-08-24T00:43:52.6627652Z",
+  "state": "VALIDATION_PASSED",
+  "version": "1.0.8",
+  "manifestHash": "D9EDA6BFDB3D7D516FCE8D6BA3B72AF72925FF387BE052CCD7C928DA9BC6BD37",
+  "installerHashes": [
+    "06F5C634565FF4E34B96BF5DE749B5FC7202015B3AB973F58C85E6327BD96750"
+  ],
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/biglexj/Ely-Tesia/releases/download/v1.1.0/ElyTesia-Windows-1.1.0.msi",
+    "tag": "v1.1.0",
+    "checkedAt": "2026-12-14T05:29:20.6752601Z"
+  }
+}

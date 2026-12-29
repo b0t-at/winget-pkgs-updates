@@ -1,0 +1,16 @@
+{
+  "manifestHash": "5C985236033D01BC4BBDE2F29D508905B619D4E4812E5CAEC094471C18C99433",
+  "installerHashes": [
+    "81738B6BE028BAC78070B3CE204C2D0745DDB7D5A8CFAC0960C1229126833E83"
+  ],
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-08-20T01:39:37.4532013Z",
+  "validationCount": 1,
+  "version": "0.2.3",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/touchHLE/touchHLE/releases/download/v0.3.0/touchHLE_v0.3.0_Windows_x86_64.zip",
+    "tag": "v0.3.0",
+    "checkedAt": "2026-10-05T05:43:26.8532582Z"
+  }
+}

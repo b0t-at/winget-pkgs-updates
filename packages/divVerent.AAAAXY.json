@@ -1,0 +1,14 @@
+{
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-10-18T12:54:13.4724343Z",
+  "manifestHash": "4F14F56E068845761F27377A3AFF07C2867241CDADDF2A7251CD05A5F1ABB45B",
+  "validationCount": 1,
+  "version": "1.8.34",
+  "installerHashes": [
+    "1184DB5A0962B40110CBE9A6DC7887166CA2022ECACD96B425A3C36E5197486B"
+  ],
+  "openPr": {
+    "checkedAt": "2026-10-19T16:44:12.3853244Z",
+    "version": "1.8.34"
+  }
+}

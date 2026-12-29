@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/nomacs/nomacs/releases/download/3.22.6/nomacs-setup-x64.exe https://github.com/nomacs/nomacs/releases/download/3.22.6/nomacs-setup-x64.exe",
+    "tag": "3.22.6",
+    "checkedAt": "2026-12-21T05:25:30.693313Z"
+  }
+}

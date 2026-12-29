@@ -1,0 +1,16 @@
+{
+  "lastUpdated": "2026-10-08T21:28:05.2699541Z",
+  "manifestHash": "3BAEC33F37C3E3422354BD079B5F3192D1F5ACCF3F92E8CBBDDE85BF3E2A2CB9",
+  "validationCount": 6,
+  "installerHashes": [
+    "84F8F8F70B8784EDABF6B624EE6950DA7A861D7E54741DCF3B4C85E4E25C4482"
+  ],
+  "version": "0.0.12",
+  "state": "VALIDATION_PASSED",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/ulyssa/iamb/releases/download/v0.13.1/iamb-x86_64-pc-windows-msvc-binary.zip",
+    "tag": "v0.13.1",
+    "checkedAt": "2026-10-26T05:33:55.3656372Z"
+  }
+}

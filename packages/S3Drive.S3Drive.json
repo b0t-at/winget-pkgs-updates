@@ -1,0 +1,14 @@
+{
+  "validationCount": 2,
+  "installerHashes": [
+    "DCFBF4C5EC715F23F9C22F2249F09C0D06A7319D6074EE2BA22BFFD2A47227B4"
+  ],
+  "lastUpdated": "2026-09-02T04:46:10.2994193Z",
+  "version": "1.18.2",
+  "state": "VALIDATION_PASSED",
+  "manifestHash": "53DD3110B2C2089C43F52CE66C62AAE1B64573D683174B2E4D06EAE4C3A576CD",
+  "openPr": {
+    "version": "1.18.4",
+    "checkedAt": "2026-11-29T20:16:05.2127387Z"
+  }
+}

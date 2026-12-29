@@ -1,0 +1,12 @@
+{
+  "installerHashes": "407E11B5BEF944868783DB8AC7419284578E526ABE33446D8DF2201032766221",
+  "lastUpdated": "2026-08-14T20:30:13.6260468Z",
+  "manifestHash": "1B7D562145110A2AB4483E50909945476B8ED7491B1F57E8408A373E465946E7",
+  "state": "VALIDATION_PASSED",
+  "validationCount": 1,
+  "version": "18.1.1",
+  "openPr": {
+    "checkedAt": "2026-12-29T08:17:42.5830646Z",
+    "version": "18.2.2"
+  }
+}

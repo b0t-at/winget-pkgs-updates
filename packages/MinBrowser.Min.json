@@ -1,0 +1,16 @@
+{
+  "state": "VALIDATION_PASSED",
+  "installerHashes": [
+    "7C2909CEFC682A876FCA25DF09B2F5E3EB078FA920380B2C9ABFDBE303C47A57"
+  ],
+  "lastUpdated": "2026-08-25T00:57:29.921981Z",
+  "manifestHash": "854CA0912494A41A84760C1928589E373CF5F52AF559A7B05C9FAF211EF9778E",
+  "version": "1.35.7",
+  "validationCount": 1,
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/minbrowser/min/releases/download/v1.35.8/min-1.35.8-ia32-setup.exe",
+    "tag": "v1.35.8",
+    "checkedAt": "2026-11-16T05:23:59.2730538Z"
+  }
+}

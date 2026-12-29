@@ -1,0 +1,16 @@
+{
+  "version": "1.12.0",
+  "manifestHash": "F7759BDD412D7068388ABFED826B68EC64C559F04A9CAFCFFA484F6B368791F1",
+  "installerHashes": [
+    "C35383106327E20795A3C4010D40DB0BFE952BAF5490584C2535F70899833DCE"
+  ],
+  "validationCount": 1,
+  "lastUpdated": "2026-08-22T08:51:40.4112949Z",
+  "state": "VALIDATION_PASSED",
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1-64.msi",
+    "tag": "1.13.1",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

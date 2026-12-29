@@ -1,0 +1,14 @@
+{
+  "lastUpdated": "2026-08-29T17:06:32.6440726Z",
+  "version": "1.4.5",
+  "state": "VALIDATION_PASSED",
+  "manifestHash": "BB8E26206BA07BA08B3C232CEA2BAB6B7395560E09D82E814039FDB4F88F0BD5",
+  "installerHashes": [
+    "8BB1BB09C7464E2547FB83115E75CA3395B5AA046B750504AD30C3F048F2B4EE"
+  ],
+  "validationCount": 4,
+  "openPr": {
+    "checkedAt": "2026-08-31T08:34:45.1132269Z",
+    "version": "1.4.5"
+  }
+}

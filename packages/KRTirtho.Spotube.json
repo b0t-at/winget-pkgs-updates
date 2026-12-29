@@ -1,0 +1,16 @@
+{
+  "manifestHash": "48B938BDAA7E2ADCDF3C6E7B71A7214AF24FFD5388F587258C452A189DDE760D",
+  "version": "5.1.2",
+  "lastUpdated": "2026-06-05T18:36:40.4411383Z",
+  "installerHashes": [
+    "E5641F3841EC724FCB5E00A22D980F410EE507FDD00669B86DB0C29F9B741162"
+  ],
+  "state": "VALIDATION_FAILED",
+  "validationCount": 0,
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/KRTirtho/spotube/releases/download/v6.3.0/Spotube-windows-x86_64-setup.exe https://github.com/KRTirtho/spotube/releases/download/v6.3.0/Spotube-windows-x86_64-setup.exe",
+    "tag": "v6.3.0",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

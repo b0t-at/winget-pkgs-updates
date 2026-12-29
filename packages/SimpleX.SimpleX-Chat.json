@@ -1,0 +1,14 @@
+{
+  "version": "7.1.10",
+  "lastUpdated": "2026-12-19T20:06:21.3982728Z",
+  "installerHashes": [
+    "A750260DE75796027B6066EC0B9AD560768797FCA875F056B80DC1DB7982000B"
+  ],
+  "validationCount": 1,
+  "manifestHash": "1CBD8BCEAAEC192BA8DBB0F25EE46DD8CD3F02DC3758840AD4E025E3B9D54640",
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "7.1.10",
+    "checkedAt": "2026-12-19T20:12:26.8543382Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "4.2.8",
+  "manifestHash": "69B0A28FC329C691D7C3403BD5ADF9709CCBADC2D53A62631DB857BD8D013CF6",
+  "installerHashes": [
+    "CBC9D413CCBB1BDA8F0A3B88E5CAC21162CC816F8F389A734214838C671FD6D8"
+  ],
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-07-09T17:52:24.7808173Z",
+  "validationCount": 1,
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/opengisch/QField/releases/download/v4.4.2/qfield-v4.4.2-windows-x64.exe",
+    "tag": "v4.4.2",
+    "checkedAt": "2026-12-28T05:25:00.3301904Z"
+  }
+}

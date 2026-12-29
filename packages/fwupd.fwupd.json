@@ -1,0 +1,8 @@
+{
+  "configHealth": {
+    "status": "AssetMissing",
+    "detail": "No release asset matches: https://github.com/fwupd/fwupd/releases/download/2.1.10/fwupd-2.1.10-setup-x86_64.msi",
+    "tag": "2.1.10",
+    "checkedAt": "2026-11-23T05:25:09.1687664Z"
+  }
+}
