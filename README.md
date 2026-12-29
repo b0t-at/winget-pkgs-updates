@@ -15,20 +15,14 @@
 ## How it works
 
 **Update packages** (`.github/workflows/update-packages.yml`) runs every four
-hours:
+hours. It finds new releases, generates manifests, tests them in Windows Sandbox
+and opens pull requests in winget-pkgs. [ARCHITECTURE.md](ARCHITECTURE.md)
+describes the pipeline, the stored state and the security model.
+[CONTRIBUTING.md](CONTRIBUTING.md) describes how we work.
 
-1. **Check for updates** compares the monitored GitHub packages with
-   winget-pkgs and picks up to 30 random ones that need an update. Script
-   packages are always included.
-2. **Generate** creates one manifest per package.
-3. **Validate** checks it and installs it in Windows Sandbox on the self-hosted
-   runner.
-4. **Submit** opens the pull request in winget-pkgs.
-
-Its steps call the scripts in `scripts/pipeline`. To test a change, start the
-workflow on your branch: it does everything except submitting and saving state.
-To test submitting, start it on `main` with the test fork as
-`submission_repository`.
+To test a change, start the workflow on your branch: it does everything except
+submitting and saving state. To test submitting, start it on `main` with the
+test fork as `submission_repository`.
 
 | File | Content |
 | --- | --- |
@@ -91,9 +85,8 @@ Retire a package by commenting out its entry and adding a
 
 ## State
 
-The workflows keep their state on the `state` branch, not on `main`: one file
-per package in `packages/`, and the upstream verdicts for WinMatsch in
-`winmatsch-feedback/`. To read or repair it, check it out next to the code:
+The workflows keep their [state](ARCHITECTURE.md#state) on the `state` branch,
+not on `main`. To read or repair it, check it out next to the code:
 
 ```powershell
 git fetch origin state
@@ -133,22 +126,11 @@ Numeric-stream identifiers (`OpenJS.Electron.41`) must pin their stream with a
 `tagPattern`; generation additionally fails closed when the resolved version
 does not start with the pinned number.
 
-## Security model
+## Updating the pinned tools
 
-- **Sandbox validation** shares two folders with Windows Sandbox: the manifest
-  and WinGet packages (read-only) and the logs (writable). The package fails
-  when `winget install` fails or the sandbox does not finish within 15 minutes.
-  After three failures the same manifest is held for 7 days, then retried.
-- **Self-hosted jobs get no secrets.** They only decide whether a package
-  passed; the submitted manifest is the artifact generated before they ran.
-- **Secrets** belong in the `Production` environment, restricted to `main`.
-  `WINGET_PAT` submits and syncs the fork. The optional
-  `WINGET_PUBLIC_READ_TOKEN` (a classic token without scopes) replaces it in
-  jobs that only read. `tests/WorkflowSecrets.Tests.ps1` enforces both rules.
-- **WinMatsch, Komac and wingetcreate** are pinned by version and SHA-256 in
-  `modules/WingetMaintainerModule/PinnedTools.json`. To move to the latest
-  release, run `./scripts/Update-PinnedTools.ps1 -Tool winmatsch` and commit the
-  result.
+WinMatsch, Komac and wingetcreate are
+[pinned](ARCHITECTURE.md#trust-boundaries). To move to the latest release, run
+`./scripts/Update-PinnedTools.ps1 -Tool winmatsch` and commit the result.
 
 ## Tests and alerts
 

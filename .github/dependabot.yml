@@ -9,6 +9,9 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
     # New releases mature before a PR is opened; security updates bypass
     # the cooldown automatically.
     cooldown:
