@@ -95,6 +95,17 @@ InModuleScope WingetMaintainerModule {
                 Test-InstallerMetadataConsistency -CurrentManifestSet $current -PreviousManifestSet $previous | Should -BeNullOrEmpty
             }
 
+            It 'compares entries of the same scope' {
+                $user = @{ Architecture = 'x64'; Scope = 'user' }
+                $machine = @{ Architecture = 'x64'; Scope = 'machine'; ElevationRequirement = 'elevatesSelf' }
+                $previous = New-TestManifestSet '1.0' -Installers $user, $machine
+
+                Test-InstallerMetadataConsistency -CurrentManifestSet (New-TestManifestSet '2.0' -Installers $user, $machine) -PreviousManifestSet $previous |
+                    Should -BeNullOrEmpty
+                Test-InstallerMetadataConsistency -CurrentManifestSet (New-TestManifestSet '2.0' -Installers $user, @{ Architecture = 'x64'; Scope = 'machine' }) -PreviousManifestSet $previous |
+                    Should -Be "Missing installer property ElevationRequirement for architecture 'x64' compared to published version 1.0"
+            }
+
             It 'requires nested metadata only for archives (<Type>: <Count> messages)' -ForEach @(
                 @{ Type = 'zip'; Count = 2 }
                 @{ Type = 'exe'; Count = 0 }

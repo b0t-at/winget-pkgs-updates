@@ -50,6 +50,11 @@
         "type": "string",
         "pattern": "^overrides/.+\\.yaml$"
       },
+      "customSwitch": {
+        "description": "Installer switch that winget adds to every installation (InstallerSwitches.Custom)",
+        "type": "string",
+        "minLength": 1
+      },
       "allowStructuralRewrite": {
         "description": "Approves a reviewed change of installer architecture, type or scope",
         "type": "boolean"

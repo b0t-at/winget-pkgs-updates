@@ -220,6 +220,42 @@ InModuleScope WingetMaintainerModule {
             }
         }
 
+        Context 'Set-GeneratedCustomSwitch' {
+            BeforeEach {
+                $manifest = Join-Path $TestDrive 'Test.App.installer.yaml'
+            }
+
+            It '<Name>' -ForEach @(
+                @{
+                    Name     = 'adds the switch to existing ones'
+                    Before   = "InstallerSwitches:`n  Silent: /Silent`nScope: machine`nInstallers:`n- Architecture: x64`n"
+                    Expected = "InstallerSwitches:`n  Silent: /Silent`n  Custom: '/ALLUSERS'`nScope: machine`nInstallers:`n- Architecture: x64`n"
+                }
+                @{
+                    Name     = 'replaces an inherited switch and keeps the line endings'
+                    Before   = "InstallerSwitches:`r`n  Custom: /OLD`r`n  Silent: /S`r`nInstallers:`r`n- Architecture: x64`r`n"
+                    Expected = "InstallerSwitches:`r`n  Silent: /S`r`n  Custom: '/ALLUSERS'`r`nInstallers:`r`n- Architecture: x64`r`n"
+                }
+                @{
+                    Name     = 'adds the block when there is none'
+                    Before   = "InstallerType: inno`nInstallers:`n- Architecture: x64`n"
+                    Expected = "InstallerType: inno`nInstallerSwitches:`n  Custom: '/ALLUSERS'`nInstallers:`n- Architecture: x64`n"
+                }
+            ) {
+                Set-Content -LiteralPath $manifest -Value $Before -NoNewline
+
+                Set-GeneratedCustomSwitch -ManifestPath $TestDrive -CustomSwitch '/ALLUSERS'
+
+                Get-Content -LiteralPath $manifest -Raw | Should -BeExactly $Expected
+            }
+
+            It 'refuses a manifest with switches per installer' {
+                Set-Content -LiteralPath $manifest -Value "Installers:`n- Architecture: x64`n  InstallerSwitches:`n    Custom: /A`n" -NoNewline
+
+                { Set-GeneratedCustomSwitch -ManifestPath $TestDrive -CustomSwitch '/ALLUSERS' } | Should -Throw '*per installer*'
+            }
+        }
+
         Context 'Get-GeneratedManifestPath' {
             It 'follows the folder layout of winget-pkgs' {
                 (Get-GeneratedManifestPath -OutputPath 'out' -PackageId 'Test.App.Beta' -Version '1.0').Replace('\', '/') |

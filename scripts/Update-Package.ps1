@@ -20,6 +20,7 @@ $textKeys = @{
     versionSource      = 'GHVersionSource'
     overridePack       = 'WinMatschOverridePack'
     minReleaseAgeHours = 'GHMinReleaseAgeHours'
+    customSwitch       = 'CustomSwitch'
 }
 foreach ($key in $textKeys.Keys) {
     if ($package[$key]) { $parameters[$textKeys[$key]] = "$($package[$key])" }

@@ -248,6 +248,37 @@ function Resolve-GeneratorFailure {
     return [pscustomobject]@{ Reason = $reason; ErrorCode = $errorCode; Message = $message }
 }
 
+function Set-GeneratedCustomSwitch {
+    # Sets InstallerSwitches.Custom, which winget adds to every installation.
+    # Generators copy the switches of the published version, so they cannot add
+    # one that a new installer needs.
+    param(
+        [Parameter(Mandatory = $true)] [string] $ManifestPath,
+        [Parameter(Mandatory = $true)] [string] $CustomSwitch
+    )
+
+    $file = Get-ChildItem -LiteralPath $ManifestPath -Filter '*.installer.yaml' -File | Select-Object -First 1
+    if (-not $file) { throw "No installer manifest found in $ManifestPath." }
+    $content = Get-Content -LiteralPath $file.FullName -Raw
+    if ($content -match '(?m)^[ -]+InstallerSwitches:') {
+        throw 'customSwitch needs switches that are the same for all installers, but the generated manifest has them per installer.'
+    }
+
+    $newLine = if ($content.Contains("`r`n")) { "`r`n" } else { "`n" }
+    $line = "  Custom: '$($CustomSwitch.Replace("'", "''"))'$newLine"
+    $block = [regex]::Match($content, '(?m)^InstallerSwitches:\r?\n(?:  .*\r?\n)+')
+    if ($block.Success) {
+        $others = $block.Value -replace '(?m)^  Custom:.*\r?\n'
+        $content = $content.Remove($block.Index, $block.Length).Insert($block.Index, $others + $line)
+    }
+    else {
+        $installers = [regex]::Match($content, '(?m)^Installers:')
+        if (-not $installers.Success) { throw "$($file.Name) has no Installers." }
+        $content = $content.Insert($installers.Index, "InstallerSwitches:$newLine$line")
+    }
+    Set-Content -LiteralPath $file.FullName -Value $content -NoNewline
+}
+
 function Get-GeneratedManifestPath {
     param(
         [Parameter(Mandatory = $true)] [string] $OutputPath,

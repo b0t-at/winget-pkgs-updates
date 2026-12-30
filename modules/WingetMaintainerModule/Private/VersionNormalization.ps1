@@ -88,6 +88,7 @@ function Get-WingetSortableVersionKey {
         Only the words listed here count as a prerelease. Any other suffix is a
         later build of the same version: 3.9 < 3.9a, 8.1.4 < 8.1.4-1. That
         includes a bare a1 or b2, which can mean either.
+        A leading v has no meaning: v0.7.1 < 0.8.0.
 
         Each part of the key starts with a digit for its kind, because the
         order of punctuation depends on the culture:
@@ -106,7 +107,7 @@ function Get-WingetSortableVersionKey {
         '(?![a-z])[^0-9a-z]*' +
         '|(?<number>[0-9]+)|(?<dot>\.)|(?<separator>[^0-9a-z.]+)'
 
-    $key = [regex]::Replace($Version.Trim(), $pattern, {
+    $key = [regex]::Replace(($Version.Trim() -replace '^v(?=\d)'), $pattern, {
             param($Match)
             if ($Match.Groups['prerelease'].Success) { return '0' + $Match.Groups['prerelease'].Value.Replace('-', '') }
             if ($Match.Groups['number'].Success) { return '4' + $Match.Value.PadLeft(20, '0') }
@@ -153,12 +154,13 @@ function Test-WingetVersionOlder {
 function Get-WingetNumericVersionAlias {
     param([AllowNull()] [string] $Version)
 
-    if ([string]::IsNullOrWhiteSpace($Version) -or $Version -notmatch '^\d+(\.\d+)*$') {
+    # winget-pkgs has versions such as v0.7.1 from other submitters.
+    if ([string]::IsNullOrWhiteSpace($Version) -or $Version -notmatch '^v?(?<Number>\d+(\.\d+)*)$') {
         return $null
     }
 
     $segments = [System.Collections.Generic.List[string]]::new()
-    foreach ($segment in $Version.Split('.')) {
+    foreach ($segment in $Matches['Number'].Split('.')) {
         $normalizedSegment = $segment.TrimStart('0')
         if ([string]::IsNullOrWhiteSpace($normalizedSegment)) {
             $normalizedSegment = '0'

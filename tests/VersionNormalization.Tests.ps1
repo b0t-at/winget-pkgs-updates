@@ -52,6 +52,13 @@ Describe 'Find-WingetPublishedVersionMatch' {
         }
     }
 
+    It 'finds a version that was published with a leading v' {
+        InModuleScope WingetMaintainerModule {
+            (Find-WingetPublishedVersionMatch -Version '0.7.1' -PublishedVersions @('0.7.0', 'v0.7.1')).Version | Should -Be 'v0.7.1'
+            Find-WingetPublishedVersionMatch -Version '0.8.0' -PublishedVersions @('0.7.0', 'v0.7.1') | Should -BeNullOrEmpty
+        }
+    }
+
     It 'prefers an exact match over an alias' {
         InModuleScope WingetMaintainerModule {
             $match = Find-WingetPublishedVersionMatch -Version '3.05' -PublishedVersions @('3.05', '3.5')
@@ -91,6 +98,8 @@ Describe 'Get-WingetSortableVersionKey' {
         @{ Older = '1.9.0'; Newer = '1.10.0' }
         @{ Older = '1.2'; Newer = '1.2.1' }
         @{ Older = '1.2.0'; Newer = '1.2.0.1' }
+        @{ Older = 'v0.7.1'; Newer = '0.8.0' }
+        @{ Older = '0.7.0'; Newer = 'v0.7.1' }
     ) {
         InModuleScope WingetMaintainerModule -Parameters @{ Older = $Older; Newer = $Newer } {
             $olderKey = Get-WingetSortableVersionKey -Version $Older
