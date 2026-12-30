@@ -1,9 +1,11 @@
 {
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "0.15.0",
-    "detail": "MAP_DUPLICATE_INSTALLER_KEY : Remove or explicitly differentiate duplicate architecture/type/scope/locale entries.",
-    "entryHash": "958CF88B8AD8AB1B",
-    "heldAt": "2026-12-29T23:40:38.6358061Z"
-  }
+  "version": "0.15.0",
+  "manifestHash": "D069D31075889431F869F4B99C26FC1997C459FDC4B14F68582C792BA4B06FF7",
+  "validationCount": 1,
+  "installerHashes": [
+    "13CE348029A5B73771F9FDF3BB49D193E51DC785946A18A40DD6C20039862A8E",
+    "67379C9A061999AF6F0D685F021530211D95A09A5DFFF0DE07E6283FB8594C09"
+  ],
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-12-30T21:06:54.8712501Z"
 }
