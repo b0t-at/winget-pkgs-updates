@@ -3170,11 +3170,10 @@
           - id: "omnimistic.pain"
             repo: "omnimistic/pain"
             url: "https://github.com/omnimistic/pain/releases/download/v{VERSION}/pain.exe"
-          - id: "Onebeld.RegulSaveCleaner"
-            repo: "Onebeld/RegulSaveCleaner"
-            url: "https://github.com/Onebeld/RegulSaveCleaner/releases/download/v{VERSION}/RegulSaveCleaner-v{VERSION}-win.zip"
-            allowStructuralRewrite: true
-            allowArchitectureMigration: true
+#          Onebeld.RegulSaveCleaner is excluded: retired 2026-12-31 because winget cannot install 4.0.2 (0x8A15005B, nested installer not found). Likely cause: the ZIP is LZMA-compressed. Can return once the publisher ships a normal (Deflate) ZIP.
+#          - id: "Onebeld.RegulSaveCleaner"
+#            repo: "Onebeld/RegulSaveCleaner"
+#            url: "https://github.com/Onebeld/RegulSaveCleaner/releases/download/v{VERSION}/RegulSaveCleaner-v{VERSION}-win.zip"
           - id: "OneGal.Viper"
             repo: "0neGal/viper"
             url: "https://github.com/0neGal/viper/releases/download/v{VERSION}/Viper-Setup-{VERSION}.exe"
