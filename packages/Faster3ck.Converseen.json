@@ -1,0 +1,9 @@
+{
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "0.15.2.9",
+    "detail": "MAP_REMOVED : Confirm removal or provide an explicit asset mapping override.",
+    "entryHash": "B839AB420CA23CC0",
+    "heldAt": "2026-12-30T00:08:10.5951087Z"
+  }
+}

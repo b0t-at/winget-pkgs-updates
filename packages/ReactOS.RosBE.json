@@ -6,5 +6,12 @@
   ],
   "manifestHash": "A627697A819B8C894773F2506562280661DF9EC9072D8BB734A457C26804FC32",
   "lastUpdated": "2026-10-15T16:54:27.0783222Z",
-  "validationCount": 1
+  "validationCount": 1,
+  "hold": {
+    "reason": "BlockedByUpstreamValidation",
+    "version": "20261015",
+    "detail": "upstream closed the bot's PR #453443 for ReactOS.RosBE 20261015 with URL-Validation-Error; the unchanged version is not resubmitted (https://github.com/microsoft/winget-pkgs/pull/453443)",
+    "entryHash": "D29342AA9B409768",
+    "heldAt": "2026-12-30T00:08:10.6159425Z"
+  }
 }

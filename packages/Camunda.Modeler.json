@@ -7,5 +7,12 @@
   "installerHashes": [
     "BCC4A89F36ACC7A2ABA992E377DE764365DB05B7D8E18181983AB96276850705",
     "21787FF78BB14E1217DCCFEF15F2AA238C547F940E05C06D87366F1EA6EF7202"
-  ]
+  ],
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "5.55.0",
+    "detail": "MAP_REMOVED : Confirm removal or provide an explicit asset mapping override.",
+    "entryHash": "0D1ED2123F29AD9B",
+    "heldAt": "2026-12-30T00:08:10.5443680Z"
+  }
 }

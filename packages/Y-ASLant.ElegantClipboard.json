@@ -7,5 +7,12 @@
     "C9CCBC6A63FBDAF4239679C22D4BA97E41CECEE4F9F5B4BE980B29A30466B74F",
     "6D55EE7F06D8FB38E656DBF26DD9C7E7C6BF889D55F0E9D97A709AAB403DE5A1"
   ],
-  "version": "1.2.10"
+  "version": "1.2.10",
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "2.0.0",
+    "detail": "MAP_REMOVED : Confirm removal or provide an explicit asset mapping override.",
+    "entryHash": "9C662F957AA6D0AA",
+    "heldAt": "2026-12-30T00:08:10.6095829Z"
+  }
 }
