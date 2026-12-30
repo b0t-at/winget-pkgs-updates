@@ -240,6 +240,28 @@ Describe 'TestGeneratedInstallerArchitecture' {
                 throw "A hinted architecture mismatch was not flagged: $($outcome | ConvertTo-Json -Compress)"
             }
 
+            Write-Host 'TEST: installer entries that do not start with the architecture are all found'
+            $entries = @(& $module {
+                Get-InstallerManifestEntries -Content (@(
+                    'Installers:'
+                    '- InstallerLocale: en-US'
+                    '  Architecture: x86'
+                    '  NestedInstallerFiles:'
+                    '  - RelativeFilePath: app.exe'
+                    '  InstallerUrl: https://example.com/x86.zip'
+                    '- InstallerLocale: en-US'
+                    '  Architecture: x64'
+                    '  InstallerUrl: https://example.com/x64.exe'
+                    '- Architecture: arm64'
+                    '  InstallerUrl: https://example.com/arm64.exe'
+                    'ManifestType: installer'
+                ) -join "`n")
+            })
+            $found = ($entries | ForEach-Object { "$($_.Architecture)=$($_.InstallerUrl)" }) -join ' '
+            if ($found -ne 'x86=https://example.com/x86.zip x64=https://example.com/x64.exe arm64=https://example.com/arm64.exe') {
+                throw "Installer entries were lost: $found"
+            }
+
             Write-Host 'All Test-GeneratedInstallerArchitecture tests passed.'
         }
         finally {
