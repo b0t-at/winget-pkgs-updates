@@ -104,6 +104,8 @@ function Update-WingetPackage {
         [Parameter(Mandatory = $false)] [bool] $AllowStructuralRewrite = $false,
         [Parameter(Mandatory = $false)] [bool] $AllowArchitectureMigration = $false,
         [Parameter(Mandatory = $false)] [bool] $IgnoreUpstreamVerdict = $false,
+        # Added to the installer switches of the generated manifest.
+        [Parameter(Mandatory = $false)] [string] $CustomSwitch,
         # Minimum age of the GitHub release (newest asset upload) before it is
         # submitted; blank resolves via WINGET_MIN_RELEASE_AGE_HOURS, else 0 (off).
         [Parameter(Mandatory = $false)] [string] $GHMinReleaseAgeHours,
@@ -330,6 +332,9 @@ function Update-WingetPackage {
         Write-Warning "Manifest folder not found at expected path: $fullManifestPath"
         $result.Reason = 'ManifestNotGenerated'
         return $result
+    }
+    if ($CustomSwitch) {
+        Set-GeneratedCustomSwitch -ManifestPath $fullManifestPath -CustomSwitch $CustomSwitch
     }
 
     $result.Generated = $true

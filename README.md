@@ -72,6 +72,11 @@ entry. Use this narrowly after verifying the payload's PE machine type; it only
 approves the repository guard that compares generated installer architectures
 with the previously published manifest.
 
+If a new installer needs a switch that the published manifest does not have, set
+`customSwitch` on that package's list entry, for example `/ALLUSERS`. It becomes
+`InstallerSwitches.Custom`. Later versions copy it from the published manifest,
+so the field can be removed once one version with it is published.
+
 ## Editing the package lists
 
 Edit `github-releases-monitored.yml` or `script-packages.yml` and open a pull

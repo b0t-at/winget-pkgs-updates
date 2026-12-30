@@ -973,6 +973,9 @@
             url: "https://github.com/TEdit/Terraria-Map-Editor/releases/download/{VERSION}/TEdit-stable-Setup.exe"
           - id: "TeraTermProject.teraterm5"
             repo: "TeraTermProject/teraterm"
+            # Since 5.7 the installer asks whether to install for all users, even
+            # with /Silent. Can be dropped once a version with it is published.
+            customSwitch: "/ALLUSERS"
             url: "https://github.com/TeraTermProject/teraterm/releases/download/v{VERSION}/teraterm-{VERSION}-x86.exe https://github.com/TeraTermProject/teraterm/releases/download/v{VERSION}/teraterm-{VERSION}-x64.exe https://github.com/TeraTermProject/teraterm/releases/download/v{VERSION}/teraterm-{VERSION}-arm64.exe"
           - id: "TermoraDev.Termora"
             repo: "TermoraDev/termora"
@@ -2801,9 +2804,10 @@
           - id: "Rela.RelaGit"
             repo: "relagit/relagit"
             url: "https://github.com/relagit/relagit/releases/download/v{VERSION}/RelaGit-win.exe"
-          - id: "Reloaded-Project.Reloaded-II"
-            repo: "Reloaded-Project/Reloaded-II"
-            url: "https://github.com/Reloaded-Project/Reloaded-II/releases/download/{VERSION}/Setup.exe"
+#          Reloaded-Project.Reloaded-II is excluded: retired 2026-12-30 because Setup.exe is the same file in every release and downloads the newest version itself, so the published 1.30.1 already installs it.
+#          - id: "Reloaded-Project.Reloaded-II"
+#            repo: "Reloaded-Project/Reloaded-II"
+#            url: "https://github.com/Reloaded-Project/Reloaded-II/releases/download/{VERSION}/Setup.exe"
           - id: "REVENGE.StremioEnhanced"
             repo: "REVENGE977/stremio-enhanced"
             url: "https://github.com/REVENGE977/stremio-enhanced/releases/download/v{VERSION}/Stremio.Enhanced.Setup.{VERSION}-x64.exe"

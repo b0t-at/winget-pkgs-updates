@@ -136,6 +136,17 @@ function Get-MatchingInstallerEntry {
         }
     }
 
+    # One installer can be listed once per scope, each entry with its own metadata.
+    $referenceScope = [string](Get-PropertyValue -Object $ReferenceEntry -Name 'Scope')
+    if ((Test-HasValue $referenceScope) -and $candidates.Count -gt 1) {
+        $scopeMatches = @($candidates | Where-Object {
+                [string](Get-PropertyValue -Object $_ -Name 'Scope') -ieq $referenceScope
+            })
+        if ($scopeMatches.Count -gt 0) {
+            $candidates = $scopeMatches
+        }
+    }
+
     return $candidates | Select-Object -First 1
 }
 
