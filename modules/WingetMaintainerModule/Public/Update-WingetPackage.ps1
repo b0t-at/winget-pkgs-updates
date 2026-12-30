@@ -122,6 +122,9 @@ function Update-WingetPackage {
         Reason       = $null
     }
 
+    $generator = $With
+    $manifestOutPath = './'
+
     # Every terminating error below - own throws as well as ones bubbling out of
     # helper functions such as Test-GeneratedInstallerArchitecture - must surface a
     # structured failure payload first, otherwise the workflow's generate-failure
@@ -130,14 +133,11 @@ function Update-WingetPackage {
     $failurePayloadWritten = $false
     trap {
         if (-not $failurePayloadWritten) {
-            $trapGeneratorVariable = Get-Variable -Name EffectiveWith -ErrorAction SilentlyContinue
-            $trapGenerator = if ($trapGeneratorVariable) { $trapGeneratorVariable.Value } else { $With }
-            $trapVersion = if ($result.Version) { $result.Version } else { $latestVersion }
             Write-StepOutput ([ordered]@{
                 generated = 'false'
                 reason    = if ($_.Exception.Data['StepReason']) { $_.Exception.Data['StepReason'] } else { 'UnhandledError' }
-                version   = $trapVersion
-                generator = $trapGenerator
+                version   = if ($result.Version) { $result.Version } else { $latestVersion }
+                generator = $generator
                 error     = "$_"
             })
         }
@@ -146,391 +146,200 @@ function Update-WingetPackage {
     }
 
     $gitToken = Test-GitHubToken
-    $resolvedGHTag = $null
-    $versionFromScript = $false
 
-    if ($latestVersion -and $latestVersionURL) {
-        $Latest = @{
-            Version      = $latestVersion
-            URLs         = $latestVersionURL.split(",").trim().split(" ")
-            ReleaseNotes = $releaseNotes
-        }
-    }
-    elseif ($GHRepo -and $GHURLs) {
-
-        $versionTag = Get-LatestGHVersionTag -Repo $GHRepo -TagPattern $GHTagPattern -PackageId $WingetPackage -AllowPrerelease:$GHPreRelease
-        $latestVersion = Get-LatestARPVersion `
-            -Repo $GHRepo `
-            -Tag $versionTag `
-            -GHURLs $GHURLs `
-            -VersionSource $GHVersionSource
-
-        # A tagPattern that is too loose (e.g. '^v4') would still let a pinned
-        # stream pick a foreign line; the resolved version itself is the last check.
-        Assert-WingetNumericStreamVersion -PackageId $WingetPackage -Version $latestVersion -Tag $versionTag
-        $resolvedGHTag = $versionTag
-
-        $Latest = @{
-            Version = $latestVersion
-            URLs    = $GHURLs.split(",").trim().split(" ").replace('{ARPVERSION}', $latestVersion).replace('{TAG}', $versionTag).replace('{VERSION}', $latestVersion)
-        }
-    }
-    else {
-        Write-Host "Getting latest version and URL for $wingetPackage from $WebsiteURL"
-        $Latest = Get-VersionAndUrl -wingetPackage $wingetPackage -WebsiteURL $WebsiteURL
-        $versionFromScript = $true
-    }
-
-    if ($null -eq $Latest) {
-        Write-Host "No version info found"
-        $result.Reason = "NoVersionInfo"
+    $release = Resolve-PackageRelease `
+        -WingetPackage $WingetPackage `
+        -Version $latestVersion `
+        -VersionUrl $latestVersionURL `
+        -ReleaseNotes $releaseNotes `
+        -GHRepo $GHRepo `
+        -GHURLs $GHURLs `
+        -GHTagPattern $GHTagPattern `
+        -GHVersionSource $GHVersionSource `
+        -GHPreRelease $GHPreRelease `
+        -WebsiteURL $WebsiteURL
+    if ($null -eq $release) {
+        Write-Host 'No version info found'
+        $result.Reason = 'NoVersionInfo'
         return $result
     }
-    Write-Host $Latest
-    Write-Host $($Latest.Version)
-    Write-Host $($Latest.URLs)
-    Write-Host $($Latest.releaseNotes)
-
-    $RequestedInstallerEntries = @(Get-InstallerUrlEntries -InstallerValues @($Latest.URLs))
-    $RequestedInstallerUrls = @($RequestedInstallerEntries | Select-Object -ExpandProperty InstallerUrl)
-    $RequestedInstallerValues = @($RequestedInstallerEntries | Select-Object -ExpandProperty OriginalValue)
-    $ContainsArchitectureHints = @($RequestedInstallerEntries | Where-Object { $_.ArchitectureHint }).Count -gt 0
-    $EffectiveWith = $With
-
-    if ($ContainsArchitectureHints -and $With -eq 'Komac') {
-        Write-Warning 'Architecture suffixes detected in installer URLs. Switching from Komac to WinGetCreate so the hints are preserved.'
-        $EffectiveWith = 'WinGetCreate'
+    if ($release.GHTag) {
+        # A tagPattern that is too loose (e.g. '^v4') would still let a pinned
+        # stream pick a foreign line; the resolved version itself is the last check.
+        $latestVersion = $release.Version
+        Assert-WingetNumericStreamVersion -PackageId $WingetPackage -Version $release.Version -Tag $release.GHTag
     }
-    if ($AllowStructuralRewrite -and $EffectiveWith -ne 'WinMatsch') {
-        throw 'AllowStructuralRewrite can only be used with the WinMatsch generator.'
-    }
+    Write-Host $release.Version
+    Write-Host $release.URLs
+    Write-Host $release.ReleaseNotes
 
-    $ResolvedWinMatschOverridePack = $null
-    if (-not [string]::IsNullOrWhiteSpace($WinMatschOverridePack)) {
-        if ($EffectiveWith -ne 'WinMatsch') {
-            throw 'WinMatschOverridePack can only be used with the WinMatsch generator.'
-        }
-        if ([IO.Path]::IsPathRooted($WinMatschOverridePack)) {
-            throw 'WinMatschOverridePack must be a repository-relative path.'
-        }
+    $installerEntries = @(Get-InstallerUrlEntries -InstallerValues @($release.URLs))
+    $installerUrls = @($installerEntries | Select-Object -ExpandProperty InstallerUrl)
+    $installerValues = @($installerEntries | Select-Object -ExpandProperty OriginalValue)
 
-        $workspaceRoot = if ([string]::IsNullOrWhiteSpace($env:GITHUB_WORKSPACE)) {
-            (Get-Location).Path
-        }
-        else {
-            $env:GITHUB_WORKSPACE
-        }
-        $workspaceRoot = [IO.Path]::GetFullPath($workspaceRoot)
-        $candidatePath = [IO.Path]::GetFullPath((Join-Path $workspaceRoot $WinMatschOverridePack))
-        $relativePath = [IO.Path]::GetRelativePath($workspaceRoot, $candidatePath)
-        if ([IO.Path]::IsPathRooted($relativePath) -or
-            $relativePath -eq '..' -or
-            $relativePath.StartsWith("..$([IO.Path]::DirectorySeparatorChar)", [StringComparison]::Ordinal)) {
-            throw 'WinMatschOverridePack must stay within the repository workspace.'
-        }
-        if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
-            throw "WinMatsch override pack not found: $WinMatschOverridePack"
-        }
-        $ResolvedWinMatschOverridePack = (Resolve-Path -LiteralPath $candidatePath).Path
+    $generator = Select-ManifestGenerator -Requested $With -InstallerEntries $installerEntries
+    Assert-ManifestGeneratorOptions -Generator $generator -AllowStructuralRewrite $AllowStructuralRewrite -OverridePack $WinMatschOverridePack
+    $overridePackPath = Resolve-WinMatschOverridePack -Path $WinMatschOverridePack
+
+    $result.Version = $release.Version
+    $publishedInfo = Test-PackageAndVersionInGithub -wingetPackage $WingetPackage -latestVersion $release.Version -Repository $Repository
+    $resolvedVersion = Resolve-ManifestVersion -DetectedVersion $release.Version -PublishedInfo $publishedInfo
+    $version = $resolvedVersion.Version
+    $result.Version = $resolvedVersion.ReportedVersion
+    $result.PrTitle = "Update version: $WingetPackage version $version"
+
+    if (-not $publishedInfo.PackageExists) {
+        Write-Host "Package $WingetPackage not yet in winget-pkgs. Skipping manifest generation."
+        $result.Reason = 'PackageMissing'
+        Write-StepOutput ([ordered]@{ generated = 'false'; reason = $result.Reason })
+        return $result
     }
 
-    $result.Version = $Latest.Version
-    $prMessage = "Update version: $wingetPackage version $($Latest.Version)"
-    $result.PrTitle = $prMessage
-
-    $PackageAndVersionInWinget = Test-PackageAndVersionInGithub `
-        -wingetPackage $wingetPackage `
-        -latestVersion $($Latest.Version) `
-        -Repository $Repository
-    $canonicalVersionProperty = $PackageAndVersionInWinget.PSObject.Properties['CanonicalVersion']
-    $canonicalVersion = if ($canonicalVersionProperty) { [string]$canonicalVersionProperty.Value } else { $Latest.Version }
-    $publishedVersionProperty = $PackageAndVersionInWinget.PSObject.Properties['PublishedVersion']
-    $publishedVersion = if ($publishedVersionProperty) { [string]$publishedVersionProperty.Value } else { $null }
-    $latestPublishedVersionProperty = $PackageAndVersionInWinget.PSObject.Properties['LatestPublishedVersion']
-    $latestPublishedVersion = if ($latestPublishedVersionProperty) { [string]$latestPublishedVersionProperty.Value } else { $null }
-
-    if ($PackageAndVersionInWinget.VersionExists -and -not [string]::IsNullOrWhiteSpace($publishedVersion)) {
-        $result.Version = $publishedVersion
-    }
-    elseif (-not [string]::IsNullOrWhiteSpace($canonicalVersion) -and $canonicalVersion -ne $Latest.Version) {
-        $detectedVersion = $Latest.Version
-        $Latest.Version = $canonicalVersion
-        $result.Version = $Latest.Version
-        $prMessage = "Update version: $wingetPackage version $($Latest.Version)"
-        $result.PrTitle = $prMessage
-        Write-Host "Using PackageVersion $($Latest.Version) to match winget-pkgs version notation (detected $detectedVersion)."
-    }
-
-    $ManifestOutPath = "./"
-
-    if (-not $PackageAndVersionInWinget.PackageExists) {
-        Write-Host "Package $wingetPackage not yet in winget-pkgs. Skipping manifest generation."
-        $result.Reason = "PackageMissing"
-
-        Write-StepOutput ([ordered]@{
-            generated = 'false'
-            reason    = 'PackageMissing'
-        })
+    if (-not $publishedInfo.ShouldGenerate) {
+        $notation = if ($result.Version -ne $version) { " as $($result.Version)" }
+        Write-Host "Version $version already exists in winget for $WingetPackage$notation"
+        $result.Reason = 'VersionExists'
+        Write-StepOutput ([ordered]@{ generated = 'false'; reason = $result.Reason })
         return $result
     }
 
     # A website can show an old version again. GitHub packages are left out,
     # because a repository can still publish releases for an older line.
-    if ($versionFromScript -and $PackageAndVersionInWinget.ShouldGenerate -and
-        (Test-WingetVersionOlder -Version $Latest.Version -PublishedVersion $latestPublishedVersion)) {
-        $detail = "The package script found $($Latest.Version), but $latestPublishedVersion is already published."
-        Write-Host "::warning::Not generating ${wingetPackage}: $detail"
+    $versionFromScript = -not $release.GHTag -and -not ($latestVersion -and $latestVersionURL)
+    if ($versionFromScript -and (Test-WingetVersionOlder -Version $version -PublishedVersion $publishedInfo.LatestPublishedVersion)) {
+        $detail = "The package script found $version, but $($publishedInfo.LatestPublishedVersion) is already published."
+        Write-Host "::warning::Not generating ${WingetPackage}: $detail"
         $result.Reason = 'OlderThanPublished'
         Write-StepOutput ([ordered]@{
             generated = 'false'
-            reason    = 'OlderThanPublished'
-            version   = $Latest.Version
+            reason    = $result.Reason
+            version   = $version
             detail    = $detail
         })
         return $result
     }
 
-    if ($PackageAndVersionInWinget.ShouldGenerate) {
-
-        $PRExists = Test-ExistingPRs `
-            -PackageIdentifier $wingetPackage `
-            -Version $($Latest.Version) `
-            -Repository $Repository
-
-        $policyHold = $null
-        if (!$PRExists) {
-            $policyHold = Get-WingetPreSubmissionHold `
-                -PackageId $wingetPackage `
-                -Version $Latest.Version `
-                -InstallerUrls $RequestedInstallerUrls `
-                -Repository $Repository `
-                -GHRepo $GHRepo `
-                -GHTag $resolvedGHTag `
-                -MinReleaseAgeHours $GHMinReleaseAgeHours
-        }
-
-        if ($null -ne $policyHold) {
-            Write-Host "::notice::Not generating $wingetPackage $($Latest.Version) [$($policyHold.Reason)]: $($policyHold.Detail)"
-            $result.Reason = $policyHold.Reason
-
-            Write-StepOutput ([ordered]@{
-                generated = 'false'
-                reason    = $policyHold.Reason
-                version   = $Latest.Version
-                detail    = $policyHold.Detail
-            })
-        }
-        elseif (!$PRExists) {
-            Write-Host "Downloading $EffectiveWith and generate manifest for $wingetPackage Version $($Latest.Version)"
-            $generatorResult = $null
-            Switch ($EffectiveWith) {
-                "WinMatsch" {
-                    Install-WinMatsch
-                    # Without --submit, winmatsch stops after writing validated manifests locally (no --dry-run needed)
-                    $winmatschArgs = @(
-                        "update"
-                        $wingetPackage
-                        "--version", $Latest.Version
-                    )
-                    $winmatschArgs += Get-WinMatschInstallerUrlArguments -InstallerEntries $RequestedInstallerEntries
-                    if ($AllowStructuralRewrite) {
-                        $winmatschArgs += "--allow-structural-rewrite"
-                    }
-                    if ($IgnoreUpstreamVerdict) {
-                        $winmatschArgs += "--ignore-upstream-verdict"
-                    }
-                    if ($ResolvedWinMatschOverridePack) {
-                        $winmatschArgs += "--override-pack"
-                        $winmatschArgs += $ResolvedWinMatschOverridePack
-                    }
-                    $winmatschArgs += "--output"
-                    $winmatschArgs += "$ManifestOutPath"
-
-                    # Only newer builds understand --result-json; older ones reject the flag outright.
-                    $resultJsonPath = $null
-                    if (Test-WinMatschSupportsResultJson -Command 'update') {
-                        $resultJsonPath = New-WinMatschResultJsonPath -Label 'update'
-                        $winmatschArgs += "--result-json"
-                        $winmatschArgs += $resultJsonPath
-                    }
-
-                    # The token is read from GITHUB_TOKEN; arguments are visible to other processes.
-                    Write-Host "Running: winmatsch $($winmatschArgs -join ' ')"
-                    & winmatsch @winmatschArgs 2>&1 | Tee-Object -Variable generatorOutput | Out-Host
-
-                    $generatorResult = Read-WinMatschResult -Path $resultJsonPath
-                    if ($resultJsonPath) {
-                        Remove-Item -LiteralPath $resultJsonPath -Force -ErrorAction SilentlyContinue
-                    }
-                }
-                "Komac" {
-                    Install-Komac
-                    # Always use --dry-run to generate manifest locally (never submit directly)
-                    $komacArgs = @(
-                        "update"
-                        $wingetPackage
-                        "--version", $Latest.Version
-                        "--urls"
-                    )
-                    $komacArgs += $RequestedInstallerUrls
-                    $komacArgs += "--dry-run"
-                    $komacArgs += "--output"
-                    $komacArgs += "$ManifestOutPath"
-
-                    Write-Host "Running: komac $($komacArgs -join ' ')"
-                    & komac @komacArgs 2>&1 | Tee-Object -Variable generatorOutput | Out-Host
-                }
-                "WinGetCreate" {
-                    if ($GHRepo -and $versionTag -and !$Latest.ReleaseNotes) {
-                        $Latest.ReleaseNotes = Get-GHReleaseNotes -Repo $GHRepo -Version $versionTag
-                    }
-                    Install-WingetCreate
-                    # Always generate locally (no -s flag)
-                    $env:WINGET_CREATE_GITHUB_TOKEN = $gitToken
-                    wingetcreate update $wingetPackage -v $Latest.Version -u $RequestedInstallerValues --prtitle $prMessage -o $ManifestOutPath 2>&1 |
-                        Tee-Object -Variable generatorOutput | Out-Host
-                }
-                default {
-                    Write-Error "Invalid value \"$EffectiveWith\" for -With parameter. Valid values are 'WinMatsch', 'Komac' and 'WinGetCreate'"
-                }
-            }
-
-            if ($LASTEXITCODE -ne 0) {
-                $generatorExitCode = $LASTEXITCODE
-
-                # Prefer the structured result; fall back to scraping the console output.
-                $generatorErrorCode = $null
-                $generatorError = Get-WinMatschResultError -Result $generatorResult
-                if ($generatorError) {
-                    $generatorErrorCode = "$($generatorResult.error.code)".Trim()
-                }
-                else {
-                    $generatorError = Get-GeneratorFailureMessage -GeneratorOutput $generatorOutput
-                    if ($generatorError -match '^\s*(?<Code>WF_UPSTREAM_VERDICT)\b') {
-                        $generatorErrorCode = $Matches['Code']
-                    }
-                }
-
-                if ($EffectiveWith -eq 'WinMatsch' -and $generatorErrorCode -eq 'WF_UPSTREAM_VERDICT') {
-                    $result.Reason = "BlockedByUpstreamVerdict"
-                    Write-Warning "$EffectiveWith blocked $wingetPackage $($Latest.Version) on stored upstream verdict feedback: $generatorError"
-
-                    Write-StepOutput ([ordered]@{
-                        generated             = 'false'
-                        reason                = 'BlockedByUpstreamVerdict'
-                        version               = $Latest.Version
-                        generator             = $EffectiveWith
-                        'generator-exit-code' = $generatorExitCode
-                        'error-code'          = $generatorErrorCode
-                        error                 = $generatorError
-                    })
-
-                    $global:LASTEXITCODE = 0
-                    return $result
-                }
-
-                # WinMatsch exit code 4 means the run stopped at a fail-closed
-                # safety question (ARCH_CONFLICT, MAP_REMOVED, ...). That is the
-                # tool working as designed - a human has to review the package
-                # config - so it must not fail the scheduled run like an
-                # infrastructure error would. The workflow renders these
-                # packages in a dedicated needs-decision summary instead.
-                if ($EffectiveWith -eq 'WinMatsch' -and $generatorExitCode -eq 4) {
-                    $result.Reason = "QuestionsRequired"
-                    Write-Warning "$EffectiveWith stopped at a safety question for $wingetPackage $($Latest.Version): $generatorError Review the package's matrix entry (URL architecture hints, overridePack, allowStructuralRewrite)."
-
-                    Write-StepOutput ([ordered]@{
-                        generated             = 'false'
-                        reason                = 'QuestionsRequired'
-                        version               = $Latest.Version
-                        generator             = $EffectiveWith
-                        'generator-exit-code' = $generatorExitCode
-                        'error-code'          = $generatorErrorCode
-                        error                 = $generatorError
-                    })
-
-                    # The GitHub runner's pwsh step epilogue runs
-                    # `if (Test-Path variable:\LASTEXITCODE) { exit $LASTEXITCODE }`,
-                    # so winmatsch's leftover exit code 4 would fail the step even
-                    # though this benign stop returns without throwing. Reset it so
-                    # the job stays green and the needs-decision steps can run.
-                    $global:LASTEXITCODE = 0
-                    return $result
-                }
-
-                $result.Reason = "GeneratorFailed"
-
-                # Surface the failure details so the workflow can render them in the run summary.
-                Write-StepOutput ([ordered]@{
-                    generated             = 'false'
-                    reason                = 'GeneratorFailed'
-                    version               = $Latest.Version
-                    generator             = $EffectiveWith
-                    'generator-exit-code' = $generatorExitCode
-                    'error-code'          = $generatorErrorCode
-                    error                 = $generatorError
-                })
-                $failurePayloadWritten = $true
-
-                throw "$EffectiveWith update failed for $wingetPackage $($Latest.Version) with exit code $generatorExitCode. $generatorError"
-            }
-
-            Test-GeneratedInstallerArchitecture -PackageIdentifier $wingetPackage -CurrentVersion $Latest.Version -ManifestOutPath $ManifestOutPath -RequestedInstallerValues $RequestedInstallerValues -PreviousVersion $latestPublishedVersion -AllowArchitectureMigration $AllowArchitectureMigration
-
-            # If release notes are provided, add them to the manifest without
-            # bypassing WinMatsch's own default-locale output.
-            if ($Latest.releaseNotes) {
-                Write-Host "Adding release notes to the manifest in $ManifestOutPath"
-                Set-WingetGeneratedReleaseNotes `
-                    -ManifestOutPath $ManifestOutPath `
-                    -ReleaseNotes $Latest.ReleaseNotes `
-                    -Generator $EffectiveWith
-            }
-
-            # Calculate full manifest path
-            $fullManifestPath = Join-Path -Path $ManifestOutPath -ChildPath "manifests/$($wingetPackage.Substring(0, 1).ToLower())/$($wingetPackage.replace(".","/"))/$($Latest.Version)"
-
-            if (Test-Path -Path $fullManifestPath) {
-                $result.Generated = $true
-                $result.ManifestPath = (Resolve-Path -Path $fullManifestPath).Path
-                Write-Host "Manifest generated successfully at: $($result.ManifestPath)" -ForegroundColor Green
-
-                # Output for GitHub Actions
-                Write-StepOutput ([ordered]@{
-                    generated       = 'true'
-                    'manifest-path' = $result.ManifestPath
-                    version         = $Latest.Version
-                })
-            }
-            else {
-                Write-Warning "Manifest folder not found at expected path: $fullManifestPath"
-                $result.Reason = "ManifestNotGenerated"
-            }
-        }
-        else {
-            Write-Host "PR already exists for $wingetPackage version $($Latest.Version)"
-            $result.Reason = "PRExists"
-
-            Write-StepOutput ([ordered]@{
-                generated = 'false'
-                reason    = 'PRExists'
-            })
-        }
+    if (Test-ExistingPRs -PackageIdentifier $WingetPackage -Version $version -Repository $Repository) {
+        Write-Host "PR already exists for $WingetPackage version $version"
+        $result.Reason = 'PRExists'
+        Write-StepOutput ([ordered]@{ generated = 'false'; reason = $result.Reason })
+        return $result
     }
-    else {
-        if (-not [string]::IsNullOrWhiteSpace($publishedVersion) -and $publishedVersion -ne $Latest.Version) {
-            Write-Host "Version $($Latest.Version) already exists in winget for $wingetPackage as $publishedVersion"
-        }
-        else {
-            Write-Host "Version $($Latest.Version) already exists in winget for $wingetPackage"
-        }
-        $result.Reason = "VersionExists"
 
+    $policyHold = Get-WingetPreSubmissionHold `
+        -PackageId $WingetPackage `
+        -Version $version `
+        -InstallerUrls $installerUrls `
+        -Repository $Repository `
+        -GHRepo $GHRepo `
+        -GHTag $release.GHTag `
+        -MinReleaseAgeHours $GHMinReleaseAgeHours
+    if ($null -ne $policyHold) {
+        Write-Host "::notice::Not generating $WingetPackage $version [$($policyHold.Reason)]: $($policyHold.Detail)"
+        $result.Reason = $policyHold.Reason
         Write-StepOutput ([ordered]@{
             generated = 'false'
-            reason    = 'VersionExists'
+            reason    = $policyHold.Reason
+            version   = $version
+            detail    = $policyHold.Detail
         })
+        return $result
     }
+
+    Write-Host "Downloading $generator and generate manifest for $WingetPackage Version $version"
+    $run = switch ($generator) {
+        'WinMatsch' {
+            $winmatschArgs = Get-WinMatschUpdateArguments `
+                -PackageId $WingetPackage `
+                -Version $version `
+                -InstallerEntries $installerEntries `
+                -OutputPath $manifestOutPath `
+                -AllowStructuralRewrite $AllowStructuralRewrite `
+                -IgnoreUpstreamVerdict $IgnoreUpstreamVerdict `
+                -OverridePack $overridePackPath
+            Invoke-WinMatschUpdate -Arguments $winmatschArgs
+        }
+        'Komac' {
+            Invoke-KomacUpdate -PackageId $WingetPackage -Version $version -InstallerUrls $installerUrls -OutputPath $manifestOutPath
+        }
+        'WinGetCreate' {
+            if ($release.GHTag -and -not $release.ReleaseNotes) {
+                $release.ReleaseNotes = Get-GHReleaseNotes -Repo $GHRepo -Version $release.GHTag
+            }
+            Invoke-WingetCreateUpdate `
+                -PackageId $WingetPackage `
+                -Version $version `
+                -InstallerValues $installerValues `
+                -PrTitle $result.PrTitle `
+                -OutputPath $manifestOutPath `
+                -Token $gitToken
+        }
+    }
+
+    if ($run.ExitCode -ne 0) {
+        $failure = Resolve-GeneratorFailure -Generator $generator -Run $run
+        $result.Reason = $failure.Reason
+
+        # The workflow renders these details in the run summary.
+        Write-StepOutput ([ordered]@{
+            generated             = 'false'
+            reason                = $failure.Reason
+            version               = $version
+            generator             = $generator
+            'generator-exit-code' = $run.ExitCode
+            'error-code'          = $failure.ErrorCode
+            error                 = $failure.Message
+        })
+
+        switch ($failure.Reason) {
+            'BlockedByUpstreamVerdict' {
+                Write-Warning "$generator blocked $WingetPackage $version on stored upstream verdict feedback: $($failure.Message)"
+            }
+            'QuestionsRequired' {
+                Write-Warning "$generator stopped at a safety question for $WingetPackage ${version}: $($failure.Message) Review the package's matrix entry (URL architecture hints, overridePack, allowStructuralRewrite)."
+            }
+            default {
+                $failurePayloadWritten = $true
+                throw "$generator update failed for $WingetPackage $version with exit code $($run.ExitCode). $($failure.Message)"
+            }
+        }
+
+        # The GitHub runner ends a pwsh step with `exit $LASTEXITCODE`, so the
+        # generator's exit code would fail the step although this is a normal stop.
+        $global:LASTEXITCODE = 0
+        return $result
+    }
+
+    Test-GeneratedInstallerArchitecture `
+        -PackageIdentifier $WingetPackage `
+        -CurrentVersion $version `
+        -ManifestOutPath $manifestOutPath `
+        -RequestedInstallerValues $installerValues `
+        -PreviousVersion $publishedInfo.LatestPublishedVersion `
+        -AllowArchitectureMigration $AllowArchitectureMigration
+
+    # If release notes are provided, add them to the manifest without
+    # bypassing WinMatsch's own default-locale output.
+    if ($release.ReleaseNotes) {
+        Write-Host "Adding release notes to the manifest in $manifestOutPath"
+        Set-WingetGeneratedReleaseNotes -ManifestOutPath $manifestOutPath -ReleaseNotes $release.ReleaseNotes -Generator $generator
+    }
+
+    $fullManifestPath = Get-GeneratedManifestPath -OutputPath $manifestOutPath -PackageId $WingetPackage -Version $version
+    if (-not (Test-Path -Path $fullManifestPath)) {
+        Write-Warning "Manifest folder not found at expected path: $fullManifestPath"
+        $result.Reason = 'ManifestNotGenerated'
+        return $result
+    }
+
+    $result.Generated = $true
+    $result.ManifestPath = (Resolve-Path -Path $fullManifestPath).Path
+    Write-Host "Manifest generated successfully at: $($result.ManifestPath)" -ForegroundColor Green
+    Write-StepOutput ([ordered]@{
+        generated       = 'true'
+        'manifest-path' = $result.ManifestPath
+        version         = $version
+    })
 
     return $result
 }
