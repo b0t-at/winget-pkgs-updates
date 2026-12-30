@@ -253,7 +253,12 @@ function Invoke-PrecheckBatchQuery {
         }
 
         if ($null -eq $batchFailure -and $errorInfo.ErroredAliases.Count -gt 0) {
-            Write-Warning "Update precheck $Description query returned errors for $($errorInfo.ErroredAliases.Count) of $($slice.Count) in a batch."
+            $failedNames = for ($i = 0; $i -lt $slice.Count; $i++) {
+                if (-not $errorInfo.ErroredAliases.Contains($aliases[$i])) { continue }
+                if ($slice[$i] -is [string]) { $slice[$i] }
+                else { Get-WingetPrecheckPackageField -Package $slice[$i] -Name 'id' }
+            }
+            Write-Warning "Update precheck $Description query returned errors for: $($failedNames -join ', ')."
         }
 
         for ($i = 0; $i -lt $slice.Count; $i++) {

@@ -104,6 +104,17 @@ InModuleScope WingetMaintainerModule {
                 $results[1].Value | Should -BeNullOrEmpty
             }
 
+            It 'names the items that have an error in the warning' -ForEach @(
+                @{ Items = @('owner/a', 'owner/b') }
+                @{ Items = @(@{ id = 'owner/a' }, @{ id = 'owner/b' }) }
+            ) {
+                Invoke-PrecheckBatchQuery -Items $Items -AliasPrefix 'x' -Description 'test' -FieldBuilder { 'field' } -BatchSize 10 -WarningVariable warnings -WarningAction SilentlyContinue -GraphQlInvoker {
+                    @{ data = @{ x0 = 'ok'; x1 = $null }; errors = @(@{ path = @('x1'); message = 'denied' }) }
+                } | Out-Null
+
+                "$warnings" | Should -Be 'Update precheck test query returned errors for: owner/b.'
+            }
+
             It 'fails the batch when winget-pkgs itself cannot be read' {
                 $results = Invoke-PrecheckBatchQuery @common -Items @('A') -BatchSize 10 -InWingetPkgs -GraphQlInvoker { @{ data = @{ repository = $null } } }
 
