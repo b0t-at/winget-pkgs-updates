@@ -9,7 +9,7 @@
   "state": "VALIDATION_PASSED",
   "manifestHash": "86FA8F6B2F491EE6BDE61BAFC3493B85F1B14C4667597B93DBB355BC71355A19",
   "openPr": {
-    "version": "0.5.44",
-    "checkedAt": "2026-12-29T20:15:36.7946507Z"
+    "version": "0.5.45",
+    "checkedAt": "2026-12-30T20:14:37.0848728Z"
   }
 }

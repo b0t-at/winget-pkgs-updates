@@ -6,5 +6,9 @@
     "FB30F6A25804084295E46E8F2C344BE89B7BEE9EFD5F6D66ED56A317A60102CE"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2026-12-30T17:36:53.4613008Z"
+  "lastUpdated": "2026-12-30T17:36:53.4613008Z",
+  "openPr": {
+    "version": "3.2.10",
+    "checkedAt": "2026-12-30T20:15:47.5979577Z"
+  }
 }

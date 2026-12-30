@@ -6,5 +6,9 @@
   "validationCount": 1,
   "version": "2.7.4",
   "lastUpdated": "2026-12-30T17:36:53.5518524Z",
-  "manifestHash": "726B060CE80A9FBA6A0EEA47335E2FA0AECFF23B063DBAAC0ED2F54D2C36C13E"
+  "manifestHash": "726B060CE80A9FBA6A0EEA47335E2FA0AECFF23B063DBAAC0ED2F54D2C36C13E",
+  "openPr": {
+    "version": "2.7.4",
+    "checkedAt": "2026-12-30T20:15:45.3845265Z"
+  }
 }
