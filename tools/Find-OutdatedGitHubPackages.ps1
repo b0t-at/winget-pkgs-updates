@@ -459,8 +459,8 @@ else {
         $repo = $Matches['repo']
 
         # Multi-architecture packages list one InstallerUrl per architecture.
-        # github-releases-monitored.yml expects them space-joined, so keep every
-        # URL that belongs to the same repository instead of only the first.
+        # Keep every URL that belongs to the same repository, not only the first.
+        # The CSV holds them in one column, separated by spaces.
         $sameRepoUrls = @($githubUrls |
                 Where-Object { $_ -match "^https?://github\.com/$([regex]::Escape($owner))/$([regex]::Escape($repo))/" } |
                 Select-Object -Unique)
@@ -575,7 +575,12 @@ $ordered | Export-Csv -LiteralPath $OutputPath -NoTypeInformation -Encoding utf8
 $snippet = foreach ($row in @($ordered | Where-Object { $_.Confidence -eq 'High' -and -not $_.Monitored })) {
     "          - id: `"$($row.PackageId)`""
     "            repo: `"$($row.GitHubOwner)/$($row.GitHubRepo)`""
-    "            url: `"$($row.UrlTemplate)`""
+    $urls = @($row.UrlTemplate -split ' ')
+    if ($urls.Count -eq 1) { "            url: `"$urls`"" }
+    else {
+        '            url:'
+        $urls | ForEach-Object { "              - `"$_`"" }
+    }
 }
 New-Item -ItemType Directory -Path (Split-Path -Parent $CandidatePath) -Force | Out-Null
 Set-Content -LiteralPath $CandidatePath -Value ($snippet -join "`n") -Encoding utf8

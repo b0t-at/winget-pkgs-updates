@@ -84,6 +84,16 @@ request. `github-releases-monitored.schema.json` describes every field, and the
 tests check both lists. Reading the lists locally needs
 [yq](https://github.com/mikefarah/yq) (`winget install MikeFarah.yq`).
 
+`url` holds one installer URL, or a list when there are several:
+
+```yaml
+- id: Publisher.App
+  repo: publisher/app
+  url:
+    - https://github.com/publisher/app/releases/download/v{VERSION}/setup-x64.exe
+    - https://github.com/publisher/app/releases/download/v{VERSION}/setup-arm64.exe
+```
+
 Retire a package by commenting out its entry and adding a
 `#  <Id> is excluded: <reason>` note above it;
 `tools/Disable-ReAddedExcludedPackages.ps1` re-applies documented exclusions.

@@ -9,8 +9,28 @@ BeforeAll {
 
 Describe 'Package lists' {
     It 'github-releases-monitored.yml matches its schema' {
-        $json = ConvertTo-Json -InputObject $monitored -Depth 5
+        # Read directly: Get-MonitoredPackage joins the URLs of an entry.
+        $json = (& yq --input-format yaml --output-format json '.' (Join-Path $repositoryRoot 'github-releases-monitored.yml')) -join "`n"
         Test-Json -Json $json -SchemaFile (Join-Path $repositoryRoot 'github-releases-monitored.schema.json') -ErrorAction Stop | Should -BeTrue
+    }
+
+    It 'rejects <Name>' -ForEach @(
+        @{ Name = 'several URLs in one string'; Url = 'https://example.com/a.exe https://example.com/b.exe' }
+        @{ Name = 'an invalid URL in a list'; Url = @('https://example.com/a.exe', 'example.com/b.exe') }
+        @{ Name = 'a list with a single URL'; Url = @('https://example.com/a.exe') }
+    ) {
+        $json = ConvertTo-Json -InputObject @(@{ id = 'Vendor.App'; repo = 'vendor/app'; url = $Url }) -Depth 5
+        Test-Json -Json $json -SchemaFile (Join-Path $repositoryRoot 'github-releases-monitored.schema.json') -ErrorAction SilentlyContinue | Should -BeFalse
+    }
+
+    It 'reads a URL list like the same URLs in one string' {
+        $list = Join-Path $TestDrive 'list.yml'
+        $text = Join-Path $TestDrive 'text.yml'
+        Set-Content $list "- id: Vendor.App`n  url:`n    - https://example.com/a.exe`n    - https://example.com/b.exe|x64"
+        Set-Content $text "- id: Vendor.App`n  url: https://example.com/a.exe https://example.com/b.exe|x64"
+        $fromList = Get-MonitoredPackage -Path $list
+        $fromList.url | Should -BeExactly 'https://example.com/a.exe https://example.com/b.exe|x64'
+        Get-PackageEntryHash $fromList | Should -Be (Get-PackageEntryHash (Get-MonitoredPackage -Path $text))
     }
 
     It 'lists every package once' {
