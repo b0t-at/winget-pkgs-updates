@@ -4,9 +4,5 @@
   "manifestHash": "E353D47C36881EEAC61DCB0B3CEC5EC22CE4426781CA8799EACF2483ABB6F80B",
   "state": "VALIDATION_PASSED",
   "validationCount": 1,
-  "version": "7.3.5",
-  "openPr": {
-    "version": "7.5.4",
-    "checkedAt": "2026-12-27T08:16:26.0241151Z"
-  }
+  "version": "7.3.5"
 }
