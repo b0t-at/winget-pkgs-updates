@@ -138,7 +138,8 @@ for ($i = 0; $i -lt $lines.Count; $i++) {
         if ([string]::IsNullOrWhiteSpace($next)) { break }
         if ($next -match '^\s*#') { break }
         if ($next -match $entryPattern) { break }
-        if ($next -notmatch '^\s*[A-Za-z][A-Za-z0-9]*\s*:') { break }
+        # A key such as pre-release:, or an item of the url list.
+        if ($next -notmatch '^\s*(?:[A-Za-z][A-Za-z0-9-]*\s*:|-\s)') { break }
         $end = $j
     }
 

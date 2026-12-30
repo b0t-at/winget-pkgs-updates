@@ -5,6 +5,10 @@ function Get-MonitoredPackage {
     .DESCRIPTION
         Uses yq, which GitHub's Ubuntu runners include. To install it locally:
         winget install MikeFarah.yq
+
+        A list of URLs is returned as one string, separated by spaces. The
+        pipeline passes the entry on in this form, and its fingerprint
+        (Get-PackageEntryHash) does not depend on how the file writes the URLs.
     #>
     [CmdletBinding()]
     param(
@@ -25,6 +29,9 @@ function Get-MonitoredPackage {
     $packages = @($json | ConvertFrom-Json)
     if ($packages.Count -eq 0) {
         throw "Package list '$Path' is empty."
+    }
+    foreach ($package in $packages | Where-Object { $_.url -is [array] }) {
+        $package.url = $package.url -join ' '
     }
     return $packages
 }

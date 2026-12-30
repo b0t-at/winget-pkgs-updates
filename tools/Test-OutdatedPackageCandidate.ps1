@@ -142,7 +142,12 @@ $verifiedPath = Join-Path (Split-Path -Parent $OutputPath) 'github-outdated-cand
 $snippet = foreach ($row in @($ordered | Where-Object { $_.ProbeStatus -eq 'Ok' })) {
     "          - id: `"$($row.PackageId)`""
     "            repo: `"$($row.GitHubOwner)/$($row.GitHubRepo)`""
-    "            url: `"$($row.UrlTemplate)`""
+    $urls = @($row.UrlTemplate -split ' ')
+    if ($urls.Count -eq 1) { "            url: `"$urls`"" }
+    else {
+        '            url:'
+        $urls | ForEach-Object { "              - `"$_`"" }
+    }
 }
 Set-Content -LiteralPath $verifiedPath -Value ($snippet -join "`n") -Encoding utf8
 

@@ -19,9 +19,11 @@
         "pattern": "^[\\w.-]+/[\\w.-]+$"
       },
       "url": {
-        "description": "Installer URLs, separated by spaces. Placeholders: {VERSION}, {TAG}, {ARPVERSION}. An architecture can follow after a |.",
-        "type": "string",
-        "pattern": "^https://[^\\s|]+(\\|\\w+)*( +https://[^\\s|]+(\\|\\w+)*)*$"
+        "description": "Installer URL, or a list when there are several. Placeholders: {VERSION}, {TAG}, {ARPVERSION}. An architecture can follow after a |. A list can repeat a URL that the published manifest uses for several installers, for example for user and machine scope.",
+        "oneOf": [
+          { "$ref": "#/$defs/installerUrl" },
+          { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/installerUrl" } }
+        ]
       },
       "with": {
         "description": "Manifest generator. Default: winmatsch",
@@ -67,6 +69,12 @@
         "description": "Submits despite a stored upstream rejection",
         "type": "boolean"
       }
+    }
+  },
+  "$defs": {
+    "installerUrl": {
+      "type": "string",
+      "pattern": "^https://[^\\s|]+(\\|\\w+)*$"
     }
   }
 }
