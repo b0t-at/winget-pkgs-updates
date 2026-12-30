@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 520644,
+  "classification": "InstallationFailure",
+  "state": "Escalated",
+  "recordedAt": "2026-12-30T06:49:35.7904431+00:00",
+  "retryAfter": null,
+  "learnedOverrideSignal": null,
+  "reason": "The installer failed upstream installation testing (unattended, shell-execute, driver or dependency); human-verified switches are required before resubmitting.",
+  "packageIdentifier": "hickford.git-credential-oauth",
+  "packageVersion": "0.19.0",
+  "evidence": [],
+  "installerTraits": "type=Zip;nested=Portable;scope=;elevation=;silent=;silentWithProgress=;interactive=;custom=;upgrade=;log=;installLocation=;repair=\ntype=Zip;nested=Portable;scope=;elevation=;silent=;silentWithProgress=;interactive=;custom=;upgrade=;log=;installLocation=;repair=\ntype=Zip;nested=Portable;scope=;elevation=;silent=;silentWithProgress=;interactive=;custom=;upgrade=;log=;installLocation=;repair="
+}
