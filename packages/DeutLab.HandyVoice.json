@@ -2,9 +2,9 @@
   "installerHashes": [
     "FAF186EBF5AC3A4E6251C9C97F9C2E0B1D9CE1F762883DBD93CBD0AE6C4ACA2F"
   ],
-  "state": "VALIDATION_FAILED",
+  "state": "VALIDATION_PASSED",
   "version": "0.10.201",
-  "lastUpdated": "2026-12-30T00:50:06.6298946Z",
-  "validationCount": 2,
+  "lastUpdated": "2026-12-30T04:53:44.8424448Z",
+  "validationCount": 3,
   "manifestHash": "A0488338D56EBE61013C23B6ECA2E7EE184FEB75E9448D19493C652783D7E421"
 }
