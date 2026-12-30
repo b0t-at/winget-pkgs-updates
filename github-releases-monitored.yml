@@ -123,6 +123,8 @@
           - id: "BytecodeAlliance.Wasmtime.Portable"
             repo: "bytecodealliance/wasmtime"
             url: "https://github.com/bytecodealliance/wasmtime/releases/download/v{VERSION}/wasmtime-v{VERSION}-x86_64-windows.zip"
+            overridePack: "overrides/BytecodeAlliance.Wasmtime.Portable.yaml"
+            allowStructuralRewrite: true
           - id: "CameronSutter.Plottr"
             repo: "cameronsutter/plottr_electron"
             url: "https://github.com/cameronsutter/plottr_electron/releases/download/v{VERSION}/Plottr-win-installer-latest.exe|x64"
@@ -282,6 +284,7 @@
           - id: "EtternaProject.EtternaGame"
             repo: "etternagame/etterna"
             url: "https://github.com/etternagame/etterna/releases/download/v{VERSION}/Etterna-{VERSION}-win64.exe"
+            allowStructuralRewrite: true
           - id: "Exploitox.GoAwayEdge"
             repo: "valnoxy/GoAwayEdge"
             url: "https://github.com/valnoxy/GoAwayEdge/releases/download/v{VERSION}/GoAwayEdge.exe"
@@ -299,7 +302,7 @@
             url: "https://github.com/fairdataihub/SODA-for-SPARC/releases/download/v{VERSION}/soda-for-sparc-{VERSION}-setup.exe|x86"
           - id: "Falcosoft.VSTMidiDriver"
             repo: "Falcosoft/vstdriver"
-            url: "https://github.com/Falcosoft/vstdriver/releases/download/v{VERSION}/vstmididrv.exe"
+            url: "https://github.com/Falcosoft/vstdriver/releases/download/v{VERSION}/vstmididrv.exe|x86"
           - id: "FilenCloud.Filen-cli"
             repo: "FilenCloudDienste/filen-cli"
             url: "https://github.com/FilenCloudDienste/filen-cli/releases/download/v{VERSION}/filen-cli-v{VERSION}-win-x64.exe"
@@ -635,6 +638,7 @@
           - id: "MotionTeam.MotionDesktopApp"
             repo: "usemotion/desktopapp"
             url: "https://github.com/usemotion/desktopapp/releases/download/{VERSION}/motion.exe"
+            tagPattern: '^\d+\.\d+\.\d+$'
           - id: "muffinista.before-dawn"
             repo: "muffinista/before-dawn"
             url: "https://github.com/muffinista/before-dawn/releases/download/v{VERSION}/Before-Dawn-Setup-{VERSION}.exe"
@@ -970,7 +974,9 @@
 #            url: "https://github.com/Sonarr/Sonarr/releases/download/v{VERSION}/Sonarr.main.{VERSION}.win-x86-installer.exe https://github.com/Sonarr/Sonarr/releases/download/v{VERSION}/Sonarr.main.{VERSION}.win-x64-installer.exe"
           - id: "TEdit.TEdit"
             repo: "TEdit/Terraria-Map-Editor"
-            url: "https://github.com/TEdit/Terraria-Map-Editor/releases/download/{VERSION}/TEdit-stable-Setup.exe"
+            url: "https://github.com/TEdit/Terraria-Map-Editor/releases/download/{VERSION}/TEdit-stable-Setup.exe|x64|user https://github.com/TEdit/Terraria-Map-Editor/releases/download/{VERSION}/TEdit-stable-Portable.zip|x64"
+            overridePack: "overrides/TEdit.TEdit.yaml"
+            allowStructuralRewrite: true
           - id: "TeraTermProject.teraterm5"
             repo: "TeraTermProject/teraterm"
             # Since 5.7 the installer asks whether to install for all users, even
@@ -1205,7 +1211,8 @@
 #            url: "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v{VERSION}/Sigma-File-Manager-{VERSION}-Windows-Setup.exe"
           - id: "AlexanderBrandt.AIConsumptionTracker"
             repo: "rygel/AIUsageTracker"
-            url: "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x86.zip https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x64.zip https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-arm64.zip https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x86.exe https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x64.exe https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-arm64.exe"
+            url: "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x86.zip https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x64.zip https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-arm64.zip https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x86.exe|x86|user https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x64.exe|x64|user https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-arm64.exe|arm64|user"
+            allowStructuralRewrite: true
 #          AlexGladkov.Harnest is excluded: retired 2026-12-29 because the GitHub repository no longer exists (HTTP 404) and the installers published in winget-pkgs are gone with it.
 #          - id: "AlexGladkov.Harnest"
 #            repo: "AlexGladkov/harnest"
@@ -1380,7 +1387,8 @@
             url: "https://github.com/blackwell-systems/shelfctl/releases/download/v{VERSION}/shelfctl_{VERSION}_Windows_x86_64.zip https://github.com/blackwell-systems/shelfctl/releases/download/v{VERSION}/shelfctl_{VERSION}_Windows_arm64.zip"
           - id: "BlankSpruce.Gersemi"
             repo: "BlankSpruce/gersemi"
-            url: "https://github.com/BlankSpruce/gersemi/releases/download/{VERSION}/gersemi-windows.exe https://github.com/BlankSpruce/gersemi/releases/download/{VERSION}/gersemi-windows-arm.exe"
+            url: "https://github.com/BlankSpruce/gersemi/releases/download/{VERSION}/gersemi-windows.exe https://github.com/BlankSpruce/gersemi/releases/download/{VERSION}/gersemi-windows-arm.exe|arm64"
+            allowStructuralRewrite: true
           - id: "Bloret.Launcher"
             repo: "BloretCrew/Bloret-Launcher"
             url: "https://github.com/BloretCrew/Bloret-Launcher/releases/download/{VERSION}/Bloret-Launcher-Setup.exe"
@@ -1417,6 +1425,7 @@
           - id: "Camunda.Modeler"
             repo: "camunda/camunda-modeler"
             url: "https://github.com/camunda/camunda-modeler/releases/download/v{VERSION}/camunda-modeler-{VERSION}-win-x64.zip"
+            allowStructuralRewrite: true
           - id: "caomengxuan666.WinuxCmd"
             repo: "unixwin/WinuxCmd"
             url: "https://github.com/unixwin/WinuxCmd/releases/download/v{VERSION}/WinuxCmd-{VERSION}-win-x64.zip https://github.com/unixwin/WinuxCmd/releases/download/v{VERSION}/WinuxCmd-{VERSION}-win-arm64.zip"
@@ -1460,6 +1469,7 @@
           - id: "ClickPOS.ClickPOSProxy"
             repo: "Juszzy/ClickPOS-Proxy"
             url: "https://github.com/Juszzy/ClickPOS-Proxy/releases/download/v{VERSION}/ClickPOS-Proxy-{VERSION}.msi"
+            allowStructuralRewrite: true
           - id: "closeio.Close"
             repo: "closeio/closeio-desktop-releases"
             url: "https://github.com/closeio/closeio-desktop-releases/releases/download/v{VERSION}/Close-Setup-{VERSION}.exe"
@@ -1505,6 +1515,7 @@
           - id: "CrossTech.OrbitSwipe"
             repo: "mitul002/OrbitSwipe-Official"
             url: "https://github.com/mitul002/OrbitSwipe-Official/releases/download/v{VERSION}/OrbitSwipe.exe"
+            allowStructuralRewrite: true
           - id: "crosswire.xiphos"
             repo: "crosswire/xiphos"
             url: "https://github.com/crosswire/xiphos/releases/download/{VERSION}/xiphos-{VERSION}-win32.exe https://github.com/crosswire/xiphos/releases/download/{VERSION}/xiphos-{VERSION}-win64.exe"
@@ -1516,7 +1527,8 @@
             url: "https://github.com/cubezombies/MidnightAthenaeum/releases/download/v{VERSION}/MidnightAthenaeum-Setup-{VERSION}.exe"
           - id: "cuzic.awase"
             repo: "cuzic/awase"
-            url: "https://github.com/cuzic/awase/releases/download/v{VERSION}/awase-{VERSION}-x64.msi"
+            url: "https://github.com/cuzic/awase/releases/download/v{VERSION}/awase-{VERSION}-x64.msi|x64|user"
+            allowStructuralRewrite: true
           - id: "CyberSkill.CyberOS"
             repo: "cyberskill-official/cyberos"
             url: "https://github.com/cyberskill-official/cyberos/releases/download/v{VERSION}/CyberOS_{VERSION}_x64-setup.exe"
@@ -1541,7 +1553,8 @@
             url: "https://github.com/damianh/browser-wrangler/releases/download/v{VERSION}/BrowserWrangler-{VERSION}-x64-setup.exe https://github.com/damianh/browser-wrangler/releases/download/v{VERSION}/BrowserWrangler-{VERSION}-arm64-setup.exe"
           - id: "DanielPalme.ReportGenerator"
             repo: "danielpalme/ReportGenerator"
-            url: "https://github.com/danielpalme/ReportGenerator/releases/download/v{VERSION}/ReportGenerator_{VERSION}.zip"
+            url: "https://github.com/danielpalme/ReportGenerator/releases/download/v{VERSION}/ReportGenerator_{VERSION}.zip|x64"
+            allowStructuralRewrite: true
           - id: "Datadog.dd-trace-dotnet"
             repo: "DataDog/dd-trace-dotnet"
             url: "https://github.com/DataDog/dd-trace-dotnet/releases/download/v{VERSION}/datadog-dotnet-apm-{VERSION}-x64.msi"
@@ -1641,10 +1654,14 @@
             url: "https://github.com/elvirbrk/NoteHighlight2016/releases/download/v{VERSION}/NoteHighlight2016x86.msi https://github.com/elvirbrk/NoteHighlight2016/releases/download/v{VERSION}/NoteHighlight2016.msi"
           - id: "ElyPrismLauncher.ElyPrismLauncher.MinGW"
             repo: "ElyPrismLauncher/Launcher"
-            url: "https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MinGW-w64-Portable-{VERSION}.zip https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MinGW-w64-Setup-{VERSION}.exe"
+            url: "https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MinGW-w64-Portable-{VERSION}.zip|x64 https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MinGW-w64-Setup-{VERSION}.exe"
+            overridePack: "overrides/ElyPrismLauncher.ElyPrismLauncher.MinGW.yaml"
+            allowStructuralRewrite: true
           - id: "ElyPrismLauncher.ElyPrismLauncher.MSVC"
             repo: "ElyPrismLauncher/Launcher"
-            url: "https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-Portable-{VERSION}.zip https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-arm64-Portable-{VERSION}.zip https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-Setup-{VERSION}.exe https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-arm64-Setup-{VERSION}.exe"
+            url: "https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-Portable-{VERSION}.zip|x64 https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-arm64-Portable-{VERSION}.zip|arm64 https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-Setup-{VERSION}.exe https://github.com/ElyPrismLauncher/Launcher/releases/download/{VERSION}/PineconeMC-Windows-MSVC-arm64-Setup-{VERSION}.exe"
+            overridePack: "overrides/ElyPrismLauncher.ElyPrismLauncher.MSVC.yaml"
+            allowStructuralRewrite: true
           - id: "EmanueleMicheletti.Proxelar"
             repo: "emanuele-em/proxelar"
             url: "https://github.com/emanuele-em/proxelar/releases/download/v{VERSION}/proxelar-v{VERSION}-x86_64-pc-windows-msvc.zip"
@@ -1677,7 +1694,7 @@
             url: "https://github.com/ethersphere/swarm-desktop/releases/download/v{VERSION}/Swarm.Desktop-{VERSION}.Setup.exe https://github.com/ethersphere/swarm-desktop/releases/download/v{VERSION}/Swarm.Desktop-win32-x64-{VERSION}.zip"
           - id: "EvanCzaplicki.Elm"
             repo: "elm/compiler"
-            url: "https://github.com/elm/compiler/releases/download/{VERSION}/installer-for-windows.exe"
+            url: "https://github.com/elm/compiler/releases/download/{VERSION}/installer-for-windows.exe|x64|machine"
           - id: "Excelano.nved"
             repo: "excelano/nved"
             url: "https://github.com/excelano/nved/releases/download/v{VERSION}/nved_{VERSION}_windows_amd64.zip https://github.com/excelano/nved/releases/download/v{VERSION}/nved_{VERSION}_windows_arm64.zip"
@@ -1895,7 +1912,8 @@
             url: "https://github.com/hdrover/discord-drover/releases/download/v{VERSION}/drover-v{VERSION}.zip"
           - id: "HearthSim.HearthstoneDeckTracker"
             repo: "HearthSim/HDT-Releases"
-            url: "https://github.com/HearthSim/HDT-Releases/releases/download/v{VERSION}/HDT-Installer.exe"
+            url: "https://github.com/HearthSim/HDT-Releases/releases/download/v{VERSION}/HDT-Installer.exe|x64|user"
+            allowStructuralRewrite: true
           - id: "hellobertrand.zxc"
             repo: "hellobertrand/zxc"
             url: "https://github.com/hellobertrand/zxc/releases/download/v{VERSION}/zxc-{VERSION}-windows-x86_64.zip"
@@ -2042,6 +2060,8 @@
           - id: "JohanChane.ClashTui"
             repo: "JohanChane/clashtui"
             url: "https://github.com/JohanChane/clashtui/releases/download/v{VERSION}/clashtui-windows-amd64-v{VERSION}.zip"
+            overridePack: "overrides/JohanChane.ClashTui.yaml"
+            allowStructuralRewrite: true
           # Joplin.Joplin.Pre-release is excluded: previously disabled; re-added by a scan, see the earlier commented entry
 #          - id: "Joplin.Joplin.Pre-release"
 #            repo: "laurent22/joplin"
@@ -2174,6 +2194,8 @@
           - id: "luaianwar.pdftools"
             repo: "LoayCpp/Pdf-Tools-Csharp"
             url: "https://github.com/LoayCpp/Pdf-Tools-Csharp/releases/download/v{VERSION}/PDF.Tools.setup.exe"
+            allowStructuralRewrite: true
+            allowArchitectureMigration: true
           - id: "LuantiTeam.Luanti"
             repo: "luanti-org/luanti"
             url: "https://github.com/luanti-org/luanti/releases/download/{VERSION}/luanti-{VERSION}-win32.zip https://github.com/luanti-org/luanti/releases/download/{VERSION}/luanti-{VERSION}-win64.zip"
@@ -2229,6 +2251,7 @@
           - id: "MarcoSumari.IngePresupuestos"
             repo: "ingelibre/ingepresupuestos"
             url: "https://github.com/ingelibre/ingepresupuestos/releases/download/v{VERSION}/ingepresupuestos-setup-v{VERSION}.exe"
+            allowStructuralRewrite: true
           - id: "MarkJamesHoward.TGit"
             repo: "MarkJamesHoward/TGit"
             url: "https://github.com/MarkJamesHoward/TGit/releases/download/v{VERSION}/TGit-{VERSION}-win-x64.zip https://github.com/MarkJamesHoward/TGit/releases/download/v{VERSION}/TGit-{VERSION}-win-arm64.zip"
@@ -2346,6 +2369,7 @@
           - id: "MLMGames.VeloDown"
             repo: "mlm-games/velodown"
             url: "https://github.com/mlm-games/velodown/releases/download/v{VERSION}/velodown_{VERSION}_x64-setup.exe"
+            allowStructuralRewrite: true
           - id: "mmalmi.nostr-vpn"
             repo: "mmalmi/nostr-vpn"
             url: "https://github.com/mmalmi/nostr-vpn/releases/download/v{VERSION}/nostr-vpn-v{VERSION}-windows-x64-setup.exe"
@@ -2424,12 +2448,14 @@
           - id: "NASS.AvUpload"
             repo: "manfred-mueller/avUpload"
             url: "https://github.com/manfred-mueller/avUpload/releases/download/{VERSION}/avUpload_setup-{VERSION}.exe"
+            allowStructuralRewrite: true
           - id: "NASS.DHLabel"
             repo: "manfred-mueller/DHLabel"
             url: "https://github.com/manfred-mueller/DHLabel/releases/download/v{VERSION}/DHLabel-Setup-{VERSION}.exe"
           - id: "NASS.W3Devices"
             repo: "manfred-mueller/W3Devices"
             url: "https://github.com/manfred-mueller/W3Devices/releases/download/{VERSION}/W3Devices-Setup-{VERSION}.exe"
+            allowStructuralRewrite: true
           - id: "NATSAuthors.NATSServer"
             repo: "nats-io/nats-server"
             url: "https://github.com/nats-io/nats-server/releases/download/v{VERSION}/nats-server-v{VERSION}-windows-386.zip https://github.com/nats-io/nats-server/releases/download/v{VERSION}/nats-server-v{VERSION}-windows-amd64.zip https://github.com/nats-io/nats-server/releases/download/v{VERSION}/nats-server-v{VERSION}-windows-arm64.zip"
@@ -2532,6 +2558,8 @@
           - id: "Onebeld.RegulSaveCleaner"
             repo: "Onebeld/RegulSaveCleaner"
             url: "https://github.com/Onebeld/RegulSaveCleaner/releases/download/v{VERSION}/RegulSaveCleaner-v{VERSION}-win.zip"
+            allowStructuralRewrite: true
+            allowArchitectureMigration: true
           - id: "OneGal.Viper"
             repo: "0neGal/viper"
             url: "https://github.com/0neGal/viper/releases/download/v{VERSION}/Viper-Setup-{VERSION}.exe"
@@ -2718,6 +2746,8 @@
           - id: "Pikcube.OrangeJuiceModMaker"
             repo: "pikcube/OrangeJuiceModMaker"
             url: "https://github.com/pikcube/OrangeJuiceModMaker/releases/download/v{VERSION}/OJSetup.exe"
+            with: "komac"
+            allowArchitectureMigration: true
           - id: "PiusPP.Celestial"
             repo: "pius-pp/celestial-mihomo-client-public"
             url: "https://github.com/pius-pp/celestial-mihomo-client-public/releases/download/v{VERSION}/Celestial_{VERSION}_x64-setup.exe"
@@ -2984,7 +3014,7 @@
             url: "https://github.com/sisong/HDiffPatch/releases/download/v{VERSION}/hdiffpatch_v{VERSION}_bin_windows_arm64.zip https://github.com/sisong/HDiffPatch/releases/download/v{VERSION}/hdiffpatch_v{VERSION}_bin_windows32.zip https://github.com/sisong/HDiffPatch/releases/download/v{VERSION}/hdiffpatch_v{VERSION}_bin_windows64.zip"
           - id: "SKAARHOJApS.SKAARHOJUpdater"
             repo: "SKAARHOJ/skaarhoj-updater-releases"
-            url: "https://github.com/SKAARHOJ/skaarhoj-updater-releases/releases/download/v{VERSION}/SKAARHOJUpdater.exe"
+            url: "https://github.com/SKAARHOJ/skaarhoj-updater-releases/releases/download/v{VERSION}/SKAARHOJUpdater.exe|x86"
           - id: "Skvetter.DevPod"
             repo: "skevetter/devpod"
             url: "https://github.com/skevetter/devpod/releases/download/v{VERSION}/DevPod_windows_x64.msi"
@@ -3039,7 +3069,7 @@
             url: "https://github.com/SpikeHD/Dorion/releases/download/v{VERSION}/Dorion_{VERSION}_x64_en-US.msi"
           - id: "Splawik.pytigon"
             repo: "Splawik/pytigon"
-            url: "https://github.com/Splawik/pytigon/releases/download/v{VERSION}/install_pytigon.exe"
+            url: "https://github.com/Splawik/pytigon/releases/download/v{VERSION}/install_pytigon.exe|x64"
 #          sprout2000.Elephicon is excluded: retired 2026-12-29 because the GitHub repository no longer exists (HTTP 404) and the installers published in winget-pkgs are gone with it.
 #          - id: "sprout2000.Elephicon"
 #            repo: "sprout2000/elephicon"
@@ -3127,6 +3157,7 @@
           - id: "tea4go.QShell"
             repo: "tea4go/qshell"
             url: "https://github.com/tea4go/qshell/releases/download/v{VERSION}/QShell.exe"
+            allowStructuralRewrite: true
           - id: "TeamSlop.Slopcode"
             repo: "teamslop/slopcode"
             url: "https://github.com/teamslop/slopcode/releases/download/v{VERSION}/slopcode-windows-x64-baseline.zip"
@@ -3152,6 +3183,7 @@
           - id: "Th0rgal.ShardLauncher"
             repo: "th0rgal/shard"
             url: "https://github.com/th0rgal/shard/releases/download/v{VERSION}/shard-launcher-windows-x64.msi"
+            allowStructuralRewrite: true
           - id: "TheHomelessTwig.newc"
             repo: "TheHomelessTwig/newc-rs"
             url: "https://github.com/TheHomelessTwig/newc-rs/releases/download/v{VERSION}/newc-x86_64-windows.exe"
@@ -3214,10 +3246,12 @@
             url: "https://github.com/btsouth/cubby-clipboard/releases/download/v{VERSION}/Cubby.Clipboard_{VERSION}_x64-setup.exe https://github.com/btsouth/cubby-clipboard/releases/download/v{VERSION}/Cubby.Clipboard_{VERSION}_arm64-setup.exe"
           - id: "tsuchim.PriorityGear"
             repo: "tsuchim/priority-gear"
-            url: "https://github.com/tsuchim/priority-gear/releases/download/v{VERSION}/PriorityGear-v{VERSION}-win-x64-installer.zip"
+            url: "https://github.com/tsuchim/priority-gear/releases/download/v{VERSION}/PriorityGear-v{VERSION}-win-x64-installer.zip|x64"
+            allowStructuralRewrite: true
           - id: "Tura-AI.Tura"
             repo: "Tura-AI/tura"
-            url: "https://github.com/Tura-AI/tura/releases/download/v{VERSION}/tura-v{VERSION}-windows-x64.zip"
+            url: "https://github.com/Tura-AI/tura/releases/download/v{VERSION}/tura-v{VERSION}-windows-x64.zip|x64"
+            allowStructuralRewrite: true
           - id: "Turin.tmuxw"
             repo: "turin-dev/tmux-windows"
             url: "https://github.com/turin-dev/tmux-windows/releases/download/v{VERSION}/tmuxw-{VERSION}-setup.exe"
@@ -3287,7 +3321,8 @@
             url: "https://github.com/victor141516/voolime/releases/download/v{VERSION}/Voolime.exe"
           - id: "VictorAlves.Aonsoku"
             repo: "victoralvesf/aonsoku"
-            url: "https://github.com/victoralvesf/aonsoku/releases/download/v{VERSION}/Aonsoku-v{VERSION}-win.exe https://github.com/victoralvesf/aonsoku/releases/download/v{VERSION}/Aonsoku-v{VERSION}-win-x64.exe https://github.com/victoralvesf/aonsoku/releases/download/v{VERSION}/Aonsoku-v{VERSION}-win-arm64.exe"
+            url: "https://github.com/victoralvesf/aonsoku/releases/download/v{VERSION}/Aonsoku-v{VERSION}-win-x64.exe https://github.com/victoralvesf/aonsoku/releases/download/v{VERSION}/Aonsoku-v{VERSION}-win-arm64.exe"
+            allowStructuralRewrite: true
           # vim.vim is excluded: previously disabled; re-added by a scan, see the earlier commented entry
 #          - id: "vim.vim"
 #            repo: "vim/vim-win32-installer"
@@ -3331,6 +3366,8 @@
           - id: "webrecorder.replayweb-page"
             repo: "webrecorder/replayweb.page"
             url: "https://github.com/webrecorder/replayweb.page/releases/download/v{VERSION}/ReplayWeb.page-{VERSION}.exe"
+            allowStructuralRewrite: true
+            allowArchitectureMigration: true
 #          WeeNote.WeeNote is excluded: retired 2026-12-30 because the installer crashes (0xC0000005) when winget starts it in Windows Sandbox. Likely cause: an unsafe memory read in old electron-builder installers. Can return once the publisher builds with electron-builder 26.9.0 or newer.
 #          - id: "WeeNote.WeeNote"
 #            repo: "classbinu/weenote-releases"
@@ -3405,6 +3442,7 @@
           - id: "Y-ASLant.ElegantClipboard"
             repo: "Y-ASLant/ElegantClipboard"
             url: "https://github.com/Y-ASLant/ElegantClipboard/releases/download/v{VERSION}/ElegantClipboard-v{VERSION}-windows-x64-setup.exe"
+            allowStructuralRewrite: true
           - id: "yang991178.fluent-reader"
             repo: "yang991178/fluent-reader"
             url: "https://github.com/yang991178/fluent-reader/releases/download/v{VERSION}/Fluent.Reader.Setup.{VERSION}.x64.exe"

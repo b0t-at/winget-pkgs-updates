@@ -1,0 +1,4 @@
+# The archive no longer contains wasmtime-min.exe since version 52.
+formatVersion: 1
+packageIdentifier: "BytecodeAlliance.Wasmtime.Portable"
+portableExecutableFileName: "wasmtime.exe"

@@ -1,0 +1,4 @@
+# The program was called elyprismlauncher.exe before version 12. Two helper programs are next to it.
+formatVersion: 1
+packageIdentifier: "ElyPrismLauncher.ElyPrismLauncher.MSVC"
+portableExecutableFileName: "pineconemc.exe"
