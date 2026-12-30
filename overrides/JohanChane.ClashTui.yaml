@@ -1,0 +1,4 @@
+# The program was called clashtui.exe before version 0.3.1.
+formatVersion: 1
+packageIdentifier: "JohanChane.ClashTui"
+portableExecutableFileName: "clashtui-windows-amd64.exe"

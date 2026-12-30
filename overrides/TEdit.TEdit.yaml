@@ -1,0 +1,4 @@
+# WinMatsch cannot choose the program in the portable ZIP by itself.
+formatVersion: 1
+packageIdentifier: "TEdit.TEdit"
+portableExecutableFileName: "TEdit.exe"

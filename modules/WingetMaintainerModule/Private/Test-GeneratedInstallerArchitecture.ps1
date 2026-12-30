@@ -83,6 +83,7 @@ function Get-InstallerManifestEntries {
     $inInstallersSection = $false
     $currentArchitecture = $null
     $currentInstallerUrl = $null
+    $entryIndent = $null
 
     foreach ($line in $Content -split "`r?`n") {
         if (-not $inInstallersSection) {
@@ -97,20 +98,28 @@ function Get-InstallerManifestEntries {
             break
         }
 
-        # Only treat "- Architecture:" as the start of a new installer entry; other
-        # list items (e.g. "- RelativeFilePath:" inside NestedInstallerFiles) must
-        # not reset state.
-        if ($line -match '^\s*-\s+Architecture:\s*(?<Architecture>[^#\r\n]+?)\s*$') {
-            if ($currentArchitecture -and $currentInstallerUrl) {
-                [void]$entries.Add([PSCustomObject]@{
-                    Architecture = $currentArchitecture
-                    InstallerUrl = $currentInstallerUrl
-                })
+        # Every list item at the indentation of the first one starts a new
+        # installer entry, whatever its first key is ("- InstallerLocale:" comes
+        # before the architecture). Deeper items (e.g. "- RelativeFilePath:"
+        # inside NestedInstallerFiles) belong to the current entry.
+        if ($line -match '^(?<Indent>\s*)-\s+(?<FirstKey>.*)$') {
+            if ($null -eq $entryIndent) {
+                $entryIndent = $Matches['Indent'].Length
             }
 
-            $currentArchitecture = $Matches['Architecture'].Trim()
-            $currentInstallerUrl = $null
-            continue
+            if ($Matches['Indent'].Length -eq $entryIndent) {
+                $firstKey = $Matches['FirstKey']
+                if ($currentArchitecture -and $currentInstallerUrl) {
+                    [void]$entries.Add([PSCustomObject]@{
+                        Architecture = $currentArchitecture
+                        InstallerUrl = $currentInstallerUrl
+                    })
+                }
+
+                $currentArchitecture = $null
+                $currentInstallerUrl = $null
+                $line = $firstKey
+            }
         }
 
         if ($line -match '^\s*Architecture:\s*(?<Architecture>[^#\r\n]+?)\s*$') {

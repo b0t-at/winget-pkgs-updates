@@ -173,7 +173,7 @@ InModuleScope WingetMaintainerModule {
                 $script:toolArguments | Should -Be @('update', 'Test.App')
             }
 
-            It 'runs Komac as a dry run' {
+            It 'lets Komac write the manifests without submitting' {
                 function komac { Invoke-FakeTool @args }
 
                 $run = @(Invoke-KomacUpdate -PackageId 'Test.App' -Version '1.0' -InstallerUrls 'https://e.invalid/a.exe', 'https://e.invalid/b.exe' -OutputPath './')
@@ -181,7 +181,7 @@ InModuleScope WingetMaintainerModule {
                 $run | Should -HaveCount 1
                 $run[0].ExitCode | Should -Be 3
                 $script:toolArguments -join ' ' |
-                    Should -Be 'update Test.App --version 1.0 --urls https://e.invalid/a.exe https://e.invalid/b.exe --dry-run --output ./'
+                    Should -Be 'update Test.App --version 1.0 --urls https://e.invalid/a.exe https://e.invalid/b.exe --exit --skip-pr-check --output ./'
             }
 
             It 'gives WinGetCreate its token through the environment' {
