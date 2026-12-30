@@ -6,5 +6,12 @@
     "B4070EDB0BEC802348B0FED5D7E993D847EC8B770C5813FD866ACBB013ADFF68"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2026-12-30T17:36:53.4744449Z"
+  "lastUpdated": "2026-12-30T17:36:53.4744449Z",
+  "hold": {
+    "reason": "PRExists",
+    "version": "1.0.7",
+    "detail": "",
+    "entryHash": "6C54D9F50ADA2CA5",
+    "heldAt": "2026-12-30T20:20:37.9841418Z"
+  }
 }

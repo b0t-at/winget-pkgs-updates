@@ -6,5 +6,12 @@
     "9B6E1DD678222FC3C3BEE6B03FFAA5E7F9CA47D6026D6735D78C0DA4E7B6E3C8"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2026-12-30T17:36:53.4491776Z"
+  "lastUpdated": "2026-12-30T17:36:53.4491776Z",
+  "hold": {
+    "reason": "PRExists",
+    "version": "0.260912",
+    "detail": "",
+    "entryHash": "9E5ABC4D8BF0A85E",
+    "heldAt": "2026-12-30T20:20:37.9755058Z"
+  }
 }

@@ -10,5 +10,12 @@
   "openPr": {
     "version": "51.0.2",
     "checkedAt": "2026-12-30T08:19:20.2659623Z"
+  },
+  "hold": {
+    "reason": "PRExists",
+    "version": "51.0.3",
+    "detail": "",
+    "entryHash": "E05EAAA4531602B3",
+    "heldAt": "2026-12-30T20:20:37.9813291Z"
   }
 }

@@ -6,5 +6,12 @@
     "E783EC97FE329A466D9FAAFBC03865C71FA3C70372902D782A6064669A06E65B"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2026-12-30T17:36:53.4704271Z"
+  "lastUpdated": "2026-12-30T17:36:53.4704271Z",
+  "hold": {
+    "reason": "PRExists",
+    "version": "5.10.5",
+    "detail": "",
+    "entryHash": "98C9A16D288D3C75",
+    "heldAt": "2026-12-30T20:20:37.9716064Z"
+  }
 }
