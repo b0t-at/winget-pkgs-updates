@@ -6,5 +6,12 @@
   ],
   "validationCount": 1,
   "version": "15.35.0",
-  "manifestHash": "399116DDFF578D0A865D012D665D283E23F8840C5795D1B6588D283E239F056C"
+  "manifestHash": "399116DDFF578D0A865D012D665D283E23F8840C5795D1B6588D283E239F056C",
+  "hold": {
+    "reason": "VersionExists",
+    "version": "16.0.1",
+    "detail": "",
+    "entryHash": "809C7B5706F2E944",
+    "heldAt": "2026-12-30T08:23:12.2461536Z"
+  }
 }

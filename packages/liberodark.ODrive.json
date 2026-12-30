@@ -1,0 +1,9 @@
+{
+  "hold": {
+    "reason": "VersionExists",
+    "version": "0.2.1",
+    "detail": "",
+    "entryHash": "11BC6CDC3DB45454",
+    "heldAt": "2026-12-30T08:23:12.3499083Z"
+  }
+}

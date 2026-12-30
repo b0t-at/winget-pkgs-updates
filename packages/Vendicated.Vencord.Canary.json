@@ -6,5 +6,12 @@
   "manifestHash": "9C1A9264D3F4DFA85145B5BD5455B6CCC8EC3BA82BE36C9E6B2940CAAFCB4D0E",
   "state": "VALIDATION_PASSED",
   "validationCount": 2,
-  "version": "1.4.2"
+  "version": "1.4.2",
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "1.6.1",
+    "detail": "MAP_STRUCTURAL_REWRITE : Approve the structural rewrite or provide an explicit mapping override.",
+    "entryHash": "DD3571DCD1867D12",
+    "heldAt": "2026-12-30T08:23:12.3478976Z"
+  }
 }

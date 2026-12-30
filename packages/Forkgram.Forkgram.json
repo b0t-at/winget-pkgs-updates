@@ -4,5 +4,12 @@
   "manifestHash": "E353D47C36881EEAC61DCB0B3CEC5EC22CE4426781CA8799EACF2483ABB6F80B",
   "state": "VALIDATION_PASSED",
   "validationCount": 1,
-  "version": "7.3.5"
+  "version": "7.3.5",
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "7.6.0",
+    "detail": "ANALYSIS_MANUAL_REQUIRED : Analyze this installer manually and provide explicit installer facts before applying.",
+    "entryHash": "725A9202B0A64F29",
+    "heldAt": "2026-12-30T08:23:12.3200624Z"
+  }
 }
