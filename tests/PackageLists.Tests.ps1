@@ -44,6 +44,7 @@ Describe 'Package lists' {
         'benaclejames.VRCFaceTracking'
         'SVGExplorerExtension.SVGExplorerExtension'
         'Gruntwork.Terragrunt'
+        'Harmonoid.Harmonoid'
     ) {
         $monitored.id | Should -Not -Contain $_
     }

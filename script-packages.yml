@@ -9,8 +9,6 @@
 - id: "MongoDB.MongoDBAtlasCLI"
   websiteUrl: "https://www.mongodb.com/try/download/tools"
   with: "wingetcreate"
-# - id: "MongoDB.DatabaseTools"
-#   websiteUrl: "https://www.mongodb.com/try/download/tools"
 - id: "MongoDB.Compass.Full"
   websiteUrl: "https://www.mongodb.com/try/download/tools"
 - id: "MongoDB.Compass.Isolated"
@@ -44,4 +42,3 @@
 - id: "Ghisler.TotalCommander"
 - id: "Jellyfin.Server"
 # Amazon.Kindle is excluded: Amazon's legacy KindleForPC S3 installer now returns HTTP 403 and the official desktop app moved to the Microsoft Store.
-# - id: "Amazon.Kindle"
