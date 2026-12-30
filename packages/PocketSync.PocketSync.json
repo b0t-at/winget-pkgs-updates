@@ -1,10 +1,10 @@
 {
   "manifestHash": "407D302C8046FD43800F44E71EF2A6D8ABB95FC2E179EDB34C3471F12C696F7C",
-  "validationCount": 1,
+  "validationCount": 2,
   "installerHashes": [
     "FC53E18A2CC9BCAB5C5CB5FE25403FF54945295AF911277925B0A5D0385AD1A9"
   ],
-  "lastUpdated": "2026-12-30T04:53:44.8542060Z",
+  "lastUpdated": "2026-12-30T08:50:34.6664710Z",
   "state": "VALIDATION_FAILED",
   "version": "7.4.0"
 }
