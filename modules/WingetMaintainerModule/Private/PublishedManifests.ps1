@@ -26,7 +26,7 @@ function Invoke-GitHubApiJson {
     )
 
     try {
-        return Invoke-WithGitHubRateLimitRetry -OperationName $Uri -ScriptBlock {
+        return Invoke-WithGitHubRateLimitRetry -OperationName $Uri -RetryTransientServerErrors -ScriptBlock {
             Invoke-RestMethod -Uri $Uri -Headers (Get-WingetGitHubHeaders) -Method Get -ErrorAction Stop
         }
     }
@@ -48,7 +48,7 @@ function Invoke-GitHubGraphQl {
     }
 
     $body = @{ query = $Query } | ConvertTo-Json -Compress
-    return Invoke-WithGitHubRateLimitRetry -OperationName 'GitHub GraphQL manifest read' -ScriptBlock {
+    return Invoke-WithGitHubRateLimitRetry -OperationName 'GitHub GraphQL manifest read' -RetryTransientServerErrors -ScriptBlock {
         $response = Invoke-RestMethod `
             -Uri 'https://api.github.com/graphql' `
             -Headers $headers `
