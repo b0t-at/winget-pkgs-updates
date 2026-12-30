@@ -1,9 +1,10 @@
 {
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "2.5.0",
-    "detail": "ARCH_CONFLICT : Select an architecture for this asset.",
-    "entryHash": "6ABAF8D0C08E1CB0",
-    "heldAt": "2026-12-29T23:19:54.4558651Z"
-  }
+  "version": "2.5.0",
+  "manifestHash": "DFF795F717A64E84E98845A9129739C8E59498B69F4A47E533B4E96F1EDE13B0",
+  "validationCount": 1,
+  "installerHashes": [
+    "250D43A42676643221295EE6ACECE3683727E9F7A1E9E4769566AE5C91AB0BC7"
+  ],
+  "state": "VALIDATION_FAILED",
+  "lastUpdated": "2026-12-30T17:36:53.4838122Z"
 }

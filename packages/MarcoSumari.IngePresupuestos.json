@@ -1,9 +1,10 @@
 {
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "3.2.10",
-    "detail": "MAP_STRUCTURAL_REWRITE : Approve the structural rewrite or provide an explicit mapping override.",
-    "entryHash": "9389AAB93E4F5F81",
-    "heldAt": "2026-12-29T21:08:21.2262161Z"
-  }
+  "version": "3.2.10",
+  "manifestHash": "C019BB6F6FE52338B57BF9FE40BE97680DB3C4E2C317EC923DA625080BAC8A55",
+  "validationCount": 1,
+  "installerHashes": [
+    "FB30F6A25804084295E46E8F2C344BE89B7BEE9EFD5F6D66ED56A317A60102CE"
+  ],
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-12-30T17:36:53.4613008Z"
 }

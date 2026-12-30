@@ -1,9 +1,11 @@
 {
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "12.0.0",
-    "detail": "MAP_REMOVED : Confirm removal or provide an explicit asset mapping override.",
-    "entryHash": "31C3BFD287A89A71",
-    "heldAt": "2026-12-30T00:08:10.6039098Z"
-  }
+  "version": "12.0.0",
+  "manifestHash": "0C3B449AC80362D8E6D13C5AEC73504F687FFCDB26C4372DB26ECC8721DE52CC",
+  "validationCount": 1,
+  "installerHashes": [
+    "394BEA96B2F184CBD493DE84179875709E3AA19339B91D3117B9AA1C9B21F349",
+    "2FAE431069FD18A492CEFAAD5E3E5973835E319B164C98274963A9C4DEC21600"
+  ],
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-12-30T17:36:53.5467673Z"
 }

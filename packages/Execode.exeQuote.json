@@ -2,9 +2,9 @@
   "manifestHash": "FB1413C6DBF578EBB0ED0A8EAC1F52B55730C0B2FBE97EEAA6C696E041C40D72",
   "state": "VALIDATION_FAILED",
   "version": "1.1.0",
-  "validationCount": 1,
+  "validationCount": 2,
   "installerHashes": [
     "44D16FCA05494D2DCC73D24ECDB5F9B309776D814FBE1FE5FCDB6EBDA020CCDB"
   ],
-  "lastUpdated": "2026-12-30T12:31:21.1702345Z"
+  "lastUpdated": "2026-12-30T17:36:53.5543991Z"
 }

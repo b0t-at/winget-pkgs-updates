@@ -1,9 +1,10 @@
 {
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "1.0.7",
-    "detail": "ANALYSIS_MANUAL_REQUIRED : Analyze this installer manually and provide explicit installer facts before applying.",
-    "entryHash": "2C428AA1748E8388",
-    "heldAt": "2026-12-29T21:08:21.2455535Z"
-  }
+  "version": "1.0.7",
+  "manifestHash": "DDB45F7F3C4FC2D58067EF68048D4702CE7B040565D874F8873326CA229A1082",
+  "validationCount": 1,
+  "installerHashes": [
+    "B4070EDB0BEC802348B0FED5D7E993D847EC8B770C5813FD866ACBB013ADFF68"
+  ],
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-12-30T17:36:53.4744449Z"
 }

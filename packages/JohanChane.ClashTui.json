@@ -1,9 +1,10 @@
 {
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "0.3.1",
-    "detail": "NESTED_PATH_REMOVED : Select distinct nested installer paths and aliases from the bounded archive contents.",
-    "entryHash": "8AFBBFC80874B29C",
-    "heldAt": "2026-12-29T23:19:54.4811729Z"
-  }
+  "version": "0.3.1",
+  "manifestHash": "ABB32FCA73CE89235954E7E670AE25B4917C76A8F97AB8BC8D7F869D960551E1",
+  "validationCount": 1,
+  "installerHashes": [
+    "1E107CFB8C3823E8931ACFCC5171E1C288B2FD912B4E4915AB30F570BBD29EF2"
+  ],
+  "state": "VALIDATION_PASSED",
+  "lastUpdated": "2026-12-30T17:36:53.5441442Z"
 }
