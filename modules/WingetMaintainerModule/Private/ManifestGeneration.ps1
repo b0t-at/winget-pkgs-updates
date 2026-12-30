@@ -183,8 +183,10 @@ function Invoke-KomacUpdate {
 
     Install-Komac | Out-Host
 
-    # Always use --dry-run to generate manifest locally (never submit directly)
-    $komacArgs = @('update', $PackageId, '--version', $Version, '--urls') + $InstallerUrls + @('--dry-run', '--output', $OutputPath)
+    # --exit writes the manifests to --output and stops before submitting.
+    # --dry-run only prints them. --exit needs --skip-pr-check, or Komac asks
+    # about an existing pull request; the pipeline checks that itself.
+    $komacArgs = @('update', $PackageId, '--version', $Version, '--urls') + $InstallerUrls + @('--exit', '--skip-pr-check', '--output', $OutputPath)
     Write-Host "Running: komac $($komacArgs -join ' ')"
     & komac @komacArgs 2>&1 | Tee-Object -Variable generatorOutput | Out-Host
 
