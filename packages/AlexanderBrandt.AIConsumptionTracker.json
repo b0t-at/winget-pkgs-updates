@@ -11,5 +11,9 @@
     "EC94E2A25C42168BA2BC21AF5CA6777245108D132BD4C0091B13CE1C6A61551B"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2026-12-31T04:49:39.9349144Z"
+  "lastUpdated": "2026-12-31T04:49:39.9349144Z",
+  "openPr": {
+    "version": "2.4.7",
+    "checkedAt": "2026-12-31T08:17:49.8019377Z"
+  }
 }
