@@ -1524,16 +1524,16 @@
 #          - id: "AlekseyHoffman.Sigma-File-Manager"
 #            repo: "aleksey-hoffman/sigma-file-manager"
 #            url: "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v{VERSION}/Sigma-File-Manager-{VERSION}-Windows-Setup.exe"
-#          AlexanderBrandt.AIConsumptionTracker is excluded: retired 2026-12-31 because installing 2.4.7 hung or failed in two of three Windows Sandbox validations. The cause is not known.
-#          - id: "AlexanderBrandt.AIConsumptionTracker"
-#            repo: "rygel/AIUsageTracker"
-#            url:
-#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x86.zip"
-#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x64.zip"
-#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-arm64.zip"
-#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x86.exe|x86|user"
-#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x64.exe|x64|user"
-#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-arm64.exe|arm64|user"
+          - id: "AlexanderBrandt.AIConsumptionTracker"
+            repo: "rygel/AIUsageTracker"
+            url:
+              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x86.zip"
+              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x64.zip"
+              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-arm64.zip"
+              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x86.exe|x86|user"
+              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x64.exe|x64|user"
+              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-arm64.exe|arm64|user"
+            allowStructuralRewrite: true
 #          AlexGladkov.Harnest is excluded: retired 2026-12-29 because the GitHub repository no longer exists (HTTP 404) and the installers published in winget-pkgs are gone with it.
 #          - id: "AlexGladkov.Harnest"
 #            repo: "AlexGladkov/harnest"
