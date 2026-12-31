@@ -432,6 +432,8 @@
           - id: "Geomitron.Bridge"
             repo: "Geomitron/Bridge"
             url: "https://github.com/Geomitron/Bridge/releases/download/v{VERSION}/Bridge-Setup-{VERSION}.exe"
+            allowStructuralRewrite: true
+            allowArchitectureMigration: true
           - id: "git-cola.git-cola"
             repo: "git-cola/git-cola"
             url: "https://github.com/git-cola/git-cola/releases/download/v{VERSION}/git-cola-{VERSION}.windows.zip"
@@ -772,7 +774,7 @@
             repo: "microsoft/go-sqlcmd"
             url:
               - "https://github.com/microsoft/go-sqlcmd/releases/download/v{VERSION}/sqlcmd-amd64.msi"
-              - "https://github.com/microsoft/go-sqlcmd/releases/download/v{VERSION}/sqlcmd-arm64.msi"
+              - "https://github.com/microsoft/go-sqlcmd/releases/download/v{VERSION}/sqlcmd-arm64.msi|arm64|machine"
           - id: "MilkShift.GoofCord"
             repo: "Milkshiift/GoofCord"
             url:
@@ -1745,6 +1747,8 @@
             url:
               - "https://github.com/bitwarden/directory-connector/releases/download/v{VERSION}/Bitwarden-Connector-Portable-{VERSION}.exe"
               - "https://github.com/bitwarden/directory-connector/releases/download/v{VERSION}/Bitwarden-Connector-Installer-{VERSION}.exe"
+            allowStructuralRewrite: true
+            allowArchitectureMigration: true
           - id: "Bitwarden.DirectoryConnector.CLI"
             repo: "bitwarden/directory-connector"
             url: "https://github.com/bitwarden/directory-connector/releases/download/v{VERSION}/bwdc-windows-{VERSION}.zip"
@@ -2007,7 +2011,7 @@
             url: "https://github.com/DimonSmart/PdfCropper/releases/download/v{VERSION}/PdfCropper.Cli-win-x64.exe"
           - id: "DiRoots.One"
             repo: "DiRoots-Limited/DiRoots.One.Releases"
-            url: "https://github.com/DiRoots-Limited/DiRoots.One.Releases/releases/download/v{VERSION}/DiRoots.One-{VERSION}.exe"
+            url: "https://github.com/DiRoots-Limited/DiRoots.One.Releases/releases/download/v{VERSION}/DiRoots.One-{VERSION}.msi.silent-only.zip"
           # DiRoots.ProSheets is excluded: retired 2026-09-28 because bot PRs #420154 (2.4.1) and #432850 (2.4.2) fail Validation-Unattended-Failed with switches /i // /qn accept_eula=1; the installer needs manual investigation.
           # - id: "DiRoots.ProSheets"
           #   repo: "DiRoots-Limited/DiRoots.ProSheets.Releases"
@@ -2197,7 +2201,7 @@
             url:
               - "https://github.com/Faster3ck/Converseen/releases/download/v{VERSION}/converseen-{VERSION}-1-win32-portable.zip"
               - "https://github.com/Faster3ck/Converseen/releases/download/v{VERSION}/converseen-{VERSION}-1-win64-portable.zip"
-              - "https://github.com/Faster3ck/Converseen/releases/download/v{VERSION}/Converseen-{VERSION}-1-win64-setup.msi"
+              - "https://github.com/Faster3ck/Converseen/releases/download/v{VERSION}/Converseen-{VERSION}-1-win64-setup.msi|x64|machine"
           - id: "Feho.LogNav"
             repo: "Feho/LogNav"
             url: "https://github.com/Feho/LogNav/releases/download/v{VERSION}/lognav-v{VERSION}-x86_64-pc-windows-msvc.zip"
@@ -2296,6 +2300,7 @@
           - id: "getchunes.Chunes"
             repo: "getchunes/chunes"
             url: "https://github.com/getchunes/chunes/releases/download/v{VERSION}/Chunes-{VERSION}-x64.msi"
+            allowStructuralRewrite: true
           - id: "getzola.zola"
             repo: "getzola/zola"
             url: "https://github.com/getzola/zola/releases/download/v{VERSION}/zola-v{VERSION}-x86_64-pc-windows-msvc.zip"
@@ -2558,7 +2563,9 @@
             url: "https://github.com/jeffaristi92/Sweeft/releases/download/v{VERSION}/sweeft-{VERSION}-win-x64.zip"
           - id: "JeniusApps.Ambie"
             repo: "jenius-apps/ambie"
-            url: "https://github.com/jenius-apps/ambie/releases/download/v{VERSION}/Ambie_{VERSION}.0_x64_ARM64.msixbundle"
+            url:
+              - "https://github.com/jenius-apps/ambie/releases/download/v{VERSION}/Ambie_{VERSION}.0_x64_ARM64.msixbundle|x64"
+              - "https://github.com/jenius-apps/ambie/releases/download/v{VERSION}/Ambie_{VERSION}.0_x64_ARM64.msixbundle|arm64"
           - id: "jens-duttke.usage-monitor-for-claude"
             repo: "jens-duttke/usage-monitor-for-claude"
             url: "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v{VERSION}/UsageMonitorForClaude.exe"
@@ -2655,7 +2662,7 @@
             repo: "kristofferR/IPTVChecker"
             url:
               - "https://github.com/kristofferR/IPTVChecker/releases/download/v{VERSION}/IPTV.Checker_{VERSION}_win_x64_setup.exe"
-              - "https://github.com/kristofferR/IPTVChecker/releases/download/v{VERSION}/IPTV.Checker_{VERSION}_win_arm_setup.exe"
+              - "https://github.com/kristofferR/IPTVChecker/releases/download/v{VERSION}/IPTV.Checker_{VERSION}_win_arm_setup.exe|arm64|user"
           - id: "KuestenLogik.Bowire"
             repo: "Kuestenlogik/Bowire"
             url:
@@ -3146,6 +3153,8 @@
           - id: "oeyoews.tiddlywiki-app"
             repo: "oeyoews/tiddlywiki-app"
             url: "https://github.com/oeyoews/tiddlywiki-app/releases/download/v{VERSION}/tiddlywiki-app-{VERSION}.exe"
+            allowStructuralRewrite: true
+            allowArchitectureMigration: true
           - id: "OleBhartvigsen.FanFolder"
             repo: "olebhartvigsen/FanFolder"
             url:
@@ -3179,7 +3188,7 @@
             url: "https://github.com/0neGal/viper/releases/download/v{VERSION}/Viper-Setup-{VERSION}.exe"
           - id: "OnePartRain.Buckets"
             repo: "buckets/application"
-            url: "https://github.com/buckets/application/releases/download/v{VERSION}/Buckets-Setup-{VERSION}.exe"
+            url: "https://github.com/buckets/application/releases/download/v{VERSION}/Buckets-Setup-{VERSION}.exe|x86"
           - id: "OneWare.OneWareStudio"
             repo: "one-ware/OneWare"
             url:
@@ -3467,7 +3476,8 @@
             url: "https://github.com/thomasbachem/powcal-releases/releases/download/v{VERSION}/PowCal-{VERSION}-Windows-Setup.exe"
           - id: "Prey.Prey"
             repo: "prey/prey-node-client"
-            url: "https://github.com/prey/prey-node-client/releases/download/v{VERSION}/prey-windows-{VERSION}-x64.msi"
+            url: "https://github.com/prey/prey-node-client/releases/download/v{VERSION}/prey-windows-{VERSION}-x64.msi|x64|machine"
+            allowStructuralRewrite: true
           - id: "PrimeBuild.LightCrosshair"
             repo: "PrimeBuild-pc/LightCrosshair"
             url: "https://github.com/PrimeBuild-pc/LightCrosshair/releases/download/v{VERSION}/LightCrosshair-Setup-{VERSION}.exe"
@@ -3618,9 +3628,9 @@
           - id: "RuneLite.RuneLite"
             repo: "runelite/launcher"
             url:
-              - "https://github.com/runelite/launcher/releases/download/{VERSION}/RuneLiteSetup32.exe"
-              - "https://github.com/runelite/launcher/releases/download/{VERSION}/RuneLiteSetup.exe"
-              - "https://github.com/runelite/launcher/releases/download/{VERSION}/RuneLiteSetupAArch64.exe"
+              - "https://github.com/runelite/launcher/releases/download/{VERSION}/RuneLiteSetup32.exe|x86"
+              - "https://github.com/runelite/launcher/releases/download/{VERSION}/RuneLiteSetup.exe|x64"
+              - "https://github.com/runelite/launcher/releases/download/{VERSION}/RuneLiteSetupAArch64.exe|arm64"
           - id: "RythenGlyth.masterclass-dl"
             repo: "RythenGlyth/masterclass-dl"
             url:
@@ -3849,6 +3859,8 @@
           - id: "SteamGridDB.RomManager"
             repo: "SteamGridDB/steam-rom-manager"
             url: "https://github.com/SteamGridDB/steam-rom-manager/releases/download/v{VERSION}/Steam-ROM-Manager-Setup-{VERSION}.exe"
+            allowStructuralRewrite: true
+            allowArchitectureMigration: true
           - id: "stefanprodan.timoni"
             repo: "stefanprodan/timoni"
             url: "https://github.com/stefanprodan/timoni/releases/download/v{VERSION}/timoni_{VERSION}_windows_amd64.zip"
@@ -4127,6 +4139,7 @@
           - id: "Vinkius.MCPDesktop"
             repo: "vinkius-labs/mcp-desktop"
             url: "https://github.com/vinkius-labs/mcp-desktop/releases/download/v{VERSION}/Vinkius.Desktop_{VERSION}_x64_en-US.msi"
+            allowStructuralRewrite: true
           - id: "VoiceWave.LocalCore"
             repo: "rithwik1510/VoiceWave-Open-Source-WhisperFlow-Alternative"
             url: "https://github.com/rithwik1510/VoiceWave-Open-Source-WhisperFlow-Alternative/releases/download/v{VERSION}/VoiceWave.Local.Core_{VERSION}_x64-setup.exe"
@@ -4324,6 +4337,7 @@
             url:
               - "https://github.com/zosmaai/zosma-cowork/releases/download/v{VERSION}/zosma-cowork_{VERSION}_x64_en-US.msi"
               - "https://github.com/zosmaai/zosma-cowork/releases/download/v{VERSION}/zosma-cowork_{VERSION}_x64-setup.exe"
+            allowStructuralRewrite: true
           - id: "ZPTStudio.02Engine"
             repo: "02engine/desktop"
             url:
