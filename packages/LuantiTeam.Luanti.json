@@ -11,5 +11,12 @@
   "openPr": {
     "version": "5.18.1",
     "checkedAt": "2026-12-29T23:14:45.9873610Z"
+  },
+  "hold": {
+    "reason": "PRExists",
+    "version": "5.18.1",
+    "detail": "",
+    "entryHash": "5C8C9D668A02F826",
+    "heldAt": "2026-12-31T00:39:56.8705412Z"
   }
 }

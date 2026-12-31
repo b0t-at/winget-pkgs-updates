@@ -1,9 +1,9 @@
 {
   "hold": {
     "reason": "QuestionsRequired",
-    "version": "0.3.18",
+    "version": "0.3.19",
     "detail": "ANALYSIS_MANUAL_REQUIRED : Analyze this installer manually and provide explicit installer facts before applying.",
     "entryHash": "60014445531AFD9B",
-    "heldAt": "2026-12-29T21:08:21.2650090Z"
+    "heldAt": "2026-12-31T00:39:56.8650760Z"
   }
 }

@@ -6,5 +6,12 @@
   "version": "0.17.0",
   "lastUpdated": "2026-12-30T21:06:54.9246678Z",
   "validationCount": 1,
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "hold": {
+    "reason": "PRExists",
+    "version": "0.17.0",
+    "detail": "",
+    "entryHash": "BD22D0B9F758712D",
+    "heldAt": "2026-12-31T00:39:56.8678141Z"
+  }
 }
