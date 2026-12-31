@@ -1,10 +1,10 @@
 {
-  "validationCount": 1,
+  "validationCount": 2,
   "installerHashes": [
     "656A856F717A656399D9001E77927A56FB1E2E07D200C713CE894B819F32130E"
   ],
   "version": "6.7.2",
   "state": "VALIDATION_FAILED",
   "manifestHash": "BC08BB40330F4BAB9E3DCF42EAC45CC583369B9BCE96255330D661D0F76B26C9",
-  "lastUpdated": "2026-12-30T17:36:53.4552252Z"
+  "lastUpdated": "2026-12-31T04:49:39.8656855Z"
 }

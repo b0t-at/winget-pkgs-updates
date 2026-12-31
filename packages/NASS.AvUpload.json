@@ -1,17 +1,10 @@
 {
   "validationCount": 1,
-  "version": "1.4.0",
+  "version": "1.5.0",
   "installerHashes": [
-    "58B82E42D7513ACB6F6383346444244631C073E817C7057D2F5F493ABC7C0283"
+    "A6BB8D360EDF7059CA6FAFC5295D3EB897A021BBFF5A61A31F874768BC40B002"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2026-08-19T05:34:55.9833485Z",
-  "manifestHash": "5EFA72C8CF8C7022E42FB321237A8325143C2673AA69E2EF4D2559455AE961CB",
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "1.5.0",
-    "detail": "MAP_STRUCTURAL_REWRITE : Approve the structural rewrite or provide an explicit mapping override.",
-    "entryHash": "5DF74AFA3F70C8D0",
-    "heldAt": "2026-12-29T21:08:21.2701346Z"
-  }
+  "lastUpdated": "2026-12-31T04:49:39.9381709Z",
+  "manifestHash": "37527D5003B192FF566DC0740FA533A4A2B5C66ACB2F240D8A497F46C2AC5E62"
 }
