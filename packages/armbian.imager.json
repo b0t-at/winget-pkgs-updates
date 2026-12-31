@@ -9,5 +9,9 @@
   ],
   "manifestHash": "68B5B1C68E63AFE7698E008260D0649D9F3E3B16381F8FE6220652805E30D215",
   "validationCount": 2,
-  "lastUpdated": "2026-12-31T01:33:44.7557642Z"
+  "lastUpdated": "2026-12-31T01:33:44.7557642Z",
+  "openPr": {
+    "version": "2.6.0",
+    "checkedAt": "2026-12-31T04:17:03.2761292Z"
+  }
 }

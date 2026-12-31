@@ -6,5 +6,9 @@
   "version": "3.3.9",
   "manifestHash": "5A7B5BB102D2C587F6EE06F3C6413967BB57B31D42C41875718524900BB82933",
   "lastUpdated": "2026-12-31T01:33:44.7610430Z",
-  "validationCount": 1
+  "validationCount": 1,
+  "openPr": {
+    "version": "3.3.9",
+    "checkedAt": "2026-12-31T04:17:00.6464283Z"
+  }
 }

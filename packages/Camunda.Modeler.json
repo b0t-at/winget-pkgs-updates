@@ -6,5 +6,9 @@
   "version": "5.55.0",
   "installerHashes": [
     "B00B4074BEE677A859C8C1353D3B9D300DFE9A14036C38C08F5B2E52C17ABD7B"
-  ]
+  ],
+  "openPr": {
+    "version": "5.55.0",
+    "checkedAt": "2026-12-31T04:17:04.1829324Z"
+  }
 }
