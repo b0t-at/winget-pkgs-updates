@@ -6,5 +6,12 @@
   "version": "0.56.1",
   "installerHashes": [
     "4673234DD3D857A3FB102AFAFF0A132E41A8056A46A81E969734A035E23E5F86"
-  ]
+  ],
+  "hold": {
+    "reason": "PRExists",
+    "version": "0.84.0",
+    "detail": "",
+    "entryHash": "ADA425D811524CA1",
+    "heldAt": "2026-12-31T04:22:01.1723010Z"
+  }
 }
