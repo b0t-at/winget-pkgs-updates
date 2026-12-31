@@ -1,14 +1,14 @@
 {
   "repository": "microsoft/winget-pkgs",
-  "pullRequestNumber": 464611,
+  "pullRequestNumber": 522260,
   "classification": "InstallationFailure",
   "state": "Escalated",
-  "recordedAt": "2026-11-30T07:01:57.059937+00:00",
+  "recordedAt": "2026-12-31T06:50:33.709+00:00",
   "retryAfter": null,
   "learnedOverrideSignal": null,
   "reason": "The installer failed upstream installation testing (unattended, shell-execute, driver or dependency); human-verified switches are required before resubmitting.",
-  "packageIdentifier": "EdgeTX.Companion",
-  "packageVersion": "2.12.5",
+  "packageIdentifier": "JohanChane.ClashTui",
+  "packageVersion": "0.3.1",
   "evidence": [],
-  "installerTraits": "type=Zip;nested=Nullsoft;scope=Machine;elevation=;silent=;silentWithProgress=;interactive=;custom=;upgrade=;log=;installLocation=;repair="
+  "installerTraits": "type=Zip;nested=Portable;scope=;elevation=;silent=;silentWithProgress=;interactive=;custom=;upgrade=;log=;installLocation=;repair="
 }
