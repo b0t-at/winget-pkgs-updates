@@ -6,5 +6,9 @@
     "8693E42CC5EAED0F9C5DECC424B1DFF0E369BDB6652B417B9BDE1CB87CC9EF72"
   ],
   "version": "1.6.5",
-  "state": "VALIDATION_FAILED"
+  "state": "VALIDATION_FAILED",
+  "openPr": {
+    "version": "1.6.5",
+    "checkedAt": "2026-12-31T12:19:25.1454441Z"
+  }
 }

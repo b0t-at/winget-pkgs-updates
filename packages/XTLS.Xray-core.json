@@ -8,5 +8,9 @@
   "validationCount": 1,
   "version": "26.12.31",
   "lastUpdated": "2026-12-31T08:33:45.3662906Z",
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "26.12.31",
+    "checkedAt": "2026-12-31T12:19:22.6908878Z"
+  }
 }
