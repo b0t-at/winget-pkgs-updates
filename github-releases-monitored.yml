@@ -1524,16 +1524,16 @@
 #          - id: "AlekseyHoffman.Sigma-File-Manager"
 #            repo: "aleksey-hoffman/sigma-file-manager"
 #            url: "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v{VERSION}/Sigma-File-Manager-{VERSION}-Windows-Setup.exe"
-          - id: "AlexanderBrandt.AIConsumptionTracker"
-            repo: "rygel/AIUsageTracker"
-            url:
-              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x86.zip"
-              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x64.zip"
-              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-arm64.zip"
-              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x86.exe|x86|user"
-              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x64.exe|x64|user"
-              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-arm64.exe|arm64|user"
-            allowStructuralRewrite: true
+#          AlexanderBrandt.AIConsumptionTracker is excluded: retired 2026-12-31 because installing 2.4.7 hung or failed in two of three Windows Sandbox validations. The cause is not known.
+#          - id: "AlexanderBrandt.AIConsumptionTracker"
+#            repo: "rygel/AIUsageTracker"
+#            url:
+#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x86.zip"
+#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-x64.zip"
+#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_v{VERSION}_win-arm64.zip"
+#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x86.exe|x86|user"
+#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-x64.exe|x64|user"
+#              - "https://github.com/rygel/AIUsageTracker/releases/download/v{VERSION}/AIUsageTracker_Setup_v{VERSION}_win-arm64.exe|arm64|user"
 #          AlexGladkov.Harnest is excluded: retired 2026-12-29 because the GitHub repository no longer exists (HTTP 404) and the installers published in winget-pkgs are gone with it.
 #          - id: "AlexGladkov.Harnest"
 #            repo: "AlexGladkov/harnest"
@@ -1933,10 +1933,10 @@
           - id: "cubezombies.MidnightAthenaeum"
             repo: "cubezombies/MidnightAthenaeum"
             url: "https://github.com/cubezombies/MidnightAthenaeum/releases/download/v{VERSION}/MidnightAthenaeum-Setup-{VERSION}.exe"
-          - id: "cuzic.awase"
-            repo: "cuzic/awase"
-            url: "https://github.com/cuzic/awase/releases/download/v{VERSION}/awase-{VERSION}-x64.msi|x64|user"
-            allowStructuralRewrite: true
+#          cuzic.awase is excluded: retired 2026-12-31 because the 2.5.0 installer fails in our Windows Sandbox validation (0x8A150006). Likely cause: the MSI requires the Visual C++ x64 runtime, which is not installed there.
+#          - id: "cuzic.awase"
+#            repo: "cuzic/awase"
+#            url: "https://github.com/cuzic/awase/releases/download/v{VERSION}/awase-{VERSION}-x64.msi|x64|user"
           - id: "CyberSkill.CyberOS"
             repo: "cyberskill-official/cyberos"
             url: "https://github.com/cyberskill-official/cyberos/releases/download/v{VERSION}/CyberOS_{VERSION}_x64-setup.exe"
@@ -2145,9 +2145,10 @@
             url:
               - "https://github.com/ethersphere/swarm-desktop/releases/download/v{VERSION}/Swarm.Desktop-{VERSION}.Setup.exe"
               - "https://github.com/ethersphere/swarm-desktop/releases/download/v{VERSION}/Swarm.Desktop-win32-x64-{VERSION}.zip"
-          - id: "EvanCzaplicki.Elm"
-            repo: "elm/compiler"
-            url: "https://github.com/elm/compiler/releases/download/{VERSION}/installer-for-windows.exe|x64|machine"
+#          EvanCzaplicki.Elm is excluded: retired 2026-12-31 because the 0.19.3 installer hangs in our Windows Sandbox validation. Likely cause: it runs a VBScript through wscript.exe.
+#          - id: "EvanCzaplicki.Elm"
+#            repo: "elm/compiler"
+#            url: "https://github.com/elm/compiler/releases/download/{VERSION}/installer-for-windows.exe|x64|machine"
           - id: "Excelano.nved"
             repo: "excelano/nved"
             url:
@@ -2955,10 +2956,10 @@
           - id: "MLMGames.Imagot"
             repo: "mlm-games/imagot"
             url: "https://github.com/mlm-games/imagot/releases/download/{VERSION}/imagot.exe"
-          - id: "MLMGames.VeloDown"
-            repo: "mlm-games/velodown"
-            url: "https://github.com/mlm-games/velodown/releases/download/v{VERSION}/velodown_{VERSION}_x64-setup.exe"
-            allowStructuralRewrite: true
+#          MLMGames.VeloDown is excluded: retired 2026-12-31 because the 0.3.12 installer fails in our Windows Sandbox validation (0x8A150006). Likely cause: it has to download WebView2 during setup.
+#          - id: "MLMGames.VeloDown"
+#            repo: "mlm-games/velodown"
+#            url: "https://github.com/mlm-games/velodown/releases/download/v{VERSION}/velodown_{VERSION}_x64-setup.exe"
           - id: "mmalmi.nostr-vpn"
             repo: "mmalmi/nostr-vpn"
             url: "https://github.com/mmalmi/nostr-vpn/releases/download/v{VERSION}/nostr-vpn-v{VERSION}-windows-x64-setup.exe"
