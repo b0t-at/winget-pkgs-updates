@@ -9,5 +9,9 @@
   "manifestHash": "7808A2146DA43D1B44F24262A24D44183E69CCE821F4A76DA1E65CFCEE1789EE",
   "state": "VALIDATION_PASSED",
   "validationCount": 1,
-  "version": "0.32.3"
+  "version": "0.32.3",
+  "openPr": {
+    "version": "0.32.3",
+    "checkedAt": "2026-12-31T00:31:43.9911994Z"
+  }
 }
