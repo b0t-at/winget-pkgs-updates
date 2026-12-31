@@ -129,7 +129,8 @@ function Read-GitHubPublishedManifestSets {
     )
 
     $manifestSets = [System.Collections.Generic.List[object]]::new()
-    $batchSize = 50
+    # With 50, GitHub kept answering HTTP 502 for a package with 213 versions.
+    $batchSize = 20
 
     for ($offset = 0; $offset -lt $VersionSources.Count; $offset += $batchSize) {
         $batch = @($VersionSources | Select-Object -Skip $offset -First $batchSize)
