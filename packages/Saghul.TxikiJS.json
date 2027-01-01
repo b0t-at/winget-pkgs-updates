@@ -6,5 +6,9 @@
   "installerHashes": [
     "9CB70E44C060D964F06BA8DDA3045524CBEB05389BFD8C70A01189987BEEBC0B"
   ],
-  "version": "27.1.0"
+  "version": "27.1.0",
+  "openPr": {
+    "version": "27.1.0",
+    "checkedAt": "2027-01-01T16:14:28.4900013Z"
+  }
 }

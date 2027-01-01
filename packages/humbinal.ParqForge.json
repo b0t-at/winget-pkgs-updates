@@ -6,5 +6,9 @@
   "installerHashes": [
     "B6AEA775FA1B100A628AEA7999B2B1D6403729EAC485B51B4711709BF1B4E6C4"
   ],
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "0.2.0",
+    "checkedAt": "2027-01-01T16:14:26.8647426Z"
+  }
 }
