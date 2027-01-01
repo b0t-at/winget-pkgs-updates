@@ -1,17 +1,10 @@
 {
   "installerHashes": [
-    "2639FC2A118C875E1F18A2EBE7903981C48968F5930EE17D3ECFD4C9F938DD2A"
+    "FE6F8C7393718003E9EC0D68C54E2C5EA843D43B584945924621BD270C7B4236"
   ],
-  "manifestHash": "BE3B9747666D2022F301695E9797C4BEE7CA3E193ADEBE6D969B5902B9FD9EF4",
+  "manifestHash": "125DFAA03C76B9E0D19EFAFF7F45BE8A6F116743AA20BB2BC0912D44FD67D64B",
   "validationCount": 1,
   "state": "VALIDATION_PASSED",
-  "version": "1.4.7",
-  "lastUpdated": "2026-12-17T04:35:48.3924648Z",
-  "hold": {
-    "reason": "QuestionsRequired",
-    "version": "1.5.0",
-    "detail": "ARCH_CONFLICT : Select an architecture for this asset.",
-    "entryHash": "661C9C1904CAF595",
-    "heldAt": "2026-12-29T23:40:38.6913957Z"
-  }
+  "version": "1.5.1",
+  "lastUpdated": "2027-01-01T04:38:17.2397994Z"
 }
