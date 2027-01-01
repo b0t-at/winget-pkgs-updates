@@ -7,5 +7,9 @@
   ],
   "manifestHash": "F4E1297B193978E411D28250EA6C9E3C12F370EFBBE64B6FFD9939F36947C26E",
   "lastUpdated": "2027-01-01T16:40:42.5523842Z",
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "7.19.8",
+    "checkedAt": "2027-01-01T20:13:49.7340692Z"
+  }
 }

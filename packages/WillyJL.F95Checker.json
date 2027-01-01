@@ -6,5 +6,9 @@
     "D944E6947CD2A3D55E8AE2BD7CDCD292C15C2E83D02705550E2AD8DDD7473A77"
   ],
   "lastUpdated": "2027-01-01T16:40:42.5229816Z",
-  "version": "11.2.2"
+  "version": "11.2.2",
+  "openPr": {
+    "version": "11.2.2",
+    "checkedAt": "2027-01-01T20:13:49.0259935Z"
+  }
 }

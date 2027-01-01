@@ -6,5 +6,9 @@
   "version": "6.7.3",
   "state": "VALIDATION_PASSED",
   "manifestHash": "D9757367217C4D8FDEE834D7E57FBC42FFD5E1F08F24F579E0D79A9A33E2D9AE",
-  "lastUpdated": "2027-01-01T16:40:42.5189519Z"
+  "lastUpdated": "2027-01-01T16:40:42.5189519Z",
+  "openPr": {
+    "version": "6.7.3",
+    "checkedAt": "2027-01-01T20:13:53.8631508Z"
+  }
 }

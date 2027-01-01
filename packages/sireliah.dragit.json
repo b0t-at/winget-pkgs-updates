@@ -6,5 +6,9 @@
     "BDA2FE221B5A30AA1F5288855A64D730F538EB0234AE6A55932C760D1C63A634"
   ],
   "version": "1.0.1",
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "1.0.1",
+    "checkedAt": "2027-01-01T20:13:52.1817318Z"
+  }
 }

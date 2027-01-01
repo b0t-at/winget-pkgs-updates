@@ -6,5 +6,9 @@
   "validationCount": 1,
   "version": "3.2.0",
   "lastUpdated": "2027-01-01T16:40:42.5043937Z",
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "3.2.0",
+    "checkedAt": "2027-01-01T20:13:49.3574644Z"
+  }
 }
