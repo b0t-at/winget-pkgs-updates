@@ -6,5 +6,9 @@
   "version": "3.274.0",
   "installerHashes": [
     "47C809882D51DCDF048316F0EFD81503413446D1596180F0924A7D02208BAECF"
-  ]
+  ],
+  "openPr": {
+    "version": "3.274.0",
+    "checkedAt": "2027-01-01T08:18:46.1818438Z"
+  }
 }
