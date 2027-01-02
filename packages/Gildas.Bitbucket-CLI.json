@@ -7,5 +7,9 @@
     "263067FDD1E105166E4AA5F2B27756905F3825E3FD2D8E4673BC0CC6485294C7"
   ],
   "validationCount": 1,
-  "state": "VALIDATION_PASSED"
+  "state": "VALIDATION_PASSED",
+  "openPr": {
+    "version": "0.19.1",
+    "checkedAt": "2027-01-02T12:16:36.4385578Z"
+  }
 }
