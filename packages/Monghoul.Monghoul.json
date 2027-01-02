@@ -6,5 +6,9 @@
   "manifestHash": "B1638276C6EED363E11188B6C2C7B947F7EE84C815E97BDEBCF5329309FE530E",
   "lastUpdated": "2027-01-01T20:32:15.2651404Z",
   "version": "3.1.0",
-  "state": "VALIDATION_FAILED"
+  "state": "VALIDATION_FAILED",
+  "openPr": {
+    "version": "3.1.0",
+    "checkedAt": "2027-01-02T00:29:39.5480201Z"
+  }
 }
