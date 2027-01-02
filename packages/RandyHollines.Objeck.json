@@ -1,0 +1,9 @@
+{
+  "hold": {
+    "reason": "QuestionsRequired",
+    "version": "2026.12.1",
+    "detail": "MAPPING_UNRESOLVED : Release asset mapping requires explicit input.",
+    "entryHash": "E87D791CFC7CE404",
+    "heldAt": "2027-01-02T04:18:51.7341958Z"
+  }
+}
