@@ -8,5 +8,9 @@
     "EBBBCBF78BDB01B0F6DCB063C781C503404AA3E52DE775CA3F11BA54782CE0E4"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2027-01-02T13:15:57.4727303Z"
+  "lastUpdated": "2027-01-02T13:15:57.4727303Z",
+  "openPr": {
+    "version": "2.8.1",
+    "checkedAt": "2027-01-02T16:14:25.8352389Z"
+  }
 }

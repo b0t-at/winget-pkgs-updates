@@ -6,5 +6,9 @@
     "0BBB8DFCD4A4065372D029C7B3C3CDB93EA509EAEFC89EE351B0532CA43D745C"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2027-01-02T13:15:57.4970924Z"
+  "lastUpdated": "2027-01-02T13:15:57.4970924Z",
+  "openPr": {
+    "version": "1.13.45",
+    "checkedAt": "2027-01-02T16:14:25.3909240Z"
+  }
 }

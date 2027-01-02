@@ -7,5 +7,9 @@
   "validationCount": 1,
   "version": "0.3.3",
   "lastUpdated": "2027-01-02T13:15:57.5001857Z",
-  "manifestHash": "67287FFCBE9EB30C3494D49BF37C5E5DB953C5473F62AB87027692A22E0DD3D4"
+  "manifestHash": "67287FFCBE9EB30C3494D49BF37C5E5DB953C5473F62AB87027692A22E0DD3D4",
+  "openPr": {
+    "version": "0.3.3",
+    "checkedAt": "2027-01-02T16:13:31.6970000Z"
+  }
 }

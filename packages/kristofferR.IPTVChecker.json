@@ -7,5 +7,9 @@
     "14189F30D96C6BF39B3729C325AA68A951C3826B1FBA645675A9DACD8532BAA9"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2027-01-02T13:15:57.4848874Z"
+  "lastUpdated": "2027-01-02T13:15:57.4848874Z",
+  "openPr": {
+    "version": "2.4.0",
+    "checkedAt": "2027-01-02T16:13:33.1309706Z"
+  }
 }

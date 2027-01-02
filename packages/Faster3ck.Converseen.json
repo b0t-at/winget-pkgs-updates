@@ -8,5 +8,9 @@
     "C0FD5FD4A1D6279760C8D35416DCA13708A74D7FA52D9028A51D0F8E912CAC47"
   ],
   "state": "VALIDATION_PASSED",
-  "lastUpdated": "2027-01-02T13:15:57.5033237Z"
+  "lastUpdated": "2027-01-02T13:15:57.5033237Z",
+  "openPr": {
+    "version": "0.15.2.9",
+    "checkedAt": "2027-01-02T16:13:28.6811730Z"
+  }
 }
