@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 524851,
+  "classification": "TransientInternalError",
+  "state": "RetryScheduled",
+  "recordedAt": "2027-01-02T06:48:15.1558822+00:00",
+  "retryAfter": "2027-01-02T07:48:15.1558788+00:00",
+  "learnedOverrideSignal": null,
+  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "packageIdentifier": "sireliah.dragit",
+  "packageVersion": "1.0.1",
+  "evidence": [],
+  "installerTraits": null
+}

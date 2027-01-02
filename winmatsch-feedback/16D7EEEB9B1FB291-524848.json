@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 524848,
+  "classification": "TransientInternalError",
+  "state": "RetryScheduled",
+  "recordedAt": "2027-01-02T06:48:15.1566974+00:00",
+  "retryAfter": "2027-01-02T07:48:15.1566943+00:00",
+  "learnedOverrideSignal": null,
+  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "packageIdentifier": "wkjarosz.hdrview",
+  "packageVersion": "3.2.0",
+  "evidence": [],
+  "installerTraits": null
+}

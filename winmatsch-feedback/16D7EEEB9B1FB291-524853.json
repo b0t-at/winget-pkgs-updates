@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 524853,
+  "classification": "TransientInternalError",
+  "state": "RetryScheduled",
+  "recordedAt": "2027-01-02T06:48:15.1540026+00:00",
+  "retryAfter": "2027-01-02T07:48:15.1539878+00:00",
+  "learnedOverrideSignal": null,
+  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "packageIdentifier": "Tyrrrz.LightBulb",
+  "packageVersion": "2.7.4",
+  "evidence": [],
+  "installerTraits": null
+}

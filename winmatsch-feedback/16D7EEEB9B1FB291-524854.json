@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 524854,
+  "classification": "TransientInternalError",
+  "state": "RetryScheduled",
+  "recordedAt": "2027-01-02T06:48:15.131683+00:00",
+  "retryAfter": "2027-01-02T07:48:15.1304232+00:00",
+  "learnedOverrideSignal": null,
+  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "packageIdentifier": "WillyJL.F95Checker",
+  "packageVersion": "11.2.2",
+  "evidence": [],
+  "installerTraits": null
+}

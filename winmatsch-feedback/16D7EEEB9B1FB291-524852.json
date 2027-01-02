@@ -1,0 +1,14 @@
+{
+  "repository": "microsoft/winget-pkgs",
+  "pullRequestNumber": 524852,
+  "classification": "TransientInternalError",
+  "state": "RetryScheduled",
+  "recordedAt": "2027-01-02T06:48:15.1550622+00:00",
+  "retryAfter": "2027-01-02T07:48:15.1550541+00:00",
+  "learnedOverrideSignal": null,
+  "reason": "Infrastructure failure does not justify manifest mutation.",
+  "packageIdentifier": "ByteNess.AWSVault",
+  "packageVersion": "7.19.8",
+  "evidence": [],
+  "installerTraits": null
+}
