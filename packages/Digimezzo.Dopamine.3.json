@@ -6,5 +6,12 @@
   "version": "3.1.0",
   "manifestHash": "6FC305CE0DFB2B68811FD40017B63BCC3C4609203F60DC363BEC1827E598E77A",
   "lastUpdated": "2027-01-02T13:15:57.4757987Z",
-  "validationCount": 1
+  "validationCount": 1,
+  "hold": {
+    "reason": "PRExists",
+    "version": "3.1.0",
+    "detail": "",
+    "entryHash": "8976EF5D7DFC9AE3",
+    "heldAt": "2027-01-02T16:18:46.5595810Z"
+  }
 }

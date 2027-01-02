@@ -6,5 +6,12 @@
     "A628C2F57BF1539C5D17B433376D9363BF5CC9409582B4F80A498571B90AE4B3"
   ],
   "manifestHash": "AD56F6768AE1A712E0FD9EFA88E0128A136D919604E987F2A3AE99DBF8FF1186",
-  "validationCount": 1
+  "validationCount": 1,
+  "hold": {
+    "reason": "PRExists",
+    "version": "3.59.0",
+    "detail": "",
+    "entryHash": "67D4631787187048",
+    "heldAt": "2027-01-02T16:18:46.5617297Z"
+  }
 }
