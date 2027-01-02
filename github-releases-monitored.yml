@@ -1460,6 +1460,7 @@
           - id: "ZugferdCommunity.QubaViewer"
             repo: "ZUGFeRD/quba-viewer"
             url: "https://github.com/ZUGFeRD/quba-viewer/releases/download/v{VERSION}/Quba-{VERSION}-windows-x64.msi"
+            allowStructuralRewrite: true
           - id: "CrowdSecurity.CrowdSec"
             repo: "crowdsecurity/crowdsec"
             url: "https://github.com/crowdsecurity/crowdsec/releases/download/v{VERSION}/crowdsec_{VERSION}.msi"
