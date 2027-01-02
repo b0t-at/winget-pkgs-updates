@@ -3319,13 +3319,14 @@
 #              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip"
 #              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
 #            tagPattern: '^v42\.'
-          - id: "OpenJS.Electron.43"
-            repo: "electron/electron"
-            url:
-              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip"
-              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip"
-              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
-            tagPattern: '^v43\.'
+#          OpenJS.Electron.43 is excluded: retired 2027-01-02, three days before its scheduled end of life (2027-01-05). Its newest downloadable patch 43.10.1 is already published in winget; v43.10.2 is tagged upstream, but has no Windows downloads.
+#          - id: "OpenJS.Electron.43"
+#            repo: "electron/electron"
+#            url:
+#              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-ia32.zip"
+#              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-x64.zip"
+#              - "https://github.com/electron/electron/releases/download/v{VERSION}/electron-v{VERSION}-win32-arm64.zip"
+#            tagPattern: '^v43\.'
           - id: "OpenOrienteering.Mapper"
             repo: "OpenOrienteering/mapper"
             url:
