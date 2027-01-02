@@ -1,10 +1,10 @@
 {
   "version": "2.0.0.0",
   "manifestHash": "5092DA925937307524F66471B7070683A4F68CE719B04467DCE0F1B451D830AE",
-  "validationCount": 2,
+  "validationCount": 3,
   "installerHashes": [
     "125923A3CEBBECE40A51580237F116801893739AF85F0C0FC8C3F8F2F4786ABF"
   ],
   "state": "VALIDATION_FAILED",
-  "lastUpdated": "2027-01-02T04:34:33.2912508Z"
+  "lastUpdated": "2027-01-02T08:39:08.6543026Z"
 }
