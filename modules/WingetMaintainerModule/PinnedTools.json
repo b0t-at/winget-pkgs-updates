@@ -1,26 +1,26 @@
 {
   "winmatsch": {
-    "version": "0.9.4",
+    "version": "0.9.5",
     "assets": {
       "win-x64": {
-        "url": "https://winmatsch.oneinfra.de/v0.9.4/winmatsch-v0.9.4-win-x64.exe",
-        "sha256": "0670D12A59861FCB8002AF6BB94907D361A0E30279B9C80A6BE0672DD5F9C92F"
+        "url": "https://winmatsch.oneinfra.de/v0.9.5/winmatsch-v0.9.5-win-x64.exe",
+        "sha256": "3E918FCE7404C8093CADF4124FBB8A6B0248ECFD652EA5FF6E2609092EA237C9"
       },
       "linux-x64": {
-        "url": "https://winmatsch.oneinfra.de/v0.9.4/winmatsch-v0.9.4-linux-x64",
-        "sha256": "B617A9A7DEB70B37EAD9D0515FEB23AEFC46E9021239974550038585E3D08BAE"
+        "url": "https://winmatsch.oneinfra.de/v0.9.5/winmatsch-v0.9.5-linux-x64",
+        "sha256": "47A3D6D80D918F327E262229EA71B2827CB46CA502F9CC8F367379A97DD471E7"
       },
       "linux-arm64": {
-        "url": "https://winmatsch.oneinfra.de/v0.9.4/winmatsch-v0.9.4-linux-arm64",
-        "sha256": "7C24BBD5213309483F3EA65284FE7D3CD8901BAF4F27D4C2FCF87C1A4CBB4821"
+        "url": "https://winmatsch.oneinfra.de/v0.9.5/winmatsch-v0.9.5-linux-arm64",
+        "sha256": "5DBB2E41B66DB342966F89091BE28785B78C9004EFAEE1C3F23E2AFEE58C275D"
       },
       "osx-x64": {
-        "url": "https://winmatsch.oneinfra.de/v0.9.4/winmatsch-v0.9.4-osx-x64",
-        "sha256": "54DC8981587667C6546EA7EADF80844C7EE869E3736C5890F21B55969688F793"
+        "url": "https://winmatsch.oneinfra.de/v0.9.5/winmatsch-v0.9.5-osx-x64",
+        "sha256": "604B6F20CD41101F4D1E2055D63211AC3A025DC7ED8771D5AB28C4926B7D2AB2"
       },
       "osx-arm64": {
-        "url": "https://winmatsch.oneinfra.de/v0.9.4/winmatsch-v0.9.4-osx-arm64",
-        "sha256": "7CB64038577A2521EE150D60F4475BD257EFC646C15B77ABC1D4736818783C07"
+        "url": "https://winmatsch.oneinfra.de/v0.9.5/winmatsch-v0.9.5-osx-arm64",
+        "sha256": "C90DEC5BB87D0F6B7CF53DE14C0BFE48A230514FDB51E9CC03B0A95F2CCA0932"
       }
     }
   },
