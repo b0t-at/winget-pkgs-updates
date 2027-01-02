@@ -6,5 +6,9 @@
   "state": "VALIDATION_PASSED",
   "installerHashes": [
     "27D8E1C380912F20E03798082464B641A3957E3BE86C99009FCFA0FCC6AC9975"
-  ]
+  ],
+  "openPr": {
+    "version": "3.34.0",
+    "checkedAt": "2027-01-02T04:15:01.2101754Z"
+  }
 }

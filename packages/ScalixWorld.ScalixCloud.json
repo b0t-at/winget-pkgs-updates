@@ -6,5 +6,9 @@
   "validationCount": 1,
   "state": "VALIDATION_PASSED",
   "version": "1.6.4",
-  "manifestHash": "9369AA699345992E44C972DC4730672D0042EC443974FE5D93E52107E70D9ACD"
+  "manifestHash": "9369AA699345992E44C972DC4730672D0042EC443974FE5D93E52107E70D9ACD",
+  "openPr": {
+    "version": "1.6.4",
+    "checkedAt": "2027-01-02T04:16:02.8863696Z"
+  }
 }
