@@ -1,10 +1,10 @@
 {
   "version": "4.11.12",
   "manifestHash": "89C6713F4AEAAF6F32CEC49084EB1C645024A8B07DEFB9ECE43027E47C8B6F42",
-  "validationCount": 1,
+  "validationCount": 2,
   "installerHashes": [
     "922DC549EDF2749B6D245D8B713B78540C97A567B6FCDC909417625841F39293"
   ],
   "state": "VALIDATION_FAILED",
-  "lastUpdated": "2027-01-02T13:15:57.4879056Z"
+  "lastUpdated": "2027-01-02T16:49:04.3316594Z"
 }
