@@ -6,9 +6,5 @@
   ],
   "lastUpdated": "2027-01-02T00:55:57.5381011Z",
   "state": "VALIDATION_PASSED",
-  "version": "2.47.0",
-  "openPr": {
-    "version": "2.47.0",
-    "checkedAt": "2027-01-02T04:16:03.7178170Z"
-  }
+  "version": "2.47.0"
 }

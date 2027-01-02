@@ -8,7 +8,7 @@
   "state": "VALIDATION_PASSED",
   "manifestHash": "3EAB1E5A6E607AC40A8D48C149D5E5B2207604A2D465245704CB6FD111942437",
   "openPr": {
-    "checkedAt": "2026-12-11T12:23:15.6833538Z",
-    "version": "6.5.8"
+    "version": "8.0.6",
+    "checkedAt": "2027-01-02T08:16:21.9599684Z"
   }
 }

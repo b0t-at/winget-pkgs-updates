@@ -6,5 +6,9 @@
   ],
   "lastUpdated": "2027-01-02T04:34:33.4240731Z",
   "version": "6.5.0",
-  "validationCount": 1
+  "validationCount": 1,
+  "openPr": {
+    "version": "6.5.0",
+    "checkedAt": "2027-01-02T08:16:27.7369149Z"
+  }
 }

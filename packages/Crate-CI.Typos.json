@@ -6,5 +6,9 @@
   "lastUpdated": "2027-01-02T04:34:33.4091646Z",
   "installerHashes": [
     "B47B47694578064D30FA1F13B5F05B87EDC9DDA81CA9FDC05630C1F1CDB47525"
-  ]
+  ],
+  "openPr": {
+    "version": "1.54.1",
+    "checkedAt": "2027-01-02T08:16:25.3889633Z"
+  }
 }
